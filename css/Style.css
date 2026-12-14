@@ -2239,3 +2239,16 @@ body > .note {
     font-weight: 600;
 }
 
+
+
+/* ألوان المقررات في الملخص: لكل مقرر لون مختلف */
+#summaryTable tr.course-colored-row td {
+    background-color: color-mix(in srgb, var(--course-color) 16%, #ffffff);
+    border-color: color-mix(in srgb, var(--course-color) 35%, #ffffff);
+}
+
+#summaryTable tr.course-colored-row td:first-child {
+    background-color: var(--course-color);
+    color: #ffffff;
+    font-weight: 700;
+}

@@ -739,6 +739,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         summaryBody.replaceChildren();
 
+        ensureColors();
+
         summaryCourses.forEach(course => {
 
             const tr = document.createElement("tr");
@@ -746,6 +748,16 @@ document.addEventListener("DOMContentLoaded", async () => {
             const status = course.status;
 
             const hasError = status === ERROR_STATUS;
+
+            // لون خاص بكل مقرر في الملخص (نفس لون المقرر في الجدول الأسبوعي)
+            if (!hasError && isActive(course) && Number.isInteger(course.colorIndex)) {
+
+                const rowColor = COURSE_COLORS[course.colorIndex % COURSE_COLORS.length];
+
+                tr.classList.add("course-colored-row");
+
+                tr.style.setProperty("--course-color", rowColor);
+            }
 
             if (hasError) {
 

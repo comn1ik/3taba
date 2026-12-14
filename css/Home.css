@@ -79,8 +79,8 @@ a {
 }
 
 .brand img {
-    width: 75px;
-    height: 75px;
+    width: 120px;
+    height: 120px;
     object-fit: contain;
 }
 .brand-name {
@@ -92,13 +92,13 @@ a {
 }
 
 .brand-name strong {
-    font-size: 32px;
+    font-size: 48px;
     font-weight: 800;
     color: #233B59;
 }
 
 .brand-name span {
-    font-size: 25px;
+    font-size: 38px;
     font-weight: 700;
     color: #58799C;
     letter-spacing: 0;
@@ -508,12 +508,16 @@ a {
     }
 
     .brand img {
-        width: 55px;
-        height: 55px;
+        width: 80px;
+        height: 80px;
     }
 
     .brand-name strong {
-        font-size: 23px;
+        font-size: 30px;
+    }
+
+    .brand-name span {
+        font-size: 24px;
     }
 
     .details-card {
