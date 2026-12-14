@@ -96,9 +96,19 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     let availableCourses = [];
 
-    let summaryCourses = JSON.parse(
-        localStorage.getItem(STORAGE_KEY) || "[]"
-    );
+    // لا نحفظ المقررات بشكل دائم: تبقى فقط أثناء الجلسة الحالية
+    // (تُمسح عند فتح الموقع من جديد)، ونحذف أي بيانات قديمة محفوظة سابقًا.
+    try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+
+    let summaryCourses = [];
+
+    try {
+        summaryCourses = JSON.parse(
+            sessionStorage.getItem(STORAGE_KEY) || "[]"
+        );
+    } catch (e) {
+        summaryCourses = [];
+    }
 
     // المقررات المسحوبة في جلسة سابقة تختفي من الملخص عند إعادة فتح الصفحة
     summaryCourses = summaryCourses.filter(c => c.status !== "تم سحبه");
@@ -201,10 +211,12 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     function saveSummary() {
 
-        localStorage.setItem(
-            STORAGE_KEY,
-            JSON.stringify(summaryCourses)
-        );
+        try {
+            sessionStorage.setItem(
+                STORAGE_KEY,
+                JSON.stringify(summaryCourses)
+            );
+        } catch (e) {}
     }
 
     function clearNotices() {

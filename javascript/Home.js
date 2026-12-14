@@ -1,3 +1,9 @@
+// كل دخول جديد للموقع يبدأ بتسجيل جديد: نمسح أي مقررات محفوظة
+try {
+    sessionStorage.removeItem("registeredSummaryCourses");
+    localStorage.removeItem("registeredSummaryCourses");
+} catch (e) {}
+
 
 const steps = document.querySelectorAll(".step");
 
