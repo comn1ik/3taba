@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>التسجيل في المقررات</title>
+
+    <link rel="stylesheet" href="css/Style.css">
+</head>
+
+<body class="registration-page">
+
+    <!-- Disclaimer -->
+
+    <div class="note" role="note">
+
+        <span class="note-badge">تنويه</span>
+
+        <p class="note-text">
+            موقع تجريبي لتدريب الطلاب على خطوات التسجيل، وهو ليس النظام الرسمي. جميع البيانات المعروضة تجريبية.
+        </p>
+
+    </div>
+
+    <!-- Header -->
+
+    <div class="topbar">
+
+        <div class="topbar-right">
+
+            <span class="apps-icon">
+                <i></i><i></i><i></i><i></i>
+            </span>
+
+            <span class="logo-badge">تجريبي</span>
+
+        </div>
+
+        <div class="topbar-left">
+
+            <span class="settings-icon">⚙</span>
+
+            <span class="user-icon"></span>
+
+            <span class="student-name">طالب تجريبي</span>
+
+        </div>
+
+    </div>
+
+    <!-- Breadcrumb -->
+
+    <div class="banner-breadcrumb">
+
+        <div class="breadcrumb-right">
+
+            <a class="crumb-link" href="services.html">
+                الطالب
+            </a>
+
+            <span class="sep">●</span>
+
+            <a class="crumb-link" href="Home_page.html">
+                التسجيل
+            </a>
+
+            <span class="sep">●</span>
+
+            <a class="crumb-link" href="term.html">
+                اختر فصلاً دراسياً
+            </a>
+
+            <span class="sep">●</span>
+
+            <span>التسجيل في المقررات</span>
+
+        </div>
+
+        <h2>التسجيل في المقررات</h2>
+
+    </div>
+
+    <!-- Main Tabs -->
+
+    <div class="banner-tabs-bar">
+
+        <button class="tab-btn"
+                type="button"
+                data-panel="search">
+
+            البحث عن مقررات
+
+        </button>
+
+        <button class="tab-btn active"
+                type="button"
+                data-panel="crn">
+
+            أدخل الأرقام المرجعية للمقررات
+
+        </button>
+
+        <button class="tab-btn"
+                type="button"
+                disabled
+                title="غير متاح في المحاكي">
+
+            الجدول والخيارات
+
+        </button>
+
+    </div>
+
+    <!-- Search Panel -->
+
+    <div class="registration-content"
+         id="searchPanel"
+         hidden>
+
+        <div class="rg-card">
+
+            <h3>البحث عن مقررات</h3>
+
+            <div class="selected-term"
+                 id="termLabel2">
+            </div>
+
+            <div class="search-row">
+
+                <input type="text"
+                       id="q"
+                       placeholder="اسم المقرر، رقم المقرر، الرقم المرجعي، أو اسم المحاضر">
+
+                <select id="subjectFilter">
+
+                    <option value="">
+                        كل المواد
+                    </option>
+
+                </select>
+
+                <select id="campusFilter">
+
+                    <option value="">
+                        كل الفروع
+                    </option>
+
+                </select>
+
+                <button id="searchBtn"
+                        type="button">
+
+                    بحث
+
+                </button>
+
+            </div>
+
+            <div class="search-results"
+                 id="results">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CRN Panel -->
+
+    <div class="registration-content"
+         id="crnPanel">
+
+        <div class="rg-card">
+
+            <h3 class="registration-title">
+
+                أدخل الأرقام المرجعية للمقررات للتسجيل
+
+            </h3>
+
+            <div class="selected-term"
+                 id="termLabel">
+
+                الفصل الدراسي: الفصل الدراسي الثاني 1448
+
+            </div>
+
+            <div id="crnInputs"
+                 class="crn-inputs">
+
+                <div class="crn-field">
+
+                    <label for="crn1">
+
+                        الرقم المرجعي للمقرر
+
+                    </label>
+
+                    <input type="text"
+                           id="crn1"
+                           class="crn-input"
+                           inputmode="numeric"
+                           autocomplete="off">
+
+                    <span class="crn-preview"></span>
+
+                </div>
+
+            </div>
+
+            <div class="crn-action">
+
+                <a href="#" id="addcrn">
+
+                    + إضافة CRN آخر
+
+                </a>
+
+                <button id="addsummary"
+                        type="button">
+
+                    الإضافة إلى الملخص
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =====================================
+         Lower Panels
+    ====================================== -->
+
+    <div class="split">
+
+        <!-- Summary - Left Side -->
+
+        <div class="summary-pane">
+
+            <div class="pane-head">
+
+                ملخص
+
+            </div>
+
+            <div class="pane-body">
+
+                <table id="summaryTable">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>الاسم</th>
+
+                            <th>التفاصيل</th>
+
+                            <th>الساعات</th>
+
+                            <th>الرقم المرجعي للمقرر</th>
+
+                            <th>نوع الجدول</th>
+
+                            <th>الحالة</th>
+
+                            <th>الإجراء</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody></tbody>
+
+                </table>
+
+            </div>
+
+            <div class="sum-foot">
+
+                إجمالي الساعات |
+
+                مسجل:
+                <b id="totalHours">0</b> |
+
+                المحاسبة:
+                <b id="billHours">0</b> |
+
+                وحدات التعليم المستمر: 0 |
+
+                الحد الأدنى:
+                <span id="minH">12</span> |
+
+                الأقصى:
+                <span id="maxH">19</span>
+
+            </div>
+
+        </div>
+
+        <!-- Vertical Splitter -->
+
+        <div class="splitter-control">
+
+            <button type="button"
+                    id="expandSchedule"
+                    title="تكبير الجدول"
+                    aria-label="تكبير الجدول">
+
+                ◀
+
+            </button>
+
+            <button type="button"
+                    id="resetSplit"
+                    title="استعادة التقسيم"
+                    aria-label="استعادة التقسيم">
+
+                ●
+
+            </button>
+
+            <button type="button"
+                    id="expandSummary"
+                    title="تكبير الملخص"
+                    aria-label="تكبير الملخص">
+
+                ▶
+
+            </button>
+
+        </div>
+
+        <!-- Schedule - Right Side -->
+
+        <div class="schedule-pane">
+
+            <div class="rg-tabs">
+
+                <button class="rg-tab active"
+                        type="button"
+                        data-tab="cal">
+
+                    الجدول
+
+                </button>
+
+                <button class="rg-tab"
+                        type="button"
+                        data-tab="det">
+
+                    تفاصيل الجدول
+
+                </button>
+
+            </div>
+
+            <div class="schedule-title"
+                 id="scheduleTitle">
+
+                جدول الشعب لـ الفصل الدراسي الثاني 1448
+
+            </div>
+
+            <!-- Calendar -->
+
+            <div class="pane-body"
+                 id="calPane">
+
+                <table id="scheduleTable">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>الوقت</th>
+
+                            <th>الأحد</th>
+
+                            <th>الاثنين</th>
+
+                            <th>الثلاثاء</th>
+
+                            <th>الأربعاء</th>
+
+                            <th>الخميس</th>
+
+                            <th>الجمعة</th>
+
+                            <th>السبت</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="scheduleBody"></tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Schedule Details -->
+
+            <div class="pane-body det"
+                 id="detPane"
+                 hidden>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =====================================
+         Bottom Bar
+    ====================================== -->
+
+    <div class="rg-bottom">
+
+        <div class="left">
+
+            <button id="submitBtn"
+                    type="button">
+
+                تنفيذ
+
+            </button>
+
+            <label>
+
+                <input type="checkbox"
+                       id="prefCb">
+
+                حذف وإضافة مسبق
+
+            </label>
+
+        </div>
+
+        <span class="boards">
+
+            اللوحات ▾
+
+        </span>
+
+    </div>
+
+    <!-- Notifications -->
+
+    <div class="page-notice-area"
+         id="pageNoticeArea"
+         aria-live="polite">
+
+    </div>
+
+    <!-- Confirmation Modal -->
+
+    <div class="confirm-modal-overlay"
+         id="confirmModal"
+         hidden>
+
+        <div class="confirm-modal-box">
+
+            <h3>تأكيد الإجراء</h3>
+
+            <p id="confirmModalMessage"></p>
+
+            <button id="confirmYesBtn"
+                    class="confirm-btn-yes"
+                    type="button">
+
+                نعم
+
+            </button>
+
+            <button id="confirmNoBtn"
+                    class="confirm-btn-no"
+                    type="button">
+
+                إلغاء
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="javascript/Data.js"></script>
+
+    <script src="javascript/register.js"></script>
+
+</body>
+
+</html>

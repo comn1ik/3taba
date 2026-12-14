@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>التسجيل - اختيار الفصل</title>
+
+    <link rel="stylesheet" href="css/Style.css">
+    <link rel="stylesheet" href="css/Real.css">
+    <link rel="stylesheet" href="css/Term.css">
+    <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css">
+</head>
+
+<body class="term-page">
+
+    <!-- Notice -->
+    <div class="note" role="note">
+        <span class="note-badge">تنويه</span>
+        <p class="note-text">
+            موقع تجريبي لتدريب الطلاب على خطوات التسجيل،
+            وهو ليس النظام الرسمي.
+        </p>
+    </div>
+
+    <!-- Topbar -->
+    <div class="topbar">
+
+        <div class="topbar-right">
+
+            <span class="apps-icon">
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+            </span>
+
+            <span class="logo-badge">تجريبي</span>
+
+        </div>
+
+        <div class="topbar-left">
+
+            <span class="settings-icon">⚙</span>
+
+            <span class="user-icon"></span>
+
+        </div>
+
+    </div>
+
+    <!-- Page Heading -->
+    <div class="banner-breadcrumb">
+    <div class="breadcrumb-right">
+        <a class="crumb-link" href="services.html">الطالب</a>
+        <span class="sep">●</span>
+        <a class="crumb-link" href="reg-menu.html">التسجيل</a>
+        <span class="sep">●</span>
+        <span>اختر فصلاً دراسياً</span>
+    </div>
+
+    <h2>اختر فصلاً دراسياً</h2>
+</div>
+
+   
+    <div class="term-frame">
+
+        <div class="term-panel">
+
+            <main class="term-select-container">
+
+                <div class="term-form-group">
+
+                    <label for="termselect">
+                        الفصول
+                        الدراسية
+                        المتاحة للتسجيل
+                    </label>
+
+                    <select id="termselect" required>
+
+                        <option value="" selected disabled hidden>
+                            قم باختيار فصل دراسي...
+                        </option>
+
+                        <option value="144820">
+                            الفصل الدراسي الثاني 1448
+                        </option>
+
+                    </select>
+
+                    <button id="contbtn" type="button">
+                        متابعة
+                    </button>
+
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/js/select2.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        $("#termselect").select2({
+            dir: "rtl",
+            width: "100%",
+            placeholder: "قم باختيار فصل دراسي...",
+            minimumResultsForSearch: 0,
+            language: {
+                noResults: function () {
+                    return "لا توجد نتائج";
+                }
+            }
+        });
+    });
+</script>
+
+<script src="javascript/Term.js"></script>
+    <script src="javascript/Term.js"></script>
+
+</body>
+</html>

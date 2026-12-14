@@ -1,0 +1,2240 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --hdr: #528fa4;          
+    --hdr-line: #c8a46a;    
+    --tab: #3b8ea5;       
+    --link: #4a8ca0;       
+    --frame: #b4bfcc;      
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+    direction: rtl;
+    min-height: 100vh;
+}
+
+
+.note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #FEF3C7;
+    border: 1px solid #F59E0B;
+    color: #78350F;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.note-badge {
+    background-color: #D97706;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.note-text {
+    margin: 0;
+}
+
+
+body > .note {
+    border-radius: 0;
+    border-width: 0 0 1px 0;
+}
+
+
+
+
+.home-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-height: 100vh;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 20px 40px;
+}
+
+.hero-section {
+    background: #f1f7f9;
+    border-radius: 16px;
+    border: 1px solid #E2E8F0;
+    text-align: center;
+    padding: 40px 24px;
+}
+
+.hero-pill {
+    display: inline-block;
+    background: #e6f7ef;
+    color: #0b7f58;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 99px;
+    margin-bottom: 14px;
+}
+
+.hero-title {
+    font-size: 28px;
+    line-height: 1.5;
+    margin: 6px auto 12px;
+    max-width: 760px;
+}
+
+.hero-des {
+    color: #64748b;
+    line-height: 1.7;
+    margin: 0 auto 24px;
+    max-width: 640px;
+}
+
+.hero-cta-btn {
+    display: inline-block;
+    background: var(--tab);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 10px;
+}
+
+.hero-cta-btn:hover {
+    background: #2f7a90;
+}
+
+.steps-heading {
+    margin: 0 0 14px;
+}
+
+.step-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.step-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.step-badge {
+    display: inline-block;
+    background: #e6f7ef;
+    color: #0b7f58;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.step-card h4 {
+    margin: 0 0 8px;
+}
+
+.step-card p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   الشريط العلوي (الهيدر)
+   ========================================================= */
+
+.topbar {
+    height: 56px;
+    background-color: var(--hdr);
+    border-bottom: 3px solid var(--hdr-line);
+    color: #ffffff;
+    padding: 0 0 0 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* يمين: أيقونة التطبيقات + شارة تجريبية بدل الشعار الرسمي */
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 18px;
+}
+
+.apps-icon {
+    display: grid;
+    grid-template-columns: repeat(2, 8px);
+    gap: 3px;
+}
+
+.apps-icon i {
+    display: block;
+    width: 8px;
+    height: 8px;
+    background: #ffffff;
+}
+
+.logo-badge {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* يسار: الإعدادات ثم الصورة ثم اسم الطالب، داخل مربع أفتح قليلاً */
+.topbar-left {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 22px;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.settings-icon {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.user-icon {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.user-icon::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--hdr);
+}
+
+.user-icon::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 21px;
+    width: 22px;
+    height: 14px;
+    border-radius: 50% 50% 0 0;
+    background: var(--hdr);
+}
+
+.student-name {
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   مسار التنقل والعنوان
+   ========================================================= */
+
+.banner-breadcrumb {
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #e0e0e0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.breadcrumb-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 25px;
+    border-bottom: 1px solid #e6e6e6;
+
+    font-size: 13px;
+    color: #555555;
+}
+
+.breadcrumb-right .crumb-link {
+    color: var(--link);
+    text-decoration: underline;
+}
+
+.breadcrumb-right .sep {
+    color: #9aa3a8;
+    font-size: 10px;
+}
+
+.banner-breadcrumb h2 {
+    font-size: 17px;
+    font-weight: 500;
+    margin: 0;
+    padding: 14px 25px;
+    color: #333333;
+}
+
+
+/* =========================================================
+   صفحة اختيار الفصل
+   ========================================================= */
+
+.term-frame {
+    background-color: var(--frame);
+    padding: 16px 22px 22px;
+}
+
+.term-panel {
+    background-color: #ffffff;
+    border: 1px solid #d4dae1;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+    min-height: 420px;
+}
+
+/* الإطار الرمادي يمتد حتى أسفل الصفحة (صفحة الفصل فقط) */
+body:has(.term-frame) {
+    display: flex;
+    flex-direction: column;
+}
+
+body:has(.term-frame) .term-frame {
+    flex: 1;
+    display: flex;
+}
+
+.term-frame .term-panel {
+    flex: 1;
+}
+
+.term-select-container {
+    width: 100%;
+    max-width: 520px;
+    padding: 24px 20px;
+}
+
+.term-form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.term-form-group label {
+    font-size: 13px;
+    font-weight: 400;
+    text-align: right;
+    margin-bottom: 6px;
+}
+
+#termselect {
+    width: 100%;
+    height: 38px;
+    padding: 0 12px 0 34px;
+
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: #ffffff;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M0 0h12L6 8z' fill='%23555'/></svg>");
+    background-repeat: no-repeat;
+    background-position: left 12px center;
+
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+
+    font-family: inherit;
+    font-size: 13px;
+    color: #333333;
+    text-align: right;
+    cursor: pointer;
+}
+
+/* عند اختيار فصل يتلوّن الإطار مثل النظام الحقيقي */
+#termselect:valid,
+#termselect:focus {
+    border-color: var(--tab);
+    box-shadow: 0 0 0 1px var(--tab);
+    outline: none;
+}
+
+#termselect:invalid {
+    color: #777777;
+}
+
+#contbtn {
+    align-self: flex-start;      /* في الصفحة العربية يعني الجهة اليمنى */
+    width: 105px;
+    height: 38px;
+    margin-top: 20px;
+
+    background: linear-gradient(to bottom, #ffffff, #d5d5d5);
+    border: 1px solid #a5a5a5;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    color: #222222;
+    cursor: pointer;
+}
+
+#contbtn:hover {
+    background: linear-gradient(to bottom, #eeeeee, #c9c9c9);
+}
+
+
+/* =========================================================
+   التبويبات
+   ========================================================= */
+
+.banner-tabs-bar {
+    height: 49px;
+    width: 100%;
+
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+
+    background-color: #f8f8f8;
+    border-bottom: 3px solid #b8c2cc;
+
+    padding: 0 20px;
+}
+
+.tab-btn {
+    padding: 0 22px;
+
+    background-color: transparent;
+    border: none;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: #555555;
+
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    background-color: var(--tab);
+    color: #ffffff;
+}
+
+.tab-btn:hover:not(.active) {
+    background-color: #eeeeee;
+}
+
+
+/* =========================================================
+   محتوى إدخال الأرقام المرجعية
+   ========================================================= */
+
+.registration-content {
+    background-color: #ffffff;
+    width: 100%;
+    min-height: 320px;
+    padding: 30px 4% 20px;
+}
+
+.registration-title {
+    font-size: 24px;
+    font-weight: 700;
+    text-align: right;
+    margin: 0 0 14px;
+    color: #222222;
+}
+
+.selected-term {
+    font-size: 16px;
+    font-weight: 700;
+    text-align: right;
+    margin-bottom: 40px;
+}
+
+.crn-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 560px;
+}
+
+.crn-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+.crn-field {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.crn-field label {
+    min-width: 130px;
+    font-size: 13px;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.crn-input {
+    width: 260px;
+    height: 36px;
+    padding: 0 12px;
+
+    border: 2px solid #888888;
+    border-radius: 4px;
+    background-color: #ffffff;
+
+    font-family: inherit;
+    font-size: 17px;
+    direction: ltr;
+    text-align: right;
+}
+
+.crn-input:focus {
+    outline: none;
+    border-color: var(--tab);
+}
+
+/* الرابط يمين الزر، والمجموعة كلها على الجهة اليمنى */
+.crn-action {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 22px;
+    width: 100%;
+}
+
+#addsummary {
+    min-width: 220px;
+    height: 40px;
+    padding: 6px 18px;
+
+    background: linear-gradient(to bottom, #8c8c8c, #4a4a4a);
+    border: 2px solid #333333;
+    border-radius: 10px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+#addsummary:hover {
+    background: linear-gradient(to bottom, #777777, #3a3a3a);
+}
+
+#addcrn {
+    color: #333333;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   الجدول والملخص
+   ========================================================= */
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    direction: rtl;
+    gap: 0;
+    width: calc(100% - 40px);
+    margin: 0 20px;
+    align-items: stretch;
+}
+
+.schedule-pane,
+.summary-pane {
+    background-color: #ffffff;
+    border: 1px solid #c6cacc;
+    min-width: 0;
+    overflow: auto;
+}
+
+.pane-head {
+    height: 35px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    background-color: #e8eaeb;
+    border-bottom: 1px solid #c6cacc;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.schedule-title {
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    background-color: #f0f1f2;
+    border-bottom: 1px solid #d0d3d5;
+}
+
+#scheduleTable,
+#summaryTable {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background-color: #ffffff;
+    font-size: 11px;
+}
+
+#scheduleTable th,
+#summaryTable th {
+    height: 31px;
+    background-color: #f0f1f2;
+    border: 1px solid #d0d3d5;
+    padding: 5px 3px;
+    text-align: center;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+#scheduleTable td,
+#summaryTable td {
+    height: 34px;
+    border: 1px solid var(--line);
+    padding: 5px 3px;
+    text-align: center;
+}
+
+#scheduleTable th:first-child {
+    width: 52px;
+}
+
+#scheduleTable td:first-child {
+    color: #666666;
+    background-color: #fafafa;
+}
+
+#summaryTable th {
+    font-size: 10px;
+    white-space: normal;
+}
+
+#summaryTable td {
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   شريط الإجمالي وزر التنفيذ
+   ========================================================= */
+
+.registrationfooter-bar {
+    width: calc(100% - 40px);
+    margin: 0 20px 20px;
+    min-height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 16px;
+    background-color: #eeeeee;
+    border: 1px solid #c6cacc;
+    border-top: 0;
+}
+
+.registrationfooter-bar span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#totalHours,
+#billHours {
+    color: #23828d;
+    font-size: 14px;
+}
+
+#submitBtn {
+    min-width: 85px;
+    height: 32px;
+    padding: 5px 16px;
+
+    background: linear-gradient(to bottom, #999999, #555555);
+    border: 1px solid #777777;
+    border-radius: 5px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+#submitBtn:hover {
+    background: linear-gradient(to bottom, #8a8a8a, #444444);
+}
+
+
+/* =========================================================
+   الشاشات الصغيرة
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .split {
+        grid-template-columns: 1fr;
+    }
+
+    .step-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .registration-title {
+        font-size: 20px;
+    }
+
+    .selected-term {
+        font-size: 15px;
+    }
+
+    .crn-field {
+        flex-wrap: wrap;
+    }
+
+    .crn-input {
+        width: 100%;
+    }
+
+    .crn-action {
+        flex-wrap: wrap;
+    }
+
+    #addsummary {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .banner-tabs-bar {
+        overflow-x: auto;
+    }
+
+    .tab-btn {
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 560px) {
+
+    .step-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-badge,
+    .student-name {
+        display: none;
+    }
+
+    .term-frame {
+        padding: 10px;
+    }
+
+    .hero-title {
+        font-size: 22px;
+    }
+}
+/* بطاقات المقررات داخل الجدول الزمني */
+#scheduleTable tbody td.has-course {
+    padding: 3px;
+    vertical-align: top;
+}
+
+.schedule-event {
+    border-radius: 3px;
+    padding: 6px 8px;
+    color: #ffffff;
+    font-size: 12px;
+    line-height: 1.4;
+    text-align: right;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+
+.schedule-event strong {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.schedule-event span {
+    display: block;
+    font-size: 11px;
+    opacity: 0.95;
+}
+
+/* أزرق للمسجل وأخضر للمعلق مثل الصورة الثانية */
+.schedule-event.is-registered {
+    background-color: #4f86c6;
+}
+
+.schedule-event.is-pending {
+    background-color: #6ea85a;
+}
+
+/* شارات الحالة في جدول الملخص */
+.status-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-badge.status-registered {
+    background-color: #dcebfa;
+    color: #1e4e8c;
+}
+
+.status-badge.status-pending {
+    background-color: #e2f3dc;
+    color: #2f661e;
+}
+
+/* زر الحذف في عمود الإجراء */
+.remove-course-btn {
+    padding: 4px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    border: 1px solid #c5ccd4;
+    background-color: #f8f9fa;
+    color: #222;
+    border-radius: 3px;
+}
+
+.remove-course-btn:hover {
+    background-color: #e9ecef;
+}
+/* شريط الرأس للجدول والملخص */
+.pane-head {
+    background-color: #d6d9dc;
+    color: #2b303a;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-bottom: 1px solid #b8bec4;
+}
+
+.schedule-title {
+    background-color: #f3f5f7;
+    color: #222;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-bottom: 1px solid #cfd4da;
+    font-size: 13px;
+}
+
+/* خلايا الجدول والملخص */
+#summaryTable,
+#scheduleTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    background-color: #ffffff;
+}
+
+#summaryTable th,
+#scheduleTable th {
+    background-color: #eceff2;
+    color: #2b303a;
+    font-weight: 700;
+    border: 1px solid #cfd4da;
+    padding: 7px 6px;
+    text-align: center;
+}
+
+#summaryTable td,
+#scheduleTable td {
+    border: 1px solid #d5dbe0;
+    padding: 6px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+#scheduleTable tbody td[data-day] {
+    height: 46px;
+    padding: 2px;
+    vertical-align: top;
+}
+
+/* بطاقات المقررات في الجدول الزمني مثل الصورة الثانية */
+.schedule-event {
+    position: relative;
+    height: 100%;
+    min-height: 40px;
+    border-radius: 2px;
+    padding: 4px 6px 4px 18px;
+    color: #ffffff;
+    font-size: 12px;
+    line-height: 1.3;
+    text-align: right;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.schedule-event::after {
+    content: "✓";
+    position: absolute;
+    top: 3px;
+    left: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    opacity: 0.95;
+}
+
+.schedule-event.is-registered {
+    background-color: #5b8ec9;
+    border: 1px solid #4676ae;
+}
+
+.schedule-event.is-pending {
+    background-color: #76ab5e;
+    border: 1px solid #5e9047;
+}
+
+.schedule-event strong {
+    display: block;
+    font-weight: 600;
+    text-decoration: underline;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.schedule-event span {
+    display: block;
+    font-size: 11px;
+    opacity: 0.92;
+}
+
+/* شارات الحالة في الملخص */
+.status-badge {
+    display: inline-block;
+    min-width: 56px;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status-badge.status-registered {
+    background-color: #d9ecff;
+    color: #24568c;
+    border: 1px solid #9ec5eb;
+}
+
+.status-badge.status-pending {
+    background-color: #dff2d6;
+    color: #36681e;
+    border: 1px solid #a8d494;
+}
+
+.status-badge.status-dropped {
+    background-color: #f8d7da;
+    color: #842029;
+    border: 1px solid #e6aeb4;
+}
+
+
+.action-select {
+    width: 100%;
+    max-width: 115px;
+    padding: 4px 6px;
+    font-size: 12px;
+    color: #222;
+    background-color: #ffffff;
+    border: 1px solid #9aa5b1;
+    border-radius: 2px;
+    cursor: pointer;
+}
+/* رسائل التنبيه داخل الصفحة بدلاً من alert المتصفح */
+.page-notice-area {
+    max-width: 1200px;
+    margin: 12px auto 0;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.page-notice {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.5;
+    border-right: 4px solid #4f86c6;
+    background-color: #eef5fc;
+    color: #1c3d63;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.page-notice.notice-success {
+    background-color: #e7f6e7;
+    color: #1d5724;
+    border-right-color: #2e8540;
+}
+
+.page-notice.notice-warning {
+    background-color: #fff8e6;
+    color: #6b4c00;
+    border-right-color: #d99b00;
+}
+
+.page-notice.notice-error {
+    background-color: #fdeaea;
+    color: #7c1d1d;
+    border-right-color: #c92a2a;
+}
+
+.page-notice-text {
+    white-space: pre-line;
+    flex: 1;
+}
+
+.page-notice-close {
+    background: transparent;
+    border: none;
+    color: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0 4px;
+    line-height: 1;
+}
+/* نافذة التأكيد داخل الصفحة */
+.confirm-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 16px;
+}
+
+.confirm-modal-overlay[hidden] {
+    display: none;
+}
+
+.confirm-modal-box {
+    background-color: #ffffff;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 380px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    border-top: 4px solid #c92a2a;
+    text-align: right;
+}
+
+.confirm-modal-title {
+    margin: 0 0 8px;
+    font-size: 16px;
+    color: #1e293b;
+}
+
+.confirm-modal-text {
+    margin: 0 0 18px;
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.confirm-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.confirm-btn-yes {
+    background-color: #c92a2a;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.confirm-btn-yes:hover {
+    background-color: #a61e1e;
+}
+
+.confirm-btn-no {
+    background-color: #f1f5f9;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.confirm-btn-no:hover {
+    background-color: #e2e8f0;
+}
+
+/* =========================================
+   Registration Page
+   ========================================= */
+
+.registration-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.registration-page [hidden] {
+    display: none !important;
+}
+
+/* CRN registration area */
+
+.registration-page .registration-content {
+    width: 100%;
+    min-height: 42vh;
+    padding: 30px 5% 25px;
+    background: #ffffff;
+}
+
+.registration-page .registration-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 18px;
+}
+
+.registration-page .selected-term {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+/* CRN inputs */
+
+.registration-page .crn-section {
+    width: 100%;
+    max-width: 520px;
+}
+
+.registration-page .crn-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.registration-page .crn-field {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.registration-page .crn-field label {
+    min-width: 145px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.registration-page .crn-input {
+    width: 280px;
+    height: 36px;
+    border: 2px solid #888;
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 0 10px;
+    direction: ltr;
+    text-align: right;
+}
+
+.registration-page .crn-action {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+}
+
+.registration-page #addcrn {
+    font-size: 15px;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+.registration-page #addsummary {
+    width: 220px;
+    height: 42px;
+    background: linear-gradient(#929292, #494949);
+    border: 2px solid #555;
+    border-radius: 10px;
+    color: white;
+}
+
+/* Lower section */
+
+.registration-page .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    direction: rtl;
+    gap: 5px;
+    width: 100%;
+    margin: auto 0 0;
+    min-height: 310px;
+    border-top: 2px solid #b8bec4;
+}
+
+.registration-page .schedule-pane,
+.registration-page .summary-pane {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 330px;
+    overflow: hidden;
+    border: 1px solid #bfc3c7;
+    background: #fff;
+}
+
+/* Schedule tabs */
+
+.registration-page .rg-tabs {
+    display: flex;
+    align-items: stretch;
+    min-height: 30px;
+    background: #f1f2f3;
+    border-bottom: 1px solid #bbb;
+}
+
+.registration-page .rg-tab {
+    background: transparent;
+    border: none;
+    padding: 6px 15px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.registration-page .rg-tab.active {
+    background: var(--tab);
+    color: #ffffff;
+}
+
+.registration-page .schedule-title {
+    background: #f4f4f4;
+    padding: 7px 10px;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+/* Scrollable schedule */
+
+.registration-page .pane-body {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+}
+
+.registration-page #scheduleTable {
+    width: 100%;
+    min-width: 450px;
+    border-collapse: collapse;
+}
+
+.registration-page #scheduleTable th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: #f5f5f5;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.registration-page #scheduleTable td {
+    height: 42px;
+    border: 1px solid #d5d5d5;
+}
+
+/* Summary */
+
+.registration-page .pane-head {
+    min-height: 30px;
+    height: 30px;
+    padding: 5px 10px;
+    background: linear-gradient(#eeeeee, #b8b8b8);
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.registration-page .summary-body {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+}
+
+.registration-page #summaryTable {
+    min-width: 620px;
+    width: 100%;
+    table-layout: fixed;
+}
+
+.registration-page #summaryTable th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: #f5f5f5;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.registration-page #summaryTable td {
+    font-size: 11px;
+    height: 42px;
+}
+
+.registration-page #summaryTable td:first-child {
+    text-decoration: underline;
+}
+
+/* Status */
+
+.registration-page .status-badge.status-registered {
+    background: #d8f5b4;
+    color: #3d621e;
+    border: none;
+    border-radius: 5px;
+}
+
+.registration-page .status-badge.status-pending {
+    background: #fff1b8;
+    color: #795c00;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Schedule events */
+
+.registration-page .schedule-event.is-registered {
+    background: #629cc7;
+}
+
+.registration-page .schedule-event.is-pending {
+    background: #86b96e;
+}
+
+.registration-page .schedule-event.is-pending::after {
+    content: "";
+}
+
+/* Total hours */
+
+.registration-page .sum-foot {
+    background: #eeeeee;
+    border-top: 1px solid #bbb;
+    padding: 8px;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.registration-page .registrationfooter-bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    min-height: 42px;
+    margin: 0;
+    padding: 5px 10px;
+    background: #f5f5f5;
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+.registration-page .registrationfooter-bar label {
+    font-size: 12px;
+}
+
+.registration-page #submitBtn {
+    min-width: 85px;
+    height: 30px;
+}
+
+.registration-page .boards {
+    background: #eeeeee;
+    border-top: 1px solid #ccc;
+    padding: 5px 12px;
+    font-size: 12px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --hdr: #528fa4;          
+    --hdr-line: #c8a46a;    
+    --tab: #3b8ea5;       
+    --link: #4a8ca0;       
+    --frame: #b4bfcc;      
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+    direction: rtl;
+    min-height: 100vh;
+}
+
+
+.note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #FEF3C7;
+    border: 1px solid #F59E0B;
+    color: #78350F;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.note-badge {
+    background-color: #D97706;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.note-text {
+    margin: 0;
+}
+
+
+body > .note {
+    border-radius: 0;
+    border-width: 0 0 1px 0;
+}
+
+
+
+
+.home-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-height: 100vh;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 20px 40px;
+}
+
+.hero-section {
+    background: #f1f7f9;
+    border-radius: 16px;
+    border: 1px solid #E2E8F0;
+    text-align: center;
+    padding: 40px 24px;
+}
+
+.hero-pill {
+    display: inline-block;
+    background: #e6f7ef;
+    color: #0b7f58;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 99px;
+    margin-bottom: 14px;
+}
+
+.hero-title {
+    font-size: 28px;
+    line-height: 1.5;
+    margin: 6px auto 12px;
+    max-width: 760px;
+}
+
+/* Mobile */
+
+@media (max-width: 850px) {
+
+    .registration-page .split {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-page .registration-title {
+        font-size: 20px;
+    }
+
+    .registration-page .crn-field {
+        flex-wrap: wrap;
+    }
+
+    .registration-page .crn-input {
+        width: 100%;
+    }
+
+    .registration-page .crn-action {
+        flex-wrap: wrap;
+    }
+
+    .registration-page .registration-content {
+        min-height: 350px;
+    }
+
+}
+.registration-page .invalid-crn {
+    border: 1px solid #b42318 !important;
+    background: #fff5f5;
+}
+
+.registration-page .crn-error {
+    color: #a52222;
+}
+
+.registration-page .status-error {
+    background: #f9dddd;
+    color: #a52222;
+    white-space: normal;
+}
+
+.registration-page .registration-error-row td:first-child {
+    background: #f9dddd;
+    color: #a52222;
+}
+
+.registration-page .page-notice.notice-error {
+    background: #f9dddd;
+    color: #a52222;
+    border: 1px solid #e5aaaa;
+}
+
+.registration-page .notice-error .page-notice-text::before {
+    content: "⚠ ";
+}
+/* =====================================
+   Registration Errors
+===================================== */
+
+.registration-page .invalid-crn {
+    border: 1px solid #a94442 !important;
+    background-color: #fff5f5;
+    outline-color: #a94442;
+}
+
+.registration-page .crn-preview {
+    font-size: 13px;
+    color: #555;
+    margin-top: 5px;
+}
+
+.registration-page .crn-preview.crn-error {
+    color: #a94442;
+    font-weight: 500;
+}
+
+/* Error notifications */
+
+.registration-page .page-notice.notice-error {
+    background-color: #f2dede;
+    color: #a94442;
+    border: 1px solid #ebccd1;
+    border-radius: 3px;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.registration-page .notice-error .page-notice-text::before {
+    content: "!";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background-color: #a94442;
+    color: white;
+    font-weight: bold;
+    margin-inline-end: 8px;
+}
+
+.registration-page .notice-error .page-notice-close {
+    color: #a94442;
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Registration status */
+
+.registration-page .status-error {
+    display: inline-block;
+    background-color: #f2dede;
+    color: #a94442;
+    border: 1px solid #ebccd1;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    white-space: normal;
+}
+
+.registration-page .status-registered {
+    background-color: #dff0d8;
+    color: #3c763d;
+    border: 1px solid #d6e9c6;
+}
+
+.registration-page .status-pending {
+    background: repeating-linear-gradient(
+        -45deg,
+        #eeeeee,
+        #eeeeee 5px,
+        #dddddd 5px,
+        #dddddd 10px
+    );
+
+    color: #444;
+    border: 1px solid #ccc;
+}
+
+/* Failed course row */
+
+.registration-page .registration-error-row td:first-child {
+    background-color: #f2dede;
+    color: #a94442;
+}
+
+/* Search results table */
+
+.registration-page .course-search-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.registration-page .course-search-table th {
+    background-color: #eeeeee;
+    color: #333;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    text-align: right;
+}
+
+.registration-page .course-search-table td {
+    padding: 9px;
+    border: 1px solid #dddddd;
+    white-space: pre-line;
+}
+
+.registration-page .course-search-table tbody tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+.registration-page .search-closed {
+    color: #a94442;
+    background-color: #f2dede;
+}
+
+.registration-page .search-open {
+    color: #3c763d;
+}
+
+.registration-page .schedule-detail {
+    padding: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+/* Bottom registration bar */
+
+.registration-page .rg-bottom {
+    display: flex !important;
+    flex-direction: row !important;
+    direction: ltr !important;
+    justify-content: space-between !important;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 12px;
+    background: #f5f5f5;
+    border-top: 1px solid #ccc;
+}
+
+.registration-page .rg-bottom .left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    direction: ltr;
+    gap: 12px;
+    margin-right: auto;
+    margin-left: 0;
+    order: 0;
+}
+
+.registration-page .rg-bottom .left label {
+    direction: rtl;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+}
+
+.registration-page #submitBtn {
+    min-width: 95px;
+    height: 32px;
+    padding: 5px 20px;
+    background: linear-gradient(#999, #454545);
+    color: white;
+    border: 1px solid #666;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registration-page #submitBtn:hover {
+    background: linear-gradient(#777, #333);
+}
+
+.registration-page .rg-bottom .boards {
+    order: 1;
+    margin-left: auto;
+    direction: rtl;
+}
+/* Course search controls */
+
+.registration-page #searchPanel .search-row {
+    display: flex;
+    flex-direction: row;
+    direction: rtl;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+/* Search input and dropdowns */
+
+.registration-page #q,
+.registration-page #subjectFilter,
+.registration-page #campusFilter {
+    height: 38px;
+    padding: 8px 12px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #333;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.registration-page #q {
+    width: 300px;
+}
+
+.registration-page #subjectFilter {
+    width: 200px;
+    cursor: pointer;
+}
+
+.registration-page #campusFilter {
+    width: 240px;
+    cursor: pointer;
+}
+
+/* Focus effect */
+
+.registration-page #q:focus,
+.registration-page #subjectFilter:focus,
+.registration-page #campusFilter:focus {
+    border-color: #52899c;
+    outline: none;
+    box-shadow: 0 0 3px #52899c;
+}
+
+/* Search button */
+
+.registration-page #searchBtn {
+    height: 38px;
+    min-width: 100px;
+    padding: 8px 24px;
+    background: linear-gradient(#999, #454545);
+    border: 1px solid #666;
+    border-radius: 4px;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registration-page #searchBtn:hover {
+    background: linear-gradient(#777, #333);
+}
+
+/* Search results */
+
+.registration-page #results {
+    width: 100%;
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+.registration-page .course-search-table th {
+    background: linear-gradient(#f5f5f5, #e5e5e5);
+    font-weight: 600;
+    padding: 12px;
+}
+
+.registration-page .course-search-table td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+/* Responsive search controls */
+
+@media (max-width: 850px) {
+    .registration-page #q,
+    .registration-page #subjectFilter,
+    .registration-page #campusFilter {
+        width: 100%;
+    }
+}
+.registration-page #submitBtn,
+.registration-page #searchBtn,
+.registration-page #addsummary {
+    background: linear-gradient(#f5f5f5, #dedede);
+    color: #333333;
+    border: 1px solid #aaaaaa;
+    border-radius: 3px;
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.registration-page #submitBtn:hover,
+.registration-page #searchBtn:hover,
+.registration-page #addsummary:hover {
+    background: #d5d5d5;
+}
+/* Confirmation window */
+
+.registration-page #confirmModal {
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.registration-page .confirm-modal-box {
+    width: 380px;
+    max-width: 90%;
+    padding: 0 0 15px;
+    background: #fff;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+}
+
+.registration-page .confirm-modal-box h3 {
+    background: linear-gradient(#f5f5f5, #dedede);
+    border-bottom: 1px solid #bbb;
+    color: #333;
+    font-size: 14px;
+    font-weight: normal;
+    padding: 10px 15px;
+    margin: 0;
+}
+
+.registration-page #confirmModalMessage {
+    font-size: 13px;
+    font-weight: normal;
+    color: #333;
+    line-height: 1.8;
+    padding: 18px 15px;
+    margin: 0;
+}
+
+.registration-page #confirmYesBtn,
+.registration-page #confirmNoBtn {
+    background: linear-gradient(#f7f7f7, #e3e3e3);
+    color: #333;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: normal;
+    min-width: 65px;
+    padding: 6px 15px;
+    margin-inline-start: 10px;
+    cursor: pointer;
+}
+
+.registration-page #confirmYesBtn:hover,
+.registration-page #confirmNoBtn:hover {
+    background: #d5d5d5;
+}
+/* Registration status labels */
+
+.registration-page #summaryTable .status-badge {
+    display: inline-block;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: normal;
+    padding: 3px 7px;
+    border: none;
+    border-radius: 2px;
+    line-height: 1.4;
+    box-shadow: none;
+}
+
+.registration-page #summaryTable .status-registered {
+    background: #e2efce;
+    color: #426b28;
+}
+
+.registration-page #summaryTable .status-pending {
+    background: repeating-linear-gradient(
+        -45deg,
+        #eeeeee,
+        #eeeeee 4px,
+        #e0e0e0 4px,
+        #e0e0e0 8px
+    );
+    color: #555;
+}
+
+.registration-page #summaryTable .status-dropped {
+    background: #eeeeee;
+    color: #666666;
+}
+
+.registration-page #summaryTable .status-error {
+    background: #f2dede;
+    color: #a94442;
+}
+
+/* Action dropdown */
+
+.registration-page #summaryTable .action-select {
+    height: 26px;
+    width: 100%;
+    padding: 2px 5px;
+    background-color: #fff;
+    border: 1px solid #bbb;
+    border-radius: 2px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: normal;
+    color: #333;
+}
+/* CRN registration form */
+
+.registration-page .registration-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.registration-page .selected-term {
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.registration-page .crn-field label {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.registration-page .crn-input {
+    width: 220px;
+    height: 30px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    font-size: 13px;
+    padding: 4px 8px;
+    box-sizing: border-box;
+}
+
+.registration-page #addcrn {
+    color: #39788e;
+    font-size: 12px;
+    font-weight: normal;
+    text-decoration: underline;
+}
+
+.registration-page #addsummary {
+    background: #52899c;
+    color: white;
+    border: 1px solid #46798b;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: normal;
+    width: auto;
+    min-width: 140px;
+    height: 30px;
+    padding: 5px 15px;
+    box-shadow: none;
+}
+
+.registration-page #addsummary:hover {
+    background: #43798c;
+}
+
+.registration-page .crn-action {
+    gap: 12px;
+    margin-top: 15px;
+}
+.registration-page #addsummary {
+    background: linear-gradient(#f5f5f5, #dedede);
+    color: #333333;
+    border: 1px solid #aaaaaa;
+}
+
+.registration-page #addsummary:hover {
+    background: #d5d5d5;
+}
+/* Vertical Splitter */
+
+.registration-page .split {
+    display: flex !important;
+    flex-direction: row !important;
+    direction: ltr;
+    align-items: stretch;
+    gap: 0;
+    width: 100%;
+    height: 350px;
+    min-height: 350px;
+}
+
+.registration-page .summary-pane {
+    order: 1;
+    flex: 1;
+    width: auto;
+    height: 100%;
+    min-width: 0;
+    direction: rtl;
+}
+
+.registration-page .schedule-pane {
+    order: 3;
+    flex: 1;
+    width: auto;
+    height: 100%;
+    min-width: 0;
+    direction: rtl;
+}
+
+.registration-page .splitter-control {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 10px;
+    width: 10px;
+    background: linear-gradient(
+        to right,
+        #eeeeee,
+        #bcbcbc,
+        #eeeeee
+    );
+    border-left: 1px solid #b5b5b5;
+    border-right: 1px solid #b5b5b5;
+}
+
+.registration-page .splitter-control button {
+    width: 10px;
+    height: 25px;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #bcbcbc;
+    border-radius: 0;
+    background: linear-gradient(#fafafa, #cccccc);
+    color: #444444;
+    font-size: 7px;
+    cursor: pointer;
+}
+
+.registration-page .splitter-control button:hover {
+    background: #b5b5b5;
+}
+
+.registration-page .split.summary-expanded .schedule-pane {
+    display: none;
+}
+
+.registration-page .split.schedule-expanded .summary-pane {
+    display: none;
+}
+
+.registration-page .split .pane-body {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+}
+
+.registration-page .split .sum-foot {
+    margin-top: auto;
+}
+
+/* Schedule Details */
+
+.registration-page #detPane {
+    direction: rtl;
+    background: #ffffff;
+    padding: 8px;
+    overflow: auto;
+    font-size: 13px;
+    color: #333333;
+}
+
+.registration-page .detail-course {
+    border-bottom: 1px solid #cccccc;
+    padding: 10px 5px;
+    margin-bottom: 5px;
+    background: #ffffff;
+}
+
+.registration-page .detail-header {
+    cursor: pointer;
+    padding: 8px 4px;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.registration-page .detail-name {
+    color: #376e85;
+    text-decoration: underline;
+    font-weight: 600;
+    margin-left: 7px;
+}
+
+.registration-page .detail-code {
+    border-right: 2px solid #52899c;
+    padding-right: 7px;
+}
+
+.registration-page .detail-status {
+    float: left;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 10px;
+}
+
+.registration-page .detail-status.registered {
+    background: #d9f5b3;
+    color: #354b24;
+}
+
+.registration-page .detail-status.pending {
+    background: #eeeeee;
+    color: #555555;
+}
+
+.registration-page .detail-info {
+    background: #eceef1;
+    padding: 6px 8px;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.registration-page .detail-meeting {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 6px 3px;
+}
+
+.registration-page .detail-time {
+    direction: ltr;
+    background: #e4ebef;
+    padding: 4px 7px;
+}
+
+.registration-page .detail-week {
+    display: inline-flex;
+    direction: rtl;
+}
+
+.registration-page .detail-day {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 23px;
+    background: #ffffff;
+    border: 1px solid #b5b5b5;
+    margin-left: -1px;
+    color: #333333;
+    font-size: 12px;
+}
+
+.registration-page .detail-day.active {
+    background: #284d59;
+    color: #ffffff;
+}
+
+.registration-page .detail-instructor,
+.registration-page .detail-crn {
+    padding: 4px 3px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.registration-page .detail-link {
+    color: #376e85;
+    text-decoration: underline;
+}
+
+.registration-page .detail-crn {
+    font-weight: 600;
+}

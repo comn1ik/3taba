@@ -1,0 +1,1640 @@
+function showNotice(message, type = "info", durationMs = 4500) {
+
+    const area = document.getElementById("pageNoticeArea");
+
+    if (!area) return;
+
+    const notice = document.createElement("div");
+
+    notice.className = `page-notice notice-${type}`;
+
+    const text = document.createElement("div");
+
+    text.className = "page-notice-text";
+    text.textContent = message;
+
+    const close = document.createElement("button");
+
+    close.type = "button";
+    close.className = "page-notice-close";
+    close.textContent = "×";
+    close.setAttribute("aria-label", "إغلاق التنبيه");
+
+    close.onclick = () => notice.remove();
+
+    notice.append(text, close);
+    area.prepend(notice);
+
+    if (durationMs > 0) {
+        setTimeout(() => notice.remove(), durationMs);
+    }
+}
+
+function askConfirmation(message) {
+
+    return new Promise(resolve => {
+
+        const modal = document.getElementById("confirmModal");
+
+        const text = document.getElementById(
+            "confirmModalMessage"
+        );
+
+        const yes = document.getElementById("confirmYesBtn");
+
+        const no = document.getElementById("confirmNoBtn");
+
+        if (!modal || !text || !yes || !no) {
+
+            resolve(window.confirm(message));
+
+            return;
+        }
+
+        text.textContent = message;
+
+        modal.hidden = false;
+
+        function finish(result) {
+
+            modal.hidden = true;
+
+            yes.onclick = null;
+            no.onclick = null;
+
+            resolve(result);
+        }
+
+        yes.onclick = () => finish(true);
+
+        no.onclick = () => finish(false);
+    });
+}
+
+document.addEventListener("DOMContentLoaded", async () => {
+
+    const MAX_CREDITS = 19;
+    const MIN_CREDITS = 12;
+
+    const ERROR_STATUS = "أخطاء تحول دون التسجيل";
+
+    const STORAGE_KEY = "registeredSummaryCourses";
+
+    const crnInputs = document.getElementById("crnInputs");
+
+    const addCrnBtn = document.getElementById("addcrn");
+
+    const addSummaryBtn = document.getElementById("addsummary");
+
+    const submitBtn = document.getElementById("submitBtn");
+
+    const summaryBody = document.querySelector(
+        "#summaryTable tbody"
+    );
+
+    const scheduleBody = document.getElementById("scheduleBody");
+
+    let availableCourses = [];
+
+    let summaryCourses = JSON.parse(
+        localStorage.getItem(STORAGE_KEY) || "[]"
+    );
+
+    const savedTerm = JSON.parse(
+        localStorage.getItem("selectedTerm") || "null"
+    );
+
+    document.getElementById("minH").textContent = MIN_CREDITS;
+
+    document.getElementById("maxH").textContent = MAX_CREDITS;
+
+    // =====================================
+    // Selected term
+    // =====================================
+
+    if (savedTerm?.label) {
+
+        document.querySelectorAll(".selected-term")
+            .forEach(element => {
+
+                element.textContent =
+                    `الفصل الدراسي: ${savedTerm.label}`;
+            });
+
+        document.getElementById("scheduleTitle").textContent =
+            `جدول الشعب لـ ${savedTerm.label}`;
+    }
+
+    // =====================================
+    // Build weekly schedule
+    // =====================================
+
+    if (scheduleBody) {
+
+        scheduleBody.replaceChildren();
+
+        for (let hour = 0; hour < 24; hour++) {
+
+            const tr = document.createElement("tr");
+
+            tr.dataset.hour = hour;
+
+            tr.insertCell().textContent =
+                `${hour % 12 || 12}:00 ${hour < 12 ? "ص" : "م"}`;
+
+            for (let day = 0; day < 7; day++) {
+
+                tr.insertCell().dataset.day = day;
+            }
+
+            scheduleBody.appendChild(tr);
+        }
+    }
+
+    // =====================================
+    // Load original course data
+    // =====================================
+
+    addSummaryBtn.disabled = true;
+
+    submitBtn.disabled = true;
+
+    try {
+
+        availableCourses = await CourseDataStore.loadCourses();
+
+        summaryCourses = summaryCourses.map(course => {
+
+            const updated = availableCourses.find(c =>
+
+                String(c.crn) === String(course.crn)
+            );
+
+            return updated
+
+                ? { ...course, ...updated }
+
+                : course;
+        });
+
+        addSummaryBtn.disabled = false;
+
+        submitBtn.disabled = false;
+
+    } catch (error) {
+
+        console.error(error);
+
+        showNotice(
+            "تعذر قراءة بيانات المقررات من ملف data/course.json.",
+            "error",
+            0
+        );
+    }
+
+    // =====================================
+    // Helper functions
+    // =====================================
+
+    function saveSummary() {
+
+        localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify(summaryCourses)
+        );
+    }
+
+    function clearNotices() {
+
+        document.getElementById("pageNoticeArea")
+            ?.replaceChildren();
+    }
+
+    function isActive(course) {
+
+        return course.status === "مسجل" ||
+
+               course.status === "معلق";
+    }
+
+    function findCourse(crn) {
+
+        return availableCourses.find(course =>
+
+            String(course.crn) === String(crn)
+        );
+    }
+
+    function getCrnInputs() {
+
+        return Array.from(
+
+            crnInputs.querySelectorAll(".crn-input")
+        );
+    }
+
+    function courseLabel(course) {
+
+        return [
+
+            course.subject,
+
+            course.courseNumber
+
+        ].filter(Boolean).join(" ");
+    }
+
+    // Compare course identity, not section number
+
+    function isSameCourse(first, second) {
+
+        const subject1 = String(
+            first.subject ?? ""
+        ).trim().toUpperCase();
+
+        const subject2 = String(
+            second.subject ?? ""
+        ).trim().toUpperCase();
+
+        const number1 = String(
+            first.courseNumber ?? ""
+        ).trim();
+
+        const number2 = String(
+            second.courseNumber ?? ""
+        ).trim();
+
+        return Boolean(
+
+            subject1 &&
+
+            subject2 &&
+
+            number1 &&
+
+            number2 &&
+
+            subject1 === subject2 &&
+
+            number1 === number2
+        );
+    }
+
+    // =====================================
+    // Add another CRN field
+    // =====================================
+
+    function addAnotherCrnField() {
+
+        const index = getCrnInputs().length + 1;
+
+        const field = document.createElement("div");
+
+        field.className = "crn-field";
+
+        const label = document.createElement("label");
+
+        label.htmlFor = `crn${index}`;
+
+        label.textContent = "الرقم المرجعي للمقرر";
+
+        const input = document.createElement("input");
+
+        input.type = "text";
+
+        input.id = `crn${index}`;
+
+        input.className = "crn-input";
+
+        input.inputMode = "numeric";
+
+        input.autocomplete = "off";
+
+        const preview = document.createElement("span");
+
+        preview.className = "crn-preview";
+
+        field.append(label, input, preview);
+
+        crnInputs.appendChild(field);
+
+        input.focus();
+    }
+
+    // =====================================
+    // CRN validation and preview
+    // =====================================
+
+    function previewInput(input, invalid = false) {
+
+        const crn = input.value.trim();
+
+        const found = findCourse(crn);
+
+        let preview = input.parentElement.querySelector(
+            ".crn-preview"
+        );
+
+        if (!preview) {
+
+            preview = document.createElement("span");
+
+            preview.className = "crn-preview";
+
+            input.parentElement.appendChild(preview);
+        }
+
+        input.classList.toggle("invalid-crn", invalid);
+
+        input.setAttribute(
+            "aria-invalid",
+            String(invalid)
+        );
+
+        preview.classList.toggle("crn-error", invalid);
+
+        if (invalid) {
+
+            preview.textContent =
+                "الرقم المرجعي للمقرر غير صحيح";
+
+        } else {
+
+            preview.textContent = found?.title || "";
+        }
+    }
+
+    crnInputs.addEventListener("input", event => {
+
+        if (!event.target.matches(".crn-input")) return;
+
+        previewInput(event.target);
+    });
+
+    // =====================================
+    // Check exact time conflicts
+    // =====================================
+
+    function findTimeConflict(course, acceptedCourses) {
+
+        return acceptedCourses.find(other => {
+
+            if (
+                String(other.crn) === String(course.crn)
+            ) {
+
+                return false;
+            }
+
+            return (course.slots || []).some(a => {
+
+                return (other.slots || []).some(b => {
+
+                    const validTimes =
+
+                        Number.isFinite(a.start) &&
+
+                        Number.isFinite(a.end) &&
+
+                        Number.isFinite(b.start) &&
+
+                        Number.isFinite(b.end) &&
+
+                        a.end > a.start &&
+
+                        b.end > b.start;
+
+                    if (!validTimes) return false;
+
+                    return (
+
+                        a.day === b.day &&
+
+                        a.start < b.end &&
+
+                        b.start < a.end
+                    );
+                });
+            });
+        });
+    }
+
+    // =====================================
+    // Registration restrictions
+    // =====================================
+
+    function validateCourse(course, acceptedCourses) {
+
+        const errors = [];
+
+        const label = courseLabel(course);
+
+        // 1. Invalid CRN
+
+        if (!findCourse(course.crn)) {
+
+            errors.push(
+                `الرقم المرجعي للمقرر ${course.crn} غير صحيح أو غير موجود.`
+            );
+
+            return errors;
+        }
+
+        // 2. Duplicate CRN
+
+        const duplicateCRN = acceptedCourses.find(c =>
+
+            String(c.crn) === String(course.crn)
+        );
+
+        if (duplicateCRN) {
+
+            errors.push(
+                `الرقم المرجعي للمقرر ${course.crn} مسجل مسبقاً.`
+            );
+        }
+
+        // 3. Duplicate course with different CRN
+
+        const duplicateCourse = acceptedCourses.find(c =>
+
+            isSameCourse(c, course) &&
+
+            String(c.crn) !== String(course.crn)
+        );
+
+        if (duplicateCourse) {
+
+            errors.push(
+                `تكرار المقرر: ${label} CRN ${course.crn}، المقرر مسجل مسبقاً بالرقم المرجعي CRN ${duplicateCourse.crn}`
+            );
+        }
+
+        // 4. Closed section
+
+        if (
+
+            course.seatsAvailable != null &&
+
+            course.seatsAvailable !== "" &&
+
+            Number(course.seatsAvailable) <= 0
+
+        ) {
+
+            errors.push(
+                `الشعبة مغلقة: ${label} CRN ${course.crn}`
+            );
+        }
+
+        // 5. Time conflict
+
+        const conflict = findTimeConflict(
+            course,
+            acceptedCourses
+        );
+
+        if (conflict) {
+
+            errors.push(
+                `${label} الرقم المرجعي للمقرر ${course.crn}: تعارض الوقت مع الرقم المرجعي للمقرر CRN ${conflict.crn}`
+            );
+        }
+
+        // 6. Maximum credit hours
+
+        const registeredHours = acceptedCourses.reduce(
+
+            (sum, c) => sum + Number(c.credits || 0),
+
+            0
+        );
+
+        if (
+
+            registeredHours + Number(course.credits || 0)
+
+            > MAX_CREDITS
+
+        ) {
+
+            errors.push(
+                `تجاوز الحد الأقصى للساعات المعتمدة: ${label} CRN ${course.crn}`
+            );
+        }
+
+        // Additional restrictions can be added here.
+
+        return errors;
+    }
+
+    // =====================================
+    // Add courses to summary
+    // =====================================
+
+    function handleAddToSummary() {
+
+        clearNotices();
+
+        const inputs = getCrnInputs().filter(input =>
+
+            input.value.trim()
+        );
+
+        if (!inputs.length) {
+
+            showNotice(
+                "يرجى إدخال الرقم المرجعي للمقرر.",
+                "error",
+                0
+            );
+
+            return;
+        }
+
+        for (const input of inputs) {
+
+            const crn = input.value.trim();
+
+            const found = findCourse(crn);
+
+            // Invalid CRN
+
+            if (!found) {
+
+                previewInput(input, true);
+
+                showNotice(
+                    `الرقم المرجعي للمقرر ${crn} غير صحيح أو غير موجود.`,
+                    "error",
+                    0
+                );
+
+                continue;
+            }
+
+            // Prevent adding the same CRN twice
+
+            const duplicate = summaryCourses.some(c =>
+
+                String(c.crn) === crn &&
+
+                c.status !== "تم سحبه"
+            );
+
+            if (duplicate) {
+
+                showNotice(
+                    `الرقم المرجعي للمقرر ${crn} مضاف مسبقاً.`,
+                    "error",
+                    0
+                );
+
+                continue;
+            }
+
+            // Add pending course
+
+            summaryCourses.push({
+
+                ...found,
+
+                status: "معلق",
+
+                errors: []
+            });
+
+            input.value = "";
+
+            previewInput(input);
+        }
+
+        saveSummary();
+
+        renderAll();
+    }
+
+    // =====================================
+    // Submit registration
+    // =====================================
+
+    function handleSubmitRegistration() {
+
+        clearNotices();
+
+        const pendingCourses = summaryCourses.filter(c =>
+
+            c.status === "معلق"
+        );
+
+        const acceptedCourses = summaryCourses.filter(c =>
+
+            c.status === "مسجل"
+        );
+
+        if (!pendingCourses.length) {
+
+            showNotice(
+                "لا توجد تغييرات لتنفيذها.",
+                "info"
+            );
+
+            return;
+        }
+
+        let succeeded = 0;
+
+        let failed = 0;
+
+        for (const course of pendingCourses) {
+
+            const errors = validateCourse(
+                course,
+                acceptedCourses
+            );
+
+            course.errors = errors;
+
+            if (errors.length) {
+
+                course.status = ERROR_STATUS;
+
+                failed++;
+
+                errors.forEach(message => {
+
+                    showNotice(
+                        message,
+                        "error",
+                        0
+                    );
+                });
+
+            } else {
+
+                course.status = "مسجل";
+
+                acceptedCourses.push(course);
+
+                succeeded++;
+            }
+        }
+
+        if (failed > 0 && succeeded === 0) {
+
+            showNotice(
+                "لم نتمكن من القيام بالتغييرات المطلوبة. جدولك لم يتغير.",
+                "error",
+                0
+            );
+
+        } else if (failed > 0) {
+
+            showNotice(
+                "تم تنفيذ بعض التغييرات وتعذر تسجيل بعض المقررات.",
+                "error",
+                0
+            );
+
+        } else {
+
+            showNotice(
+                "تم حفظ التغييرات بنجاح في المحاكاة.",
+                "success"
+            );
+        }
+
+        saveSummary();
+
+        renderAll();
+    }
+
+    // =====================================
+    // Render summary table
+    // =====================================
+
+    function renderSummaryTable() {
+
+        summaryBody.replaceChildren();
+
+        summaryCourses.forEach(course => {
+
+            const tr = document.createElement("tr");
+
+            const status = course.status;
+
+            const hasError = status === ERROR_STATUS;
+
+            if (hasError) {
+
+                tr.classList.add(
+                    "registration-error-row"
+                );
+            }
+
+            const values = [
+
+                course.title,
+
+                courseLabel(course),
+
+                hasError || status === "تم سحبه"
+
+                    ? 0
+
+                    : course.credits,
+
+                course.crn,
+
+                course.scheduleType || "-"
+            ];
+
+            values.forEach(value => {
+
+                const td = tr.insertCell();
+
+                td.textContent = value ?? "-";
+            });
+
+            // Status badge
+
+            const statusCell = tr.insertCell();
+
+            const badge = document.createElement("span");
+
+            badge.className = "status-badge";
+
+            badge.textContent = status;
+
+            if (status === "مسجل") {
+
+                badge.classList.add("status-registered");
+
+            } else if (status === "معلق") {
+
+                badge.classList.add("status-pending");
+
+            } else if (hasError) {
+
+                badge.classList.add("status-error");
+
+                badge.title = (course.errors || []).join("\n");
+
+            } else {
+
+                badge.classList.add("status-dropped");
+            }
+
+            statusCell.appendChild(badge);
+
+            // Action dropdown
+
+            const actionCell = tr.insertCell();
+
+            const select = document.createElement("select");
+
+            select.className = "action-select";
+
+            if (status === "معلق") {
+
+                select.add(
+
+                    new Option(
+                        "**مسجل على الويب**",
+                        "none"
+                    )
+                );
+
+                select.add(
+
+                    new Option("إزالة", "remove")
+                );
+
+            } else if (status === "مسجل") {
+
+                select.add(
+
+                    new Option("لا يوجد", "none")
+                );
+
+                select.add(
+
+                    new Option("سحب المقرر", "drop")
+                );
+
+            } else if (hasError) {
+
+                select.add(
+
+                    new Option("اختر إجراء", "none")
+                );
+
+                select.add(
+
+                    new Option("إزالة", "remove")
+                );
+
+                select.add(
+
+                    new Option("إعادة المحاولة", "retry")
+                );
+
+            } else {
+
+                select.add(
+
+                    new Option("لا يوجد", "none")
+                );
+
+                select.add(
+
+                    new Option("إزالة", "remove")
+                );
+            }
+
+            actionCell.appendChild(select);
+
+            // Handle actions
+
+            select.addEventListener("change", async () => {
+
+                const action = select.value;
+
+                if (action === "none") return;
+
+                if (action === "retry") {
+
+                    course.status = "معلق";
+
+                    course.errors = [];
+
+                    clearNotices();
+
+                } else {
+
+                    const message = action === "drop"
+
+                        ? `هل أنت متأكد من سحب مقرر "${course.title}"؟`
+
+                        : `هل أنت متأكد من إزالة مقرر "${course.title}" من القائمة؟`;
+
+                    const confirmed = await askConfirmation(
+                        message
+                    );
+
+                    if (!confirmed) {
+
+                        select.value = "none";
+
+                        return;
+                    }
+
+                    clearNotices();
+
+                    if (action === "drop") {
+
+                        course.status = "تم سحبه";
+
+                        showNotice(
+                            `تم سحب مقرر "${course.title}".`,
+                            "warning"
+                        );
+
+                    } else if (action === "remove") {
+
+                        summaryCourses = summaryCourses.filter(c =>
+
+                            c !== course
+                        );
+
+                        showNotice(
+                            `تم إزالة مقرر "${course.title}" من القائمة.`,
+                            "info"
+                        );
+                    }
+                }
+
+                saveSummary();
+
+                renderAll();
+            });
+
+            summaryBody.appendChild(tr);
+        });
+    }
+
+    // =====================================
+    // Clear schedule
+    // =====================================
+
+    function clearScheduleCells() {
+
+        document.querySelectorAll(
+            "#scheduleTable tbody td[data-day]"
+        ).forEach(cell => {
+
+            cell.replaceChildren();
+
+            cell.classList.remove("has-course");
+        });
+    }
+
+    // =====================================
+    // Format meeting time
+    // =====================================
+
+    function formatTime(minutes) {
+
+        if (!Number.isFinite(minutes)) return "-";
+
+        const hours = Math.floor(minutes / 60);
+
+        const mins = minutes % 60;
+
+        return `${String(hours).padStart(2, "0")}:${String(mins).padStart(2, "0")}`;
+    }
+
+    // =====================================
+    // Render weekly schedule
+    // =====================================
+
+    function renderSchedule() {
+
+        clearScheduleCells();
+
+        summaryCourses.filter(isActive).forEach(course => {
+
+            const slots = course.slots || [];
+
+            const displayedCells = new Set();
+
+            slots.forEach(slot => {
+
+                if (
+
+                    !Number.isFinite(slot.start) ||
+
+                    !Number.isFinite(slot.end) ||
+
+                    slot.end <= slot.start
+
+                ) {
+
+                    return;
+                }
+
+                const firstHour = Math.floor(
+                    slot.start / 60
+                );
+
+                const lastHour = Math.ceil(
+                    slot.end / 60
+                ) - 1;
+
+                for (
+
+                    let hour = firstHour;
+
+                    hour <= lastHour;
+
+                    hour++
+
+                ) {
+
+                    const key = `${slot.day}-${hour}`;
+
+                    if (displayedCells.has(key)) continue;
+
+                    displayedCells.add(key);
+
+                    const cell = document.querySelector(
+                        `#scheduleTable tbody tr[data-hour="${hour}"] td[data-day="${slot.day}"]`
+                    );
+
+                    if (!cell) continue;
+
+                    const block = document.createElement("div");
+
+                    block.className =
+
+                        course.status === "مسجل"
+
+                            ? "schedule-event is-registered"
+
+                            : "schedule-event is-pending";
+
+                    const title = document.createElement("strong");
+
+                    title.textContent = course.title;
+
+                    const crn = document.createElement("span");
+
+                    crn.textContent = course.crn;
+
+                    block.title =
+                        `${course.title} (${course.crn}) — ${formatTime(slot.start)} - ${formatTime(slot.end)}`;
+
+                    block.append(title, crn);
+
+                    cell.appendChild(block);
+
+                    cell.classList.add("has-course");
+                }
+            });
+        });
+    }
+
+    // =====================================
+    // Calculate credit hours
+    // =====================================
+
+    function updateHoursSummary() {
+
+        const registeredCredits = summaryCourses
+
+            .filter(c => c.status === "مسجل")
+
+            .reduce(
+
+                (sum, c) => sum + Number(c.credits || 0),
+
+                0
+            );
+
+        const billingCredits = summaryCourses
+
+            .filter(isActive)
+
+            .reduce(
+
+                (sum, c) => sum + Number(c.credits || 0),
+
+                0
+            );
+
+        document.getElementById("totalHours").textContent =
+            registeredCredits;
+
+        document.getElementById("billHours").textContent =
+            billingCredits;
+    }
+
+    // =====================================
+    // Main registration tabs
+    // =====================================
+
+    document.querySelectorAll(".tab-btn[data-panel]")
+        .forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                document.querySelectorAll(".tab-btn")
+                    .forEach(b => {
+
+                        b.classList.toggle(
+                            "active",
+                            b === button
+                        );
+                    });
+
+                document.getElementById("searchPanel").hidden =
+                    button.dataset.panel !== "search";
+
+                document.getElementById("crnPanel").hidden =
+                    button.dataset.panel !== "crn";
+            });
+        });
+
+    // =====================================
+    // Schedule tabs
+    // =====================================
+
+    document.querySelectorAll(".rg-tab")
+        .forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                document.querySelectorAll(".rg-tab")
+                    .forEach(b => {
+
+                        b.classList.toggle(
+                            "active",
+                            b === button
+                        );
+                    });
+
+                document.getElementById("calPane").hidden =
+                    button.dataset.tab !== "cal";
+
+                document.getElementById("detPane").hidden =
+                    button.dataset.tab !== "det";
+
+                renderDetails();
+            });
+        });
+
+    // =====================================
+    // Schedule details
+    // =====================================
+
+    const days = [
+
+        "الأحد",
+
+        "الاثنين",
+
+        "الثلاثاء",
+
+        "الأربعاء",
+
+        "الخميس",
+
+        "الجمعة",
+
+        "السبت"
+    ];
+
+   function renderDetails() {
+
+    const pane = document.getElementById("detPane");
+
+    if (!pane) return;
+
+    pane.replaceChildren();
+
+    function create(tag, className, value) {
+
+        const element = document.createElement(tag);
+
+        if (className) element.className = className;
+
+        if (value != null) element.textContent = value;
+
+        return element;
+    }
+
+    const courses = summaryCourses.filter(isActive);
+
+    if (!courses.length) {
+
+        pane.textContent = "لا توجد شعب في الجدول.";
+
+        return;
+    }
+
+    courses.forEach(course => {
+
+        const card = create("details", "detail-course");
+
+        card.open = true;
+
+        // Course header
+
+        const header = create("summary", "detail-header");
+
+        const title = create(
+            "span",
+            "detail-name",
+            course.title
+        );
+
+        const code = create(
+            "span",
+            "detail-code",
+            `${course.subject} ${course.courseNumber}`
+        );
+
+        const status = create(
+            "span",
+            course.status === "مسجل"
+                ? "detail-status registered"
+                : "detail-status pending",
+            course.status
+        );
+
+        header.append(title, code, status);
+
+        card.appendChild(header);
+
+        // Course information
+
+        const info = create(
+            "div",
+            "detail-info",
+            `الساعات: ${course.credits} | ` +
+            `الفرع: ${course.campus || "غير متوفر"} | ` +
+            `نوع الجدول: ${course.scheduleType || "غير متوفر"}`
+        );
+
+        card.appendChild(info);
+
+        // Group meetings with identical times
+
+        const groups = new Map();
+
+        (course.slots || []).forEach(slot => {
+
+            const key = `${slot.start}-${slot.end}`;
+
+            if (!groups.has(key)) {
+
+                groups.set(key, {
+
+                    start: slot.start,
+
+                    end: slot.end,
+
+                    days: new Set()
+                });
+            }
+
+            groups.get(key).days.add(slot.day);
+        });
+
+        // Meeting information
+
+        groups.forEach(meeting => {
+
+            const row = create("div", "detail-meeting");
+
+            const time = create(
+                "span",
+                "detail-time",
+                `${formatTime(meeting.start)} - ${formatTime(meeting.end)}`
+            );
+
+            const week = create("div", "detail-week");
+
+            const dayLabels = [
+                "ح", "ن", "ث", "ر", "خ", "ج", "س"
+            ];
+
+            dayLabels.forEach((day, index) => {
+
+                const box = create(
+                    "span",
+                    "detail-day",
+                    day
+                );
+
+                if (meeting.days.has(index)) {
+
+                    box.classList.add("active");
+                }
+
+                box.title = days[index];
+
+                week.appendChild(box);
+            });
+
+            const type = create(
+                "span",
+                "detail-type",
+                `النوع: ${course.scheduleType || "غير متوفر"}`
+            );
+
+            row.append(time, week, type);
+
+            card.appendChild(row);
+        });
+
+        if (!groups.size) {
+
+            card.appendChild(
+                create(
+                    "div",
+                    "detail-meeting",
+                    "أوقات المحاضرات غير متوفرة"
+                )
+            );
+        }
+
+        // Instructor
+
+        const instructor = create(
+            "div",
+            "detail-instructor"
+        );
+
+        instructor.append(
+            create("strong", "", "المحاضر: "),
+            create(
+                "span",
+                "detail-link",
+                course.instructor || "غير متوفر"
+            )
+        );
+
+        card.appendChild(instructor);
+
+        // CRN
+
+        const crn = create(
+            "div",
+            "detail-crn",
+            `الرقم المرجعي للمقرر: ${course.crn}`
+        );
+
+        card.appendChild(crn);
+
+        pane.appendChild(card);
+    });
+}
+    // =====================================
+    // Search courses
+    // =====================================
+
+    const searchInput = document.getElementById("q");
+
+    const subjectFilter = document.getElementById(
+        "subjectFilter"
+    );
+
+    const campusFilter = document.getElementById(
+        "campusFilter"
+    );
+
+    const searchBtn = document.getElementById("searchBtn");
+
+    const results = document.getElementById("results");
+
+    // Populate filters from original data
+
+    for (const [element, key] of [
+
+        [subjectFilter, "subject"],
+
+        [campusFilter, "campus"]
+
+    ]) {
+
+        if (!element) continue;
+
+        const values = [
+
+            ...new Set(
+
+                availableCourses.map(course =>
+
+                    course[key]
+
+                ).filter(Boolean)
+            )
+        ];
+
+        values.sort().forEach(value => {
+
+            element.add(
+
+                new Option(value, value)
+            );
+        });
+    }
+
+    // =====================================
+    // Display search results
+    // =====================================
+
+    searchBtn?.addEventListener("click", () => {
+
+        results.replaceChildren();
+
+        const query = searchInput.value.trim().toLowerCase();
+
+        const matches = availableCourses.filter(course => {
+
+            const matchesSubject =
+
+                !subjectFilter.value ||
+
+                course.subject === subjectFilter.value;
+
+            const matchesCampus =
+
+                !campusFilter.value ||
+
+                course.campus === campusFilter.value;
+
+            const matchesQuery = [
+
+                course.title,
+
+                course.crn,
+
+                course.subject,
+
+                course.courseNumber,
+
+                course.instructor
+
+            ].some(value =>
+
+                String(value || "")
+
+                    .toLowerCase()
+
+                    .includes(query)
+            );
+
+            return matchesSubject &&
+
+                   matchesCampus &&
+
+                   matchesQuery;
+        });
+
+        if (!matches.length) {
+
+            results.textContent = "لا توجد نتائج";
+
+            return;
+        }
+
+        const table = document.createElement("table");
+
+        table.className = "course-search-table";
+
+        const headers = [
+
+            "اسم المقرر",
+
+            "الرقم المرجعي",
+
+            "الساعات",
+
+            "الفرع",
+
+            "أوقات المحاضرات",
+
+            "الحالة"
+        ];
+
+        const head = table.createTHead().insertRow();
+
+        headers.forEach(header => {
+
+            const th = document.createElement("th");
+
+            th.textContent = header;
+
+            head.appendChild(th);
+        });
+
+        const body = table.createTBody();
+
+        matches.forEach(course => {
+
+            const tr = body.insertRow();
+
+            const meetings = (course.slots || []).map(slot =>
+
+                `${days[slot.day] || ""} ${formatTime(slot.start)} - ${formatTime(slot.end)}`
+
+            ).join("\n");
+
+            const values = [
+
+                course.title,
+
+                course.crn,
+
+                course.credits,
+
+                course.campus || "-",
+
+                meetings || "-"
+            ];
+
+            values.forEach(value => {
+
+                tr.insertCell().textContent = value ?? "-";
+            });
+
+            const statusCell = tr.insertCell();
+
+            if (
+
+                course.seatsAvailable == null ||
+
+                course.seatsAvailable === ""
+
+            ) {
+
+                statusCell.textContent =
+                    "بيانات المقاعد غير متوفرة";
+
+            } else if (
+
+                Number(course.seatsAvailable) <= 0
+
+            ) {
+
+                statusCell.textContent = "الشعبة مغلقة";
+
+                statusCell.className = "search-closed";
+
+            } else {
+
+                statusCell.textContent =
+                    `${course.seatsAvailable} مقاعد متاحة`;
+
+                statusCell.className = "search-open";
+            }
+        });
+
+        results.appendChild(table);
+    });
+
+    // =====================================
+    // Update all sections
+    // =====================================
+
+    function renderAll() {
+
+        renderSummaryTable();
+
+        renderSchedule();
+
+        updateHoursSummary();
+
+        renderDetails();
+    }
+
+    // =====================================
+    // Event listeners
+    // =====================================
+
+    addCrnBtn.addEventListener("click", event => {
+
+        event.preventDefault();
+
+        addAnotherCrnField();
+    });
+
+    addSummaryBtn.addEventListener(
+
+        "click",
+
+        handleAddToSummary
+    );
+
+    submitBtn.addEventListener(
+
+        "click",
+
+        handleSubmitRegistration
+    );
+
+    // Initialize page
+
+    renderAll();
+});
+// Schedule and Summary Splitter
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const split = document.querySelector(".split");
+
+    const expandSummary = document.getElementById(
+        "expandSummary"
+    );
+
+    const expandSchedule = document.getElementById(
+        "expandSchedule"
+    );
+
+    const resetSplit = document.getElementById(
+        "resetSplit"
+    );
+
+    if (!split) return;
+
+    // Expand summary
+
+    expandSummary?.addEventListener("click", () => {
+
+        split.classList.remove("schedule-expanded");
+
+        split.classList.add("summary-expanded");
+    });
+
+    // Expand schedule
+
+    expandSchedule?.addEventListener("click", () => {
+
+        split.classList.remove("summary-expanded");
+
+        split.classList.add("schedule-expanded");
+    });
+
+    // Restore normal layout
+
+    resetSplit?.addEventListener("click", () => {
+
+        split.classList.remove(
+            "summary-expanded",
+            "schedule-expanded"
+        );
+    });
+
+});
