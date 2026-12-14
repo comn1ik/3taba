@@ -394,19 +394,21 @@ a {
 }
 
 .footer-brand img {
-    width: 85px;
-    height: 85px;
+    width: auto;
+    height: 130px;
     object-fit: contain;
 }
 
 .footer-brand h2 {
-    font-size: 30px;
-    font-weight: 700;
+    font-size: 26px;
+    font-weight: 800;
     color: #FFFFFF;
     margin-bottom: 8px;
 }
 
 .footer-brand h2 span {
+    font-size: 21px;
+    font-weight: 700;
     color: #A8BFD3;
 }
 
@@ -456,12 +458,12 @@ a {
 @media (max-width: 600px) {
 
     .footer-brand img {
-        width: 65px;
-        height: 65px;
+        width: auto;
+        height: 90px;
     }
 
     .footer-brand h2 {
-        font-size: 25px;
+        font-size: 20px;
     }
 
     .footer-brand p {
@@ -579,9 +581,24 @@ a {
     border-top: 1px solid #c5c5c5;
 }
 .footer-brand img {
-    width: 150px;
-    height: auto;
+    width: auto;
+    height: 130px;
     object-fit: contain;
+}
+
+.site-footer .footer-brand h2 {
+    color: #233B59 !important;
+}
+
+.site-footer .footer-brand h2 span {
+    color: #58799C !important;
+}
+
+@media (max-width: 600px) {
+    .footer-brand img {
+        width: auto;
+        height: 90px;
+    }
 }
 /* =========================
    FAQ Section
