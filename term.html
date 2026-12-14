@@ -20,8 +20,7 @@ href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css">
     <div class="note" role="note">
         <span class="note-badge">تنويه</span>
         <p class="note-text">
-            موقع تجريبي لتدريب الطلاب على خطوات التسجيل،
-            وهو ليس النظام الرسمي.
+            موقع تجريبي يهدف إلى تدريب الطلاب على خطوات التسجيل، وليس النظام الرسمي للجامعة.
         </p>
     </div>
 
@@ -54,9 +53,9 @@ href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css">
     <!-- Page Heading -->
     <div class="banner-breadcrumb">
     <div class="breadcrumb-right">
-        <a class="crumb-link" href="services.html">الطالب</a>
+        <a class="crumb-link" href="#" onclick="return false;" style="cursor:default">الطالب</a>
         <span class="sep">●</span>
-        <a class="crumb-link" href="reg-menu.html">التسجيل</a>
+        <a class="crumb-link" href="#" onclick="return false;" style="cursor:default">التسجيل</a>
         <span class="sep">●</span>
         <span>اختر فصلاً دراسياً</span>
     </div>
@@ -79,7 +78,7 @@ href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css">
                         المتاحة للتسجيل
                     </label>
 
-                    <select id="termselect" required>
+                    <select id="termselect" required autocomplete="off">
 
                         <option value="" selected disabled hidden>
                             قم باختيار فصل دراسي...
@@ -119,6 +118,14 @@ href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css">
                 }
             }
         });
+
+        // نمسح أي اختيار سابق: يرجع الاختيار فارغاً حتى لو رجع الطالب بزر الرجوع
+        function resetTerm() {
+            localStorage.removeItem("selectedTerm");
+            $("#termselect").val(null).trigger("change");
+        }
+        resetTerm();
+        window.addEventListener("pageshow", resetTerm);
     });
 </script>
 
