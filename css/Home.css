@@ -79,8 +79,8 @@ a {
 }
 
 .brand img {
-    width: 120px;
-    height: 120px;
+    width: auto;
+    height: 130px;
     object-fit: contain;
 }
 .brand-name {
@@ -508,8 +508,8 @@ a {
     }
 
     .brand img {
-        width: 80px;
-        height: 80px;
+        width: auto;
+        height: 90px;
     }
 
     .brand-name strong {
