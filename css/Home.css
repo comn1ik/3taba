@@ -227,10 +227,8 @@ a {
     z-index: 2;
 }
 
-.step.active {
-    outline: 2px solid var(--navy);
-    outline-offset: 4px;
-    z-index: 2;
+.golden-dot {
+    display: none;
 }
 
 .step-number {
