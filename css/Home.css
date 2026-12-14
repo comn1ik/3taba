@@ -740,3 +740,47 @@ a {
 .footer-brand > div {
     text-align: center;
 }
+
+/* الجوال: فصل الشعار عن روابط الشريط العلوي */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px 24px;
+        padding: 14px 5%;
+    }
+
+    .brand {
+        gap: 8px;
+    }
+
+    .brand img {
+        height: 72px;
+    }
+
+    .brand-name {
+        gap: 6px;
+        white-space: nowrap;
+    }
+
+    .brand-name strong {
+        font-size: 18px;
+    }
+
+    .brand-name span {
+        font-size: 15px;
+    }
+
+    .nav-links {
+        gap: 16px;
+        white-space: nowrap;
+        margin-inline-start: auto;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+}
