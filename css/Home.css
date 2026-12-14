@@ -92,13 +92,13 @@ a {
 }
 
 .brand-name strong {
-    font-size: 32px;
+    font-size: 26px;
     font-weight: 800;
     color: #233B59;
 }
 
 .brand-name span {
-    font-size: 25px;
+    font-size: 21px;
     font-weight: 700;
     color: #58799C;
     letter-spacing: 0;
@@ -106,11 +106,11 @@ a {
 
 .nav-links {
     display: flex;
-    gap: 30px;
+    gap: 40px;
 }
 
 .nav-links a {
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 600;
     color: var(--navy);
     transition: color 0.2s;
@@ -504,7 +504,7 @@ a {
     }
 
     .nav-links a {
-        font-size: 13px;
+        font-size: 15px;
     }
 
     .brand img {
@@ -513,7 +513,7 @@ a {
     }
 
     .brand-name strong {
-        font-size: 23px;
+        font-size: 20px;
     }
 
     .details-card {
