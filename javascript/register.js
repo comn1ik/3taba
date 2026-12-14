@@ -633,6 +633,16 @@ document.addEventListener("DOMContentLoaded", async () => {
         // المقررات المسحوبة في تنفيذ سابق تختفي من الملخص
         summaryCourses = summaryCourses.filter(c => c.status !== "تم سحبه");
 
+        // الإزالة: تُنفَّذ عند الضغط على تنفيذ (بدون سؤال تأكيد)
+        const removeCourses = summaryCourses.filter(c =>
+            c.pendingAction === "remove" &&
+            c.status !== "مسجل"
+        );
+
+        summaryCourses = summaryCourses.filter(c =>
+            !removeCourses.includes(c)
+        );
+
         const pendingCourses = summaryCourses.filter(c => c.status === "معلق");
 
         const dropCourses = summaryCourses.filter(c =>
@@ -647,7 +657,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         const acceptedCourses = summaryCourses.filter(c => c.status === "مسجل");
 
-        if (!pendingCourses.length && !dropCourses.length) {
+        if (!pendingCourses.length && !dropCourses.length && !removeCourses.length) {
 
             showNotice(
                 "لا توجد تغييرات لتنفيذها.",
@@ -875,6 +885,11 @@ document.addEventListener("DOMContentLoaded", async () => {
                 select.value = "drop";
             }
 
+            if (course.pendingAction === "remove" && status !== "مسجل") {
+
+                select.value = "remove";
+            }
+
             // Handle actions
 
             select.addEventListener("change", async () => {
@@ -901,11 +916,23 @@ document.addEventListener("DOMContentLoaded", async () => {
                     return;
                 }
 
+                // الإزالة: تُحفظ كإجراء مختار فقط وتتم عند الضغط على تنفيذ
+                if (action === "remove") {
+
+                    course.pendingAction = "remove";
+
+                    saveSummary();
+
+                    return;
+                }
+
                 if (action === "retry") {
 
                     course.status = "معلق";
 
                     course.errors = [];
+
+                    course.pendingAction = null;
 
                     clearNotices();
 

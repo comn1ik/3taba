@@ -727,6 +727,7 @@ a {
     display: flex;
     flex-direction: row;
     align-items: center;
+    justify-content: center;
     gap: 10px;
     white-space: nowrap;
     font-family: "Tajawal", sans-serif;
@@ -734,4 +735,8 @@ a {
 
 .site-footer .footer-brand h2 span {
     line-height: 1;
+}
+
+.footer-brand > div {
+    text-align: center;
 }
