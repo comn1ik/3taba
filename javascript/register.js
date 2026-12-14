@@ -607,6 +607,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
                 status: "معلق",
 
+                colorIndex: nextColorIndex(),
+
                 errors: []
             });
 
@@ -995,11 +997,62 @@ document.addEventListener("DOMContentLoaded", async () => {
     // Render weekly schedule
     // =====================================
 
+    // =====================================
+    // ألوان المقررات: لكل مقرر لون مختلف في الجدول
+    // =====================================
+
+    const COURSE_COLORS = [
+        "#3a87ad", "#c2603a", "#7b5fc4", "#3f9a5f",
+        "#be4a74", "#a08a22", "#2f6fba", "#8a5a44"
+    ];
+
+    function nextColorIndex() {
+
+        const used = new Set(
+            summaryCourses
+                .filter(isActive)
+                .map(c => c.colorIndex)
+        );
+
+        for (let i = 0; i < COURSE_COLORS.length; i++) {
+
+            if (!used.has(i)) return i;
+        }
+
+        return summaryCourses.filter(isActive).length % COURSE_COLORS.length;
+    }
+
+    function ensureColors() {
+
+        const seen = new Set();
+
+        summaryCourses.filter(isActive).forEach(course => {
+
+            if (
+                !Number.isInteger(course.colorIndex) ||
+                seen.has(course.colorIndex)
+            ) {
+                course.colorIndex = null;
+            }
+
+            if (course.colorIndex === null || course.colorIndex === undefined) {
+
+                course.colorIndex = nextColorIndex();
+            }
+
+            seen.add(course.colorIndex);
+        });
+    }
+
     function renderSchedule() {
 
         clearScheduleCells();
 
+        ensureColors();
+
         summaryCourses.filter(isActive).forEach(course => {
+
+            const color = COURSE_COLORS[course.colorIndex % COURSE_COLORS.length];
 
             const slots = course.slots || [];
 
@@ -1059,6 +1112,19 @@ document.addEventListener("DOMContentLoaded", async () => {
                             ? "schedule-event is-registered"
 
                             : "schedule-event is-pending";
+
+                    block.style.backgroundColor = color;
+
+                    block.style.borderColor = "rgba(0,0,0,0.25)";
+
+                    // المعلّق: نفس اللون لكن مخطّط وحدوده منقطة
+                    if (course.status !== "مسجل") {
+
+                        block.style.backgroundImage =
+                            "repeating-linear-gradient(45deg, rgba(255,255,255,0.28) 0 6px, transparent 6px 12px)";
+
+                        block.style.borderStyle = "dashed";
+                    }
 
                     const title = document.createElement("strong");
 
