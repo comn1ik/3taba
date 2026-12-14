@@ -92,13 +92,13 @@ a {
 }
 
 .brand-name strong {
-    font-size: 48px;
+    font-size: 32px;
     font-weight: 800;
     color: #233B59;
 }
 
 .brand-name span {
-    font-size: 38px;
+    font-size: 25px;
     font-weight: 700;
     color: #58799C;
     letter-spacing: 0;
@@ -513,11 +513,7 @@ a {
     }
 
     .brand-name strong {
-        font-size: 30px;
-    }
-
-    .brand-name span {
-        font-size: 24px;
+        font-size: 23px;
     }
 
     .details-card {
