@@ -106,11 +106,11 @@ a {
 
 .nav-links {
     display: flex;
-    gap: 40px;
+    gap: 32px;
 }
 
 .nav-links a {
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 600;
     color: var(--navy);
     transition: color 0.2s;
@@ -506,7 +506,7 @@ a {
     }
 
     .nav-links a {
-        font-size: 15px;
+        font-size: 14px;
     }
 
     .brand img {
@@ -720,4 +720,18 @@ a {
         white-space: normal;
         font-size: 32px;
     }
+}
+
+/* اسم المنصة في التذييل: على سطر واحد ومحاذاة وسطية مثل الشريط العلوي */
+.footer-brand h2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+    font-family: "Tajawal", sans-serif;
+}
+
+.site-footer .footer-brand h2 span {
+    line-height: 1;
 }
