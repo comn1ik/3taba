@@ -232,19 +232,13 @@ const CourseDataStore = (() => {
 
         if (cachedCourses) return cachedCourses;
 
-        const response = await fetch(
-            "data/course.json",
-            { cache: "no-store" }
-        );
-
-        if (!response.ok) {
-
-            throw new Error(
-                `تعذر تحميل بيانات المقررات: ${response.status}`
-            );
+        // البيانات المضمّنة (data/course-data.js) تعمل بفتح الملف مباشرة بدون خادم
+        let json = window.COURSE_DATA;
+        if (!json) {
+            const response = await fetch("data/course.json", { cache: "no-store" });
+            if (!response.ok) throw new Error(`تعذر تحميل بيانات المقررات: ${response.status}`);
+            json = await response.json();
         }
-
-        const json = await response.json();
 
         const list = Array.isArray(json)
             ? json

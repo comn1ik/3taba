@@ -3,13 +3,14 @@ document.addEventListener("DOMContentLoaded", () => {
     const contBtn = document.getElementById("contbtn");
     if (!termSelect || !contBtn) return;
 
-    const savedTerm = JSON.parse(localStorage.getItem("selectedTerm") || "null");
-    if (savedTerm && savedTerm.value) {
-        const optionExists = Array.from(termSelect.options).some(opt => opt.value === savedTerm.value);
-        if (optionExists) {
-            termSelect.value = savedTerm.value;
-        }
+    // دائماً نبدأ بدون اختيار (حتى لو رجع الطالب بزر الرجوع أو حفظ المتصفح الاختيار السابق)
+    function clearChoice() {
+        localStorage.removeItem("selectedTerm");
+        termSelect.selectedIndex = 0;
+        if (window.jQuery) window.jQuery(termSelect).val(null).trigger("change");
     }
+    clearChoice();
+    window.addEventListener("pageshow", clearChoice);
 
     contBtn.addEventListener("click", (e) => {
         e.preventDefault();

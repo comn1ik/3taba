@@ -38,15 +38,15 @@ function updateStep() {
     });
 
     // Update description
-    stepDescription.textContent =
+    if (stepDescription) stepDescription.textContent =
         descriptions[currentStep];
 
     // Update step number
-    stepCount.textContent =
+    if (stepCount) stepCount.textContent =
         `0${currentStep + 1} / 04`;
 
     // Update progress bar
-    progressBar.style.width =
+    if (progressBar) progressBar.style.width =
         `${(currentStep + 1) * 25}%`;
 
     // Move the golden dot
@@ -57,13 +57,13 @@ function updateStep() {
         `${34 + currentStep * 16}%`;
 
     // Disable previous button on first step
-    prevBtn.disabled = currentStep === 0;
+    if (prevBtn) prevBtn.disabled = currentStep === 0;
 
     // Update next button text
-    if (currentStep === steps.length - 1) {
-        nextBtn.textContent = "العودة للبداية ↻";
-    } else {
-        nextBtn.textContent = "العتبة التالية ←";
+    if (nextBtn) {
+        nextBtn.textContent = currentStep === steps.length - 1
+            ? "العودة للبداية ↻"
+            : "العتبة التالية ←";
     }
 }
 
@@ -79,7 +79,7 @@ steps.forEach((step, index) => {
 });
 
 // Next step
-nextBtn.addEventListener("click", () => {
+nextBtn?.addEventListener("click", () => {
 
     currentStep =
         (currentStep + 1) % steps.length;
@@ -88,7 +88,7 @@ nextBtn.addEventListener("click", () => {
 });
 
 // Previous step
-prevBtn.addEventListener("click", () => {
+prevBtn?.addEventListener("click", () => {
 
     if (currentStep > 0) {
 

@@ -100,6 +100,9 @@ document.addEventListener("DOMContentLoaded", async () => {
         localStorage.getItem(STORAGE_KEY) || "[]"
     );
 
+    // المقررات المسحوبة في جلسة سابقة تختفي من الملخص عند إعادة فتح الصفحة
+    summaryCourses = summaryCourses.filter(c => c.status !== "تم سحبه");
+
     const savedTerm = JSON.parse(
         localStorage.getItem("selectedTerm") || "null"
     );
@@ -536,6 +539,9 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         clearNotices();
 
+        // المقررات المسحوبة تختفي من الملخص عند أي إجراء جديد
+        summaryCourses = summaryCourses.filter(c => c.status !== "تم سحبه");
+
         const inputs = getCrnInputs().filter(input =>
 
             input.value.trim()
@@ -622,17 +628,24 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         clearNotices();
 
-        const pendingCourses = summaryCourses.filter(c =>
+        // المقررات المسحوبة في تنفيذ سابق تختفي من الملخص
+        summaryCourses = summaryCourses.filter(c => c.status !== "تم سحبه");
 
-            c.status === "معلق"
+        const pendingCourses = summaryCourses.filter(c => c.status === "معلق");
+
+        const dropCourses = summaryCourses.filter(c =>
+            c.status === "مسجل" && c.pendingAction === "drop"
         );
 
-        const acceptedCourses = summaryCourses.filter(c =>
+        // الانسحاب أولاً (يحرر الساعات والأوقات قبل تسجيل المعلق)
+        dropCourses.forEach(c => {
+            c.status = "تم سحبه";
+            c.pendingAction = null;
+        });
 
-            c.status === "مسجل"
-        );
+        const acceptedCourses = summaryCourses.filter(c => c.status === "مسجل");
 
-        if (!pendingCourses.length) {
+        if (!pendingCourses.length && !dropCourses.length) {
 
             showNotice(
                 "لا توجد تغييرات لتنفيذها.",
@@ -680,7 +693,14 @@ document.addEventListener("DOMContentLoaded", async () => {
             }
         }
 
-        if (failed > 0 && succeeded === 0) {
+        if (!pendingCourses.length) {
+
+            showNotice(
+                "تم حفظ التغييرات بنجاح في المحاكاة.",
+                "success"
+            );
+
+        } else if (failed > 0 && succeeded === 0) {
 
             showNotice(
                 "لم نتمكن من القيام بالتغييرات المطلوبة. جدولك لم يتغير.",
@@ -819,7 +839,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
                 select.add(
 
-                    new Option("سحب المقرر", "drop")
+                    new Option("انسحاب المقرر عبر الويب", "drop")
                 );
 
             } else if (hasError) {
@@ -839,20 +859,19 @@ document.addEventListener("DOMContentLoaded", async () => {
                     new Option("إعادة المحاولة", "retry")
                 );
 
-            } else {
-
-                select.add(
-
-                    new Option("لا يوجد", "none")
-                );
-
-                select.add(
-
-                    new Option("إزالة", "remove")
-                );
             }
 
-            actionCell.appendChild(select);
+            // بعد الانسحاب لا يوجد أي إجراء متاح للمقرر
+            if (status !== "تم سحبه") {
+
+                actionCell.appendChild(select);
+            }
+
+            // الاحتفاظ بالإجراء المختار قبل الضغط على تنفيذ
+            if (course.pendingAction === "drop" && status === "مسجل") {
+
+                select.value = "drop";
+            }
 
             // Handle actions
 
@@ -860,7 +879,25 @@ document.addEventListener("DOMContentLoaded", async () => {
 
                 const action = select.value;
 
-                if (action === "none") return;
+                if (action === "none") {
+
+                    course.pendingAction = null;
+
+                    saveSummary();
+
+                    return;
+                }
+
+                // الانسحاب: يُحفظ كإجراء مختار فقط ويتم عند الضغط على تنفيذ
+                // (بدون سؤال تأكيد، كما في النظام الحقيقي)
+                if (action === "drop") {
+
+                    course.pendingAction = "drop";
+
+                    saveSummary();
+
+                    return;
+                }
 
                 if (action === "retry") {
 
