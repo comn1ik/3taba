@@ -63,19 +63,25 @@ const CourseDataStore = (() => {
                 ? rawCourse.meetingsFaculty
                 : [];
 
-        function addSlot(day, start, end) {
+        function addSlot(day, start, end, mt = {}) {
 
-            if (start === null || end === null || end <= start) {
-                return;
-            }
+    if (start === null || end === null || end <= start) {
+        return;
+    }
 
-            slots.push({
-                day: day,
-                hour: Math.floor(start / 60),
-                start: start,
-                end: end
-            });
-        }
+    slots.push({
+        day: day,
+        hour: Math.floor(start / 60),
+        start: start,
+        end: end,
+
+        meetingType: mt.meetingType || "CLAS",
+        isFinal: mt.meetingType === "EXAM",
+
+        startDate: mt.startDate || "",
+        endDate: mt.endDate || ""
+    });
+}
 
         rawMeetings.forEach(entry => {
 
@@ -108,7 +114,7 @@ const CourseDataStore = (() => {
                     mt[key] === "Y" ||
                     mt[key] === 1
                 ) {
-                    addSlot(index, start, end);
+                   addSlot(index, start, end, mt);
                     matchedAnyDay = true;
                 }
             });
@@ -121,7 +127,7 @@ const CourseDataStore = (() => {
                         DAY_NAME_TO_INDEX[String(d).trim().toLowerCase()];
 
                     if (idx !== undefined) {
-                        addSlot(idx, start, end);
+                      addSlot(idx, start, end, mt);
                     }
                 });
             }

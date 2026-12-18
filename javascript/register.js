@@ -420,6 +420,32 @@ document.addEventListener("DOMContentLoaded", async () => {
                         b.end > b.start;
 
                     if (!validTimes) return false;
+                    function dateValue(value) {
+    if (!value) return null;
+
+    const timestamp = Date.parse(value);
+
+    return Number.isFinite(timestamp)
+        ? timestamp
+        : null;
+}
+
+const aStart = dateValue(a.startDate);
+const aEnd = dateValue(a.endDate || a.startDate);
+
+const bStart = dateValue(b.startDate);
+const bEnd = dateValue(b.endDate || b.startDate);
+
+if (
+    aStart !== null &&
+    aEnd !== null &&
+    bStart !== null &&
+    bEnd !== null
+) {
+    if (aEnd < bStart || bEnd < aStart) {
+        return false;
+    }
+}
 
                     return (
 
@@ -1083,108 +1109,132 @@ document.addEventListener("DOMContentLoaded", async () => {
         });
     }
 
-    function renderSchedule() {
+  
+function renderSchedule() {
 
-        clearScheduleCells();
+    clearScheduleCells();
+    ensureColors();
 
-        ensureColors();
+    summaryCourses.filter(isActive).forEach(course => {
 
-        summaryCourses.filter(isActive).forEach(course => {
+        const color =
+            COURSE_COLORS[
+                course.colorIndex % COURSE_COLORS.length
+            ];
 
-            const color = COURSE_COLORS[course.colorIndex % COURSE_COLORS.length];
+        const displayedCells = new Set();
+        const displayedExams = new Set();
 
-            const slots = course.slots || [];
+        (course.slots || []).forEach(slot => {
 
-            const displayedCells = new Set();
+            if (
+                !Number.isFinite(slot.start) ||
+                !Number.isFinite(slot.end) ||
+                slot.end <= slot.start
+            ) return;
 
-            slots.forEach(slot => {
+            const isFinal = slot.isFinal || slot.meetingType === "EXAM";
+            if (isFinal) {
+                const examKey = `${slot.day}-${slot.start}-${slot.end}-${slot.startDate}`;
+                if (displayedExams.has(examKey)) return;
+                displayedExams.add(examKey);
+            }
+            const firstHour = Math.floor(slot.start / 60);
+            const lastHour = firstHour + Math.ceil((slot.end - slot.start) / 60) - 1;
 
-                if (
+            for (
+                let hour = firstHour;
+                hour <= lastHour;
+                hour++
+            ) {
 
-                    !Number.isFinite(slot.start) ||
+                const key = `${slot.day}-${hour}`;
 
-                    !Number.isFinite(slot.end) ||
-
-                    slot.end <= slot.start
-
-                ) {
-
-                    return;
+                if (!isFinal) {
+                    if (displayedCells.has(key)) continue;
+                    displayedCells.add(key);
                 }
 
-                const firstHour = Math.floor(
-                    slot.start / 60
+                const cell = document.querySelector(
+                    `#scheduleTable tbody tr[data-hour="${hour}"] td[data-day="${slot.day}"]`
                 );
 
-                const lastHour = Math.ceil(
-                    slot.end / 60
-                ) - 1;
+                if (!cell) continue;
 
-                for (
+                const block = document.createElement("div");
 
-                    let hour = firstHour;
+                block.className =
+                    course.status === "مسجل"
+                        ? "schedule-event is-registered"
+                        : "schedule-event is-pending";
 
-                    hour <= lastHour;
+                block.style.backgroundColor = color;
+                block.style.setProperty("--course-color", color);
 
-                    hour++
+                if (course.status !== "مسجل") {
 
-                ) {
+                    block.style.backgroundImage =
+                        "repeating-linear-gradient(45deg, rgba(255,255,255,0.28) 0 6px, transparent 6px 12px)";
 
-                    const key = `${slot.day}-${hour}`;
+                    block.style.borderStyle = "dashed";
+                }
 
-                    if (displayedCells.has(key)) continue;
+                const title = document.createElement("strong");
+                title.textContent = course.title;
 
-                    displayedCells.add(key);
+                const crn = document.createElement("span");
+                crn.textContent = course.crn;
 
-                    const cell = document.querySelector(
-                        `#scheduleTable tbody tr[data-hour="${hour}"] td[data-day="${slot.day}"]`
-                    );
+                const time =
+                    `${formatTime(slot.start)} – ${formatTime(slot.end)}`;
 
-                    if (!cell) continue;
+                block.title =
+                    `${course.title} (${course.crn}) — ${time}`;
 
-                    const block = document.createElement("div");
+                if (isFinal) {
 
-                    block.className =
+                    block.classList.add("final-exam");
 
-                        course.status === "مسجل"
+                    const label = document.createElement("span");
+                    label.className = "final-exam-label";
+                    label.textContent = "اختبار نهائي";
 
-                            ? "schedule-event is-registered"
+                    const examTime = document.createElement("bdi");
+                    examTime.className = "final-exam-time";
+                    examTime.dir = "ltr";
+                    examTime.textContent = time;
 
-                            : "schedule-event is-pending";
+                    const date = document.createElement("span");
+                    date.className = "final-exam-date";
+                    date.textContent = slot.startDate || "";
 
-                    block.style.backgroundColor = color;
-
-                    block.style.borderColor = "rgba(0,0,0,0.25)";
-
-                    // المعلّق: نفس اللون لكن مخطّط وحدوده منقطة
-                    if (course.status !== "مسجل") {
-
-                        block.style.backgroundImage =
-                            "repeating-linear-gradient(45deg, rgba(255,255,255,0.28) 0 6px, transparent 6px 12px)";
-
-                        block.style.borderStyle = "dashed";
-                    }
-
-                    const title = document.createElement("strong");
-
-                    title.textContent = course.title;
-
-                    const crn = document.createElement("span");
-
-                    crn.textContent = course.crn;
-
-                    block.title =
-                        `${course.title} (${course.crn}) — ${formatTime(slot.start)} - ${formatTime(slot.end)}`;
-
-                    block.append(title, crn);
+                    block.append(label, title, crn, examTime, date);
 
                     cell.appendChild(block);
+                    cell.classList.add("has-course");
 
+                    const rowHeight =
+                        cell.parentElement.getBoundingClientRect().height || 46;
+
+                    block.style.height =
+                        `${(slot.end - slot.start) / 60 * rowHeight - 4}px`;
+
+                    block.style.top =
+                        `${(slot.start % 60) / 60 * rowHeight + 2}px`;
+
+                    break;
+
+                } else {
+
+                    block.append(title, crn);
+                    cell.appendChild(block);
                     cell.classList.add("has-course");
                 }
-            });
+            }
         });
-    }
+    });
+}
+
 
     // =====================================
     // Calculate credit hours
@@ -1376,8 +1426,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         (course.slots || []).forEach(slot => {
 
-            const key = `${slot.start}-${slot.end}`;
-
+const key = `${slot.start}-${slot.end}-${slot.meetingType}-${slot.isFinal ? slot.startDate : ""}`;
             if (!groups.has(key)) {
 
                 groups.set(key, {
@@ -1385,7 +1434,8 @@ document.addEventListener("DOMContentLoaded", async () => {
                     start: slot.start,
 
                     end: slot.end,
-
+                    isFinal: slot.isFinal,
+                    date: slot.startDate,
                     days: new Set()
                 });
             }
@@ -1432,9 +1482,12 @@ document.addEventListener("DOMContentLoaded", async () => {
             const type = create(
                 "span",
                 "detail-type",
-                `النوع: ${course.scheduleType || "غير متوفر"}`
+                meeting.isFinal
+                    ? `اختبار نهائي | ${meeting.date || "التاريخ غير متوفر"}`
+                    : `النوع: ${course.scheduleType || "غير متوفر"}`
             );
 
+            if (meeting.isFinal) row.classList.add("search-final-exam");
             row.append(time, week, type);
 
             card.appendChild(row);
@@ -1446,7 +1499,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 create(
                     "div",
                     "detail-meeting",
-                    "أوقات المحاضرات غير متوفرة"
+                    "أوقات المحاضرات والاختبارات غير متوفرة"
                 )
             );
         }
@@ -1601,7 +1654,7 @@ const headers = [
     "الساعات",
     "اسم المحاضر",
     "الفرع",
-    "أوقات المحاضرات",
+    "أوقات المحاضرات والاختبارات",
     "الحالة"
 ];
 
@@ -1654,14 +1707,16 @@ const headers = [
 
     for (const slot of course.slots || []) {
 
-        const key = `${slot.start}-${slot.end}`;
-
+       const key = `${slot.start}-${slot.end}-${slot.meetingType}-${slot.isFinal ? slot.startDate : ""}`;
         if (!groups.has(key)) {
 
             groups.set(key, {
                 start: slot.start,
                 end: slot.end,
+                isFinal: slot.isFinal, 
+                date: slot.startDate,
                 days: new Set()
+                
             });
 
         }
@@ -1693,6 +1748,11 @@ const headers = [
 
         time.textContent =
             `${formatTime(meeting.start)} – ${formatTime(meeting.end)}`;
+
+        if (meeting.isFinal) {
+            row.classList.add("search-final-exam");
+            day.textContent = `اختبار نهائي | ${day.textContent} | ${meeting.date || "التاريخ غير متوفر"}`;
+        }
 
         row.append(day, time);
 
@@ -1830,3 +1890,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+
+
+
