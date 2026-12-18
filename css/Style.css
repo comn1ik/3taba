@@ -2467,3 +2467,39 @@ body > .note {
 #scheduleTable .final-exam strong { max-width: 100%; flex-shrink: 0; }
 #scheduleTable .final-exam-label { padding: 1px 4px; line-height: 1.2; }
 #scheduleTable .final-exam-time, #scheduleTable .final-exam-date { line-height: 1.15; }
+
+/* Schedule: exact times and side-by-side overlapping events */
+#scheduleTable tbody tr[data-hour] > td {
+    height: 70px;
+    box-sizing: border-box;
+    padding: 0;
+}
+#scheduleTable tbody td[data-day] {
+    position: relative;
+    overflow: visible;
+}
+#scheduleTable tbody td[data-day] .schedule-event {
+    position: absolute;
+    min-height: 0;
+    margin: 0;
+    z-index: 1;
+    box-sizing: border-box;
+}
+#scheduleTable tbody td[data-day] .schedule-event.final-exam {
+    z-index: 1;
+    min-height: 0;
+    gap: 1px;
+}
+#scheduleTable tbody td[data-day] .final-exam-label,
+#scheduleTable tbody td[data-day] .final-exam-time,
+#scheduleTable tbody td[data-day] .final-exam-date {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+#scheduleTable tbody td[data-day] .schedule-event:hover {
+    outline: 1px solid rgba(0,0,0,.4);
+}
+
+
+

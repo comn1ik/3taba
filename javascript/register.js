@@ -1111,130 +1111,83 @@ if (
 
   
 function renderSchedule() {
-
     clearScheduleCells();
     ensureColors();
-
+    const byDay = Array.from({length: 7}, () => []);
     summaryCourses.filter(isActive).forEach(course => {
-
-        const color =
-            COURSE_COLORS[
-                course.colorIndex % COURSE_COLORS.length
-            ];
-
-        const displayedCells = new Set();
-        const displayedExams = new Set();
-
+        const seen = new Set();
         (course.slots || []).forEach(slot => {
-
-            if (
-                !Number.isFinite(slot.start) ||
-                !Number.isFinite(slot.end) ||
-                slot.end <= slot.start
-            ) return;
-
+            if (!Number.isInteger(slot.day) || !byDay[slot.day] ||
+                !Number.isFinite(slot.start) || !Number.isFinite(slot.end) ||
+                slot.start < 0 || slot.end > 1440 || slot.end <= slot.start) return;
             const isFinal = slot.isFinal || slot.meetingType === "EXAM";
-            if (isFinal) {
-                const examKey = `${slot.day}-${slot.start}-${slot.end}-${slot.startDate}`;
-                if (displayedExams.has(examKey)) return;
-                displayedExams.add(examKey);
-            }
-            const firstHour = Math.floor(slot.start / 60);
-            const lastHour = firstHour + Math.ceil((slot.end - slot.start) / 60) - 1;
-
-            for (
-                let hour = firstHour;
-                hour <= lastHour;
-                hour++
-            ) {
-
-                const key = `${slot.day}-${hour}`;
-
-                if (!isFinal) {
-                    if (displayedCells.has(key)) continue;
-                    displayedCells.add(key);
-                }
-
-                const cell = document.querySelector(
-                    `#scheduleTable tbody tr[data-hour="${hour}"] td[data-day="${slot.day}"]`
-                );
-
-                if (!cell) continue;
-
+            const key = JSON.stringify([slot.day, slot.start, slot.end, isFinal, slot.startDate, slot.endDate]);
+            if (seen.has(key)) return;
+            seen.add(key);
+            byDay[slot.day].push({course, slot, isFinal});
+        });
+    });
+    byDay.forEach(events => {
+        events.sort((a,b) => a.slot.start - b.slot.start || b.slot.end - a.slot.end);
+        let group = [], end = -1;
+        function drawGroup() {
+            const lanes = [];
+            group.forEach(event => {
+                let lane = lanes.findIndex(t => t <= event.slot.start);
+                if (lane < 0) lane = lanes.length;
+                lanes[lane] = event.slot.end;
+                event.lane = lane;
+            });
+            group.forEach(({course, slot, isFinal, lane}) => {
+                const hour = Math.floor(slot.start / 60);
+                const cell = scheduleBody.querySelector(`tr[data-hour="${hour}"] td[data-day="${slot.day}"]`);
+                if (!cell) return;
                 const block = document.createElement("div");
-
-                block.className =
-                    course.status === "مسجل"
-                        ? "schedule-event is-registered"
-                        : "schedule-event is-pending";
-
+                block.className = `schedule-event ${course.status === "مسجل" ? "is-registered" : "is-pending"} ${isFinal ? "final-exam" : "lecture-event"}`;
+                const color = COURSE_COLORS[course.colorIndex % COURSE_COLORS.length];
                 block.style.backgroundColor = color;
                 block.style.setProperty("--course-color", color);
-
                 if (course.status !== "مسجل") {
-
-                    block.style.backgroundImage =
-                        "repeating-linear-gradient(45deg, rgba(255,255,255,0.28) 0 6px, transparent 6px 12px)";
-
+                    block.style.backgroundImage = "repeating-linear-gradient(45deg, rgba(255,255,255,0.28) 0 6px, transparent 6px 12px)";
                     block.style.borderStyle = "dashed";
                 }
-
                 const title = document.createElement("strong");
                 title.textContent = course.title;
-
                 const crn = document.createElement("span");
                 crn.textContent = course.crn;
-
-                const time =
-                    `${formatTime(slot.start)} – ${formatTime(slot.end)}`;
-
-                block.title =
-                    `${course.title} (${course.crn}) — ${time}`;
-
+                const time = `${formatTime(slot.start)} – ${formatTime(slot.end)}`;
+                block.title = `${course.title} (${course.crn}) — ${time}${isFinal ? " — " + (slot.startDate || "") : ""}`;
                 if (isFinal) {
-
-                    block.classList.add("final-exam");
-
                     const label = document.createElement("span");
                     label.className = "final-exam-label";
                     label.textContent = "اختبار نهائي";
-
                     const examTime = document.createElement("bdi");
                     examTime.className = "final-exam-time";
                     examTime.dir = "ltr";
                     examTime.textContent = time;
-
                     const date = document.createElement("span");
                     date.className = "final-exam-date";
                     date.textContent = slot.startDate || "";
-
                     block.append(label, title, crn, examTime, date);
-
-                    cell.appendChild(block);
-                    cell.classList.add("has-course");
-
-                    const rowHeight =
-                        cell.parentElement.getBoundingClientRect().height || 46;
-
-                    block.style.height =
-                        `${(slot.end - slot.start) / 60 * rowHeight - 4}px`;
-
-                    block.style.top =
-                        `${(slot.start % 60) / 60 * rowHeight + 2}px`;
-
-                    break;
-
-                } else {
-
-                    block.append(title, crn);
-                    cell.appendChild(block);
-                    cell.classList.add("has-course");
-                }
+                } else block.append(title, crn);
+                block.style.right = `calc(${lane / lanes.length * 100}% + 2px)`;
+                block.style.left = `calc(${(lanes.length - lane - 1) / lanes.length * 100}% + 2px)`;
+                block.style.top = `calc(${slot.start % 60 / 60 * 100}% + 1px)`;
+                block.style.height = `calc(${(slot.end - slot.start) / 60 * 100}% - 2px)`;
+                cell.appendChild(block);
+                cell.classList.add("has-course");
+            });
+        }
+        events.forEach(event => {
+            if (group.length && event.slot.start >= end) {
+                drawGroup(); group = []; end = -1;
             }
+            group.push(event);
+            end = Math.max(end, event.slot.end);
         });
+        if (group.length) drawGroup();
     });
 }
-
 
     // =====================================
     // Calculate credit hours
@@ -1890,6 +1843,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+
+
+
 
 
 
