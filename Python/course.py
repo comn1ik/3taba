@@ -3,6 +3,8 @@ import time
 import requests
 from pathlib import Path
 from collections import Counter
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 BASE_URL = (
     "https://bstureg.imamu.edu.sa/"
@@ -32,8 +34,18 @@ for subject, subject_name in subjects.items():
 
         try:
             with requests.Session() as session:
+                retry = Retry(
+                      total=2,
+                      connect=2,
+                      read=0,
+                     backoff_factor=5,
+                     allowed_methods=["GET"]
+               )
 
-                session.headers.update({
+               adapter = HTTPAdapter(max_retries=retry)
+               session.mount("https://", adapter)
+
+             session.headers.update({
                     "User-Agent": "Mozilla/5.0",
                     "Accept": "application/json, text/javascript, */*; q=0.01",
                     "X-Requested-With": "XMLHttpRequest",
