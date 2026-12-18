@@ -1595,21 +1595,15 @@ document.addEventListener("DOMContentLoaded", async () => {
         const table = document.createElement("table");
 
         table.className = "course-search-table";
-
-        const headers = [
-
-            "اسم المقرر",
-
-            "الرقم المرجعي",
-
-            "الساعات",
-
-            "الفرع",
-
-            "أوقات المحاضرات",
-
-            "الحالة"
-        ];
+const headers = [
+    "اسم المقرر",
+    "الرقم المرجعي",
+    "الساعات",
+    "اسم المحاضر",
+    "الفرع",
+    "أوقات المحاضرات",
+    "الحالة"
+];
 
         const head = table.createTHead().insertRow();
 
@@ -1624,65 +1618,121 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         const body = table.createTBody();
 
-        matches.forEach(course => {
+      matches.forEach(course => {
 
-            const tr = body.insertRow();
+    const tr = body.insertRow();
 
-            const meetings = (course.slots || []).map(slot =>
+    const instructor = String(course.instructor || "").trim();
 
-                `${days[slot.day] || ""} ${formatTime(slot.start)} - ${formatTime(slot.end)}`
+    const values = [
+        course.title,
+        course.crn,
+        course.credits,
+        instructor || "غير متوفر",
+        course.campus || "-"
+    ];
 
-            ).join("\n");
+    values.forEach((value, index) => {
 
-            const values = [
+        const cell = tr.insertCell();
 
-                course.title,
+        cell.textContent = value ?? "-";
 
-                course.crn,
+        if (index === 3 && !instructor) {
+            cell.classList.add("search-muted");
+        }
 
-                course.credits,
+    });
 
-                course.campus || "-",
+    // Lecture times
 
-                meetings || "-"
-            ];
+    const meetingCell = tr.insertCell();
 
-            values.forEach(value => {
+    meetingCell.className = "search-meetings";
 
-                tr.insertCell().textContent = value ?? "-";
+    const groups = new Map();
+
+    for (const slot of course.slots || []) {
+
+        const key = `${slot.start}-${slot.end}`;
+
+        if (!groups.has(key)) {
+
+            groups.set(key, {
+                start: slot.start,
+                end: slot.end,
+                days: new Set()
             });
 
-            const statusCell = tr.insertCell();
+        }
 
-            if (
+        groups.get(key).days.add(slot.day);
+    }
 
-                course.seatsAvailable == null ||
+    for (const meeting of groups.values()) {
 
-                course.seatsAvailable === ""
+        const row = document.createElement("div");
 
-            ) {
+        row.className = "search-meeting-row";
 
-                statusCell.textContent =
-                    "بيانات المقاعد غير متوفرة";
+        const day = document.createElement("span");
 
-            } else if (
+        day.className = "search-meeting-day";
 
-                Number(course.seatsAvailable) <= 0
+        day.textContent = [...meeting.days]
+            .sort((a, b) => a - b)
+            .map(d => days[d] || "")
+            .filter(Boolean)
+            .join("، ");
 
-            ) {
+        const time = document.createElement("bdi");
 
-                statusCell.textContent = "الشعبة مغلقة";
+        time.dir = "ltr";
 
-                statusCell.className = "search-closed";
+        time.className = "search-meeting-time";
 
-            } else {
+        time.textContent =
+            `${formatTime(meeting.start)} – ${formatTime(meeting.end)}`;
 
-                statusCell.textContent =
-                    `${course.seatsAvailable} مقاعد متاحة`;
+        row.append(day, time);
 
-                statusCell.className = "search-open";
-            }
-        });
+        meetingCell.appendChild(row);
+    }
+
+    if (!groups.size) {
+        meetingCell.textContent = "غير متوفر";
+        meetingCell.classList.add("search-muted");
+    }
+
+    // Section status
+
+    const statusCell = tr.insertCell();
+
+    if (
+        course.seatsAvailable == null ||
+        course.seatsAvailable === ""
+    ) {
+
+        statusCell.textContent =
+            "بيانات المقاعد غير متوفرة";
+
+        statusCell.className = "search-muted";
+
+    } else if (Number(course.seatsAvailable) <= 0) {
+
+        statusCell.textContent = "الشعبة مغلقة";
+
+        statusCell.className = "search-closed";
+
+    } else {
+
+        statusCell.textContent =
+            `${course.seatsAvailable} مقاعد متاحة`;
+
+        statusCell.className = "search-open";
+    }
+
+});
 
         results.appendChild(table);
     });
