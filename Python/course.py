@@ -144,9 +144,17 @@ for subject, subject_name in subjects.items():
                             "seatsAvailable": item.get(
                                 "seatsAvailable", 0
                             ),
-                            "meetings": item.get(
-                                "meetingsFaculty", []
-                            )
+                           "faculty": item.get("faculty") or [],
+
+"instructor": "، ".join(dict.fromkeys(
+    f["displayName"]
+    for f in (item.get("faculty") or [])
+    if f.get("displayName")
+)),
+
+"meetings": item.get(
+    "meetingsFaculty", []
+)
                         }
 
                     print(
