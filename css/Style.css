@@ -2240,3 +2240,164 @@ body > .note {
 }
 
 
+/* =========================================
+   3TABA - COURSE SEARCH TABLE
+========================================= */
+
+.registration-page #results {
+    overflow-x: auto;
+}
+
+/* Main table */
+
+.registration-page #results .course-search-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #dce4e7;
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 14px;
+    direction: rtl;
+    background: #ffffff;
+}
+
+/* Table header */
+
+.registration-page #results .course-search-table th {
+    background: #edf3f4;
+    color: #294b55;
+    border: 0;
+    border-bottom: 1px solid #dce4e7;
+    padding: 14px 12px;
+    white-space: nowrap;
+    font-weight: 700;
+}
+
+/* Table cells */
+
+.registration-page #results .course-search-table td {
+    border: 0;
+    border-bottom: 1px solid #e7edef;
+    padding: 14px 12px;
+    white-space: normal;
+    vertical-align: middle;
+    line-height: 1.6;
+}
+
+.registration-page #results .course-search-table tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Alternating rows */
+
+.registration-page #results .course-search-table tbody tr:nth-child(even) {
+    background: #f8fafb;
+}
+
+.registration-page #results .course-search-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.registration-page #results .course-search-table tbody tr:hover {
+    background: #eef5f6;
+}
+
+/* Course title */
+
+.registration-page #results .course-search-table td:first-child {
+    font-weight: 700;
+    min-width: 145px;
+}
+
+/* CRN and credit hours */
+
+.registration-page #results .course-search-table td:nth-child(2),
+.registration-page #results .course-search-table td:nth-child(3) {
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+/* Instructor */
+
+.registration-page #results .course-search-table td:nth-child(4) {
+    min-width: 135px;
+}
+
+/* Campus */
+
+.registration-page #results .course-search-table td:nth-child(5) {
+    min-width: 130px;
+}
+
+/* Unavailable information */
+
+.registration-page #results .course-search-table .search-muted {
+    color: #77828b;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+/* Lecture times column */
+
+.registration-page #results .course-search-table .search-meetings {
+    min-width: 245px;
+}
+
+/* Individual meeting row */
+
+.registration-page #results .search-meeting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 5px 0;
+}
+
+.registration-page #results .search-meeting-row + .search-meeting-row {
+    border-top: 1px solid #e5ecee;
+}
+
+/* Lecture days */
+
+.registration-page #results .search-meeting-day {
+    color: #42565e;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Lecture time */
+
+.registration-page #results .search-meeting-time {
+    direction: ltr;
+    unicode-bidi: isolate;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    font-size: 13px;
+    font-weight: 600;
+    color: #294b55;
+    background: #eaf1f3;
+    padding: 3px 7px;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+/* Available sections */
+
+.registration-page #results .course-search-table .search-open {
+    color: #276746;
+    background: transparent;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Closed sections */
+
+.registration-page #results .course-search-table .search-closed {
+    color: #a94442;
+    background: transparent;
+    font-weight: 700;
+    white-space: nowrap;
+}
