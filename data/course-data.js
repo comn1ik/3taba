@@ -10,6 +10,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 47,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -194,6 +196,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 47,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -378,6 +382,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -562,6 +568,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -678,6 +686,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -862,6 +872,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 80,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -978,6 +990,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -1094,6 +1108,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -1210,6 +1226,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -1326,6 +1344,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -1442,6 +1462,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -1558,6 +1580,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -1674,6 +1698,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 80,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -1790,6 +1816,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 80,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -1906,6 +1934,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -2022,6 +2052,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -2138,6 +2170,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -2254,6 +2288,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -2370,6 +2406,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 47,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -2486,6 +2524,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 47,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -2602,6 +2642,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -2718,6 +2760,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 42,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -2868,6 +2912,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 42,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -2950,6 +2996,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -3100,6 +3148,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -3250,6 +3300,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -3366,6 +3418,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -3516,6 +3570,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -3666,6 +3722,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -3748,6 +3806,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 36,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -3898,6 +3958,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 36,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -4048,6 +4110,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -4232,6 +4296,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -4416,6 +4482,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 42,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -4566,6 +4634,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 42,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -4716,6 +4786,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -4866,6 +4938,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5016,6 +5090,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5098,6 +5174,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5214,6 +5292,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5329,7 +5409,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 104,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5411,7 +5493,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 103,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5493,7 +5577,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 105,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5575,7 +5661,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 105,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5657,7 +5745,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 109,
+    "faculty": [
+      {
+        "bannerId": "565",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10377",
+        "displayName": "محمد عبدالله الجماز",
+        "emailAddress": "majammaz@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عبدالله الجماز",
     "meetings": [
       {
         "category": "01",
@@ -5739,7 +5840,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 129,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5821,7 +5924,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 77,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5903,7 +6008,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 102,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -5985,7 +6092,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 102,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -6067,7 +6176,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -6149,7 +6260,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 82,
+    "faculty": [
+      {
+        "bannerId": "568",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10512",
+        "displayName": "محمد ثعيل العتيبي",
+        "emailAddress": "mtalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد ثعيل العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -6231,7 +6355,9 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 129,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -6313,7 +6439,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 76,
+    "faculty": [
+      {
+        "bannerId": "569",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24309",
+        "displayName": "عادل إبراهيم السالم",
+        "emailAddress": "aisalem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عادل إبراهيم السالم",
     "meetings": [
       {
         "category": "01",
@@ -6395,7 +6534,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 129,
+    "faculty": [
+      {
+        "bannerId": "570",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24310",
+        "displayName": "ناصر محمد أحمد",
+        "emailAddress": "NMAAHMED@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ناصر محمد أحمد",
     "meetings": [
       {
         "category": "01",
@@ -6477,7 +6629,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 109,
+    "faculty": [
+      {
+        "bannerId": "571",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24311",
+        "displayName": "ميلاد محمد التزغدانتي",
+        "emailAddress": "mmtezeghdanti@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ميلاد محمد التزغدانتي",
     "meetings": [
       {
         "category": "01",
@@ -6559,7 +6724,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الذكاء الاصطناعي",
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 150,
+    "seatsAvailable": 82,
+    "faculty": [
+      {
+        "bannerId": "571",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24312",
+        "displayName": "ميلاد محمد التزغدانتي",
+        "emailAddress": "mmtezeghdanti@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ميلاد محمد التزغدانتي",
     "meetings": [
       {
         "category": "01",
@@ -6642,6 +6820,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 150,
+    "faculty": [
+      {
+        "bannerId": "566",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10225",
+        "displayName": "مسفر سعيد عبدالله الدوسري",
+        "emailAddress": "maldosari@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مسفر سعيد عبدالله الدوسري",
     "meetings": [
       {
         "category": "01",
@@ -6724,6 +6915,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 150,
+    "faculty": [
+      {
+        "bannerId": "566",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10395",
+        "displayName": "مسفر سعيد عبدالله الدوسري",
+        "emailAddress": "maldosari@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مسفر سعيد عبدالله الدوسري",
     "meetings": [
       {
         "category": "01",
@@ -6806,6 +7010,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 150,
+    "faculty": [
+      {
+        "bannerId": "567",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10268",
+        "displayName": "فهمان علي اسماعيل سعيد",
+        "emailAddress": "faesaeed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فهمان علي اسماعيل سعيد",
     "meetings": [
       {
         "category": "01",
@@ -6888,6 +7105,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "572",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27417",
+        "displayName": "مصطفى السيد ابراهيم",
+        "emailAddress": "meibrahim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مصطفى السيد ابراهيم",
     "meetings": [
       {
         "category": "01",
@@ -7004,6 +7234,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "574",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26453",
+        "displayName": "محمد اصف حبيب ابيد",
+        "emailAddress": "maabid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد اصف حبيب ابيد",
     "meetings": [
       {
         "category": "01",
@@ -7120,6 +7363,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "575",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26514",
+        "displayName": "ياسين محمد طاهر دعداع",
+        "emailAddress": "ymdaadaa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ياسين محمد طاهر دعداع",
     "meetings": [
       {
         "category": "01",
@@ -7270,6 +7526,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "575",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26608",
+        "displayName": "ياسين محمد طاهر دعداع",
+        "emailAddress": "ymdaadaa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ياسين محمد طاهر دعداع",
     "meetings": [
       {
         "category": "01",
@@ -7386,6 +7655,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "573",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27420",
+        "displayName": "سلطان نعمان قاسم",
+        "emailAddress": "snmohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سلطان نعمان قاسم",
     "meetings": [
       {
         "category": "01",
@@ -7502,6 +7784,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "573",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26363",
+        "displayName": "سلطان نعمان قاسم",
+        "emailAddress": "snmohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سلطان نعمان قاسم",
     "meetings": [
       {
         "category": "01",
@@ -7618,6 +7913,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "573",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27458",
+        "displayName": "سلطان نعمان قاسم",
+        "emailAddress": "snmohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سلطان نعمان قاسم",
     "meetings": [
       {
         "category": "01",
@@ -7700,6 +8008,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "575",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26702",
+        "displayName": "ياسين محمد طاهر دعداع",
+        "emailAddress": "ymdaadaa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ياسين محمد طاهر دعداع",
     "meetings": [
       {
         "category": "01",
@@ -7816,6 +8137,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "575",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26677",
+        "displayName": "ياسين محمد طاهر دعداع",
+        "emailAddress": "ymdaadaa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ياسين محمد طاهر دعداع",
     "meetings": [
       {
         "category": "01",
@@ -7932,6 +8266,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "575",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26694",
+        "displayName": "ياسين محمد طاهر دعداع",
+        "emailAddress": "ymdaadaa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ياسين محمد طاهر دعداع",
     "meetings": [
       {
         "category": "01",
@@ -8081,7 +8428,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
+    "seatsAvailable": 8,
+    "faculty": [
+      {
+        "bannerId": "566",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26384",
+        "displayName": "مسفر سعيد عبدالله الدوسري",
+        "emailAddress": "maldosari@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مسفر سعيد عبدالله الدوسري",
     "meetings": [
       {
         "category": "01",
@@ -8197,7 +8557,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
+    "seatsAvailable": 10,
+    "faculty": [
+      {
+        "bannerId": "576",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26517",
+        "displayName": "عبدالله ابراهيم الصبيح",
+        "emailAddress": "abinsabih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله ابراهيم الصبيح",
     "meetings": [
       {
         "category": "01",
@@ -8338,156 +8711,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2496267,
-    "crn": "26570",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "علوم الحاسب",
-    "courseNumber": "1111",
-    "title": "أساسيات الحوسبة والأخلاقيات",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26570",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26570",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2029",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26570",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26570",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2029",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26570",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26570",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2029",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26570",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1300",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26570",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "1500",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/06/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2496253,
     "crn": "26556",
     "term": "144820",
@@ -8497,7 +8720,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
+    "seatsAvailable": 7,
+    "faculty": [
+      {
+        "bannerId": "577",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26556",
+        "displayName": "محمد حبيب العربي بودهير",
+        "emailAddress": "MHEBOUDIHIR@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد حبيب العربي بودهير",
     "meetings": [
       {
         "category": "01",
@@ -8647,7 +8883,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
+    "seatsAvailable": 10,
+    "faculty": [
+      {
+        "bannerId": "578",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26563",
+        "displayName": "خالد عبدالعزيز عبدالرحمن الشلفان",
+        "emailAddress": "kashalfan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "خالد عبدالعزيز عبدالرحمن الشلفان",
     "meetings": [
       {
         "category": "01",
@@ -8797,7 +9046,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
+    "seatsAvailable": 11,
+    "faculty": [
+      {
+        "bannerId": "570",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26344",
+        "displayName": "ناصر محمد أحمد",
+        "emailAddress": "NMAAHMED@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ناصر محمد أحمد",
     "meetings": [
       {
         "category": "01",
@@ -8947,7 +9209,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
+    "seatsAvailable": 7,
+    "faculty": [
+      {
+        "bannerId": "570",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26485",
+        "displayName": "ناصر محمد أحمد",
+        "emailAddress": "NMAAHMED@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ناصر محمد أحمد",
     "meetings": [
       {
         "category": "01",
@@ -9098,6 +9373,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "566",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26744",
+        "displayName": "مسفر سعيد عبدالله الدوسري",
+        "emailAddress": "maldosari@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مسفر سعيد عبدالله الدوسري",
     "meetings": [
       {
         "category": "01",
@@ -9214,6 +9502,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "579",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27459",
+        "displayName": "الهادي سليمان الهادي",
+        "emailAddress": "esabdegader@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "الهادي سليمان الهادي",
     "meetings": [
       {
         "category": "01",
@@ -9398,6 +9699,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "576",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27460",
+        "displayName": "عبدالله ابراهيم الصبيح",
+        "emailAddress": "abinsabih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله ابراهيم الصبيح",
     "meetings": [
       {
         "category": "01",
@@ -9582,6 +9896,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "579",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27461",
+        "displayName": "الهادي سليمان الهادي",
+        "emailAddress": "esabdegader@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "الهادي سليمان الهادي",
     "meetings": [
       {
         "category": "01",
@@ -9766,6 +10093,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "569",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26644",
+        "displayName": "عادل إبراهيم السالم",
+        "emailAddress": "aisalem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عادل إبراهيم السالم",
     "meetings": [
       {
         "category": "01",
@@ -9984,6 +10324,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "569",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26646",
+        "displayName": "عادل إبراهيم السالم",
+        "emailAddress": "aisalem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عادل إبراهيم السالم",
     "meetings": [
       {
         "category": "01",
@@ -10168,6 +10521,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "576",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26391",
+        "displayName": "عبدالله ابراهيم الصبيح",
+        "emailAddress": "abinsabih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله ابراهيم الصبيح",
     "meetings": [
       {
         "category": "01",
@@ -10352,6 +10718,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "579",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26649",
+        "displayName": "الهادي سليمان الهادي",
+        "emailAddress": "esabdegader@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "الهادي سليمان الهادي",
     "meetings": [
       {
         "category": "01",
@@ -10570,6 +10949,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "579",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26502",
+        "displayName": "الهادي سليمان الهادي",
+        "emailAddress": "esabdegader@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "الهادي سليمان الهادي",
     "meetings": [
       {
         "category": "01",
@@ -10754,6 +11146,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "569",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26683",
+        "displayName": "عادل إبراهيم السالم",
+        "emailAddress": "aisalem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عادل إبراهيم السالم",
     "meetings": [
       {
         "category": "01",
@@ -10938,6 +11343,29 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "580",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26589",
+        "displayName": "عبدالله راشد زيد ال طالب",
+        "emailAddress": "araltaleb@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      },
+      {
+        "bannerId": "576",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26589",
+        "displayName": "عبدالله ابراهيم الصبيح",
+        "emailAddress": "abinsabih@imamu.edu.sa",
+        "primaryIndicator": false,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله راشد زيد ال طالب، عبدالله ابراهيم الصبيح",
     "meetings": [
       {
         "category": "01",
@@ -11156,6 +11584,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "580",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26509",
+        "displayName": "عبدالله راشد زيد ال طالب",
+        "emailAddress": "araltaleb@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله راشد زيد ال طالب",
     "meetings": [
       {
         "category": "01",
@@ -11374,6 +11815,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "580",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26614",
+        "displayName": "عبدالله راشد زيد ال طالب",
+        "emailAddress": "araltaleb@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله راشد زيد ال طالب",
     "meetings": [
       {
         "category": "01",
@@ -11592,6 +12046,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "574",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26638",
+        "displayName": "محمد اصف حبيب ابيد",
+        "emailAddress": "maabid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد اصف حبيب ابيد",
     "meetings": [
       {
         "category": "01",
@@ -11708,6 +12175,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "574",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26573",
+        "displayName": "محمد اصف حبيب ابيد",
+        "emailAddress": "maabid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد اصف حبيب ابيد",
     "meetings": [
       {
         "category": "01",
@@ -11858,6 +12338,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "578",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26368",
+        "displayName": "خالد عبدالعزيز عبدالرحمن الشلفان",
+        "emailAddress": "kashalfan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "خالد عبدالعزيز عبدالرحمن الشلفان",
     "meetings": [
       {
         "category": "01",
@@ -11974,6 +12467,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "581",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26533",
+        "displayName": "سهيل جبار عبدالجبار",
+        "emailAddress": "sJJabar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سهيل جبار عبدالجبار",
     "meetings": [
       {
         "category": "01",
@@ -12090,6 +12596,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "578",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26543",
+        "displayName": "خالد عبدالعزيز عبدالرحمن الشلفان",
+        "emailAddress": "kashalfan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "خالد عبدالعزيز عبدالرحمن الشلفان",
     "meetings": [
       {
         "category": "01",
@@ -12206,6 +12725,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "581",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26735",
+        "displayName": "سهيل جبار عبدالجبار",
+        "emailAddress": "sJJabar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سهيل جبار عبدالجبار",
     "meetings": [
       {
         "category": "01",
@@ -12322,6 +12854,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "581",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26736",
+        "displayName": "سهيل جبار عبدالجبار",
+        "emailAddress": "sJJabar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سهيل جبار عبدالجبار",
     "meetings": [
       {
         "category": "01",
@@ -12438,6 +12983,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "581",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26737",
+        "displayName": "سهيل جبار عبدالجبار",
+        "emailAddress": "sJJabar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سهيل جبار عبدالجبار",
     "meetings": [
       {
         "category": "01",
@@ -12554,6 +13112,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "568",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26516",
+        "displayName": "محمد ثعيل العتيبي",
+        "emailAddress": "mtalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد ثعيل العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -12670,6 +13241,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "568",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26675",
+        "displayName": "محمد ثعيل العتيبي",
+        "emailAddress": "mtalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد ثعيل العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -12786,6 +13370,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "568",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26566",
+        "displayName": "محمد ثعيل العتيبي",
+        "emailAddress": "mtalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد ثعيل العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -12902,6 +13499,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "581",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26435",
+        "displayName": "سهيل جبار عبدالجبار",
+        "emailAddress": "sJJabar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سهيل جبار عبدالجبار",
     "meetings": [
       {
         "category": "01",
@@ -13018,6 +13628,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "581",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26588",
+        "displayName": "سهيل جبار عبدالجبار",
+        "emailAddress": "sJJabar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سهيل جبار عبدالجبار",
     "meetings": [
       {
         "category": "01",
@@ -13134,6 +13757,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "584",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26426",
+        "displayName": "احمد محمد جاد الله",
+        "emailAddress": "amagadallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "احمد محمد جاد الله",
     "meetings": [
       {
         "category": "01",
@@ -13352,6 +13988,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "584",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26378",
+        "displayName": "احمد محمد جاد الله",
+        "emailAddress": "amagadallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "احمد محمد جاد الله",
     "meetings": [
       {
         "category": "01",
@@ -13570,6 +14219,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "583",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26450",
+        "displayName": "حسين بيريز",
+        "emailAddress": "hperez@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حسين بيريز",
     "meetings": [
       {
         "category": "01",
@@ -13788,6 +14450,29 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "582",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26347",
+        "displayName": "فيصل عبدالعزيز العثمان",
+        "emailAddress": "fabalothman@imamu.edu.sa",
+        "primaryIndicator": false,
+        "term": "144820"
+      },
+      {
+        "bannerId": "583",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26347",
+        "displayName": "حسين بيريز",
+        "emailAddress": "hperez@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فيصل عبدالعزيز العثمان، حسين بيريز",
     "meetings": [
       {
         "category": "01",
@@ -14006,6 +14691,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "584",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26605",
+        "displayName": "احمد محمد جاد الله",
+        "emailAddress": "amagadallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "احمد محمد جاد الله",
     "meetings": [
       {
         "category": "01",
@@ -14224,6 +14922,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "582",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26669",
+        "displayName": "فيصل عبدالعزيز العثمان",
+        "emailAddress": "fabalothman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فيصل عبدالعزيز العثمان",
     "meetings": [
       {
         "category": "01",
@@ -14442,6 +15153,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "583",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26650",
+        "displayName": "حسين بيريز",
+        "emailAddress": "hperez@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حسين بيريز",
     "meetings": [
       {
         "category": "01",
@@ -14660,6 +15384,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "582",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26748",
+        "displayName": "فيصل عبدالعزيز العثمان",
+        "emailAddress": "fabalothman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فيصل عبدالعزيز العثمان",
     "meetings": [
       {
         "category": "01",
@@ -14878,6 +15615,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "582",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26739",
+        "displayName": "فيصل عبدالعزيز العثمان",
+        "emailAddress": "fabalothman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فيصل عبدالعزيز العثمان",
     "meetings": [
       {
         "category": "01",
@@ -15096,6 +15846,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "587",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26413",
+        "displayName": "ابراهيم عبدالمنعم عبدالمجيد",
+        "emailAddress": "IAabdelmeguid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم عبدالمنعم عبدالمجيد",
     "meetings": [
       {
         "category": "01",
@@ -15314,6 +16077,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "587",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26635",
+        "displayName": "ابراهيم عبدالمنعم عبدالمجيد",
+        "emailAddress": "IAabdelmeguid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم عبدالمنعم عبدالمجيد",
     "meetings": [
       {
         "category": "01",
@@ -15532,6 +16308,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "587",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26412",
+        "displayName": "ابراهيم عبدالمنعم عبدالمجيد",
+        "emailAddress": "IAabdelmeguid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم عبدالمنعم عبدالمجيد",
     "meetings": [
       {
         "category": "01",
@@ -15750,6 +16539,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "585",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26387",
+        "displayName": "عمران عبدالغفار قريشي",
+        "emailAddress": "iqureshi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عمران عبدالغفار قريشي",
     "meetings": [
       {
         "category": "01",
@@ -15968,6 +16770,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "585",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26655",
+        "displayName": "عمران عبدالغفار قريشي",
+        "emailAddress": "iqureshi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عمران عبدالغفار قريشي",
     "meetings": [
       {
         "category": "01",
@@ -16186,6 +17001,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "585",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26696",
+        "displayName": "عمران عبدالغفار قريشي",
+        "emailAddress": "iqureshi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عمران عبدالغفار قريشي",
     "meetings": [
       {
         "category": "01",
@@ -16404,6 +17232,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "586",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26388",
+        "displayName": "محمد حسين فايز الخطيب",
+        "emailAddress": "mhalkhatib@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد حسين فايز الخطيب",
     "meetings": [
       {
         "category": "01",
@@ -16622,6 +17463,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "586",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26557",
+        "displayName": "محمد حسين فايز الخطيب",
+        "emailAddress": "mhalkhatib@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد حسين فايز الخطيب",
     "meetings": [
       {
         "category": "01",
@@ -16840,6 +17694,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "586",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26540",
+        "displayName": "محمد حسين فايز الخطيب",
+        "emailAddress": "mhalkhatib@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد حسين فايز الخطيب",
     "meetings": [
       {
         "category": "01",
@@ -17024,6 +17891,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -17207,7 +18076,9 @@ window.COURSE_DATA = [
     "title": "برمجة الحاسب للعلوم",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
+    "seatsAvailable": 21,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -17392,6 +18263,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -17576,6 +18449,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "573",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26691",
+        "displayName": "سلطان نعمان قاسم",
+        "emailAddress": "snmohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سلطان نعمان قاسم",
     "meetings": [
       {
         "category": "01",
@@ -17726,6 +18612,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "573",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26592",
+        "displayName": "سلطان نعمان قاسم",
+        "emailAddress": "snmohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سلطان نعمان قاسم",
     "meetings": [
       {
         "category": "01",
@@ -17876,6 +18775,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "573",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26356",
+        "displayName": "سلطان نعمان قاسم",
+        "emailAddress": "snmohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سلطان نعمان قاسم",
     "meetings": [
       {
         "category": "01",
@@ -17992,6 +18904,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "589",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26633",
+        "displayName": "غانيش كوما بيرومال",
+        "emailAddress": "gpperumal@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غانيش كوما بيرومال",
     "meetings": [
       {
         "category": "01",
@@ -18108,6 +19033,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "589",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26579",
+        "displayName": "غانيش كوما بيرومال",
+        "emailAddress": "gpperumal@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غانيش كوما بيرومال",
     "meetings": [
       {
         "category": "01",
@@ -18224,6 +19162,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "589",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26492",
+        "displayName": "غانيش كوما بيرومال",
+        "emailAddress": "gpperumal@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غانيش كوما بيرومال",
     "meetings": [
       {
         "category": "01",
@@ -18340,6 +19291,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 15,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -18490,6 +19443,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "588",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26421",
+        "displayName": "علاء الدين سيد احمد",
+        "emailAddress": "asmohamed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "علاء الدين سيد احمد",
     "meetings": [
       {
         "category": "01",
@@ -18674,6 +19640,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "588",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26396",
+        "displayName": "علاء الدين سيد احمد",
+        "emailAddress": "asmohamed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "علاء الدين سيد احمد",
     "meetings": [
       {
         "category": "01",
@@ -18790,6 +19769,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "588",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26568",
+        "displayName": "علاء الدين سيد احمد",
+        "emailAddress": "asmohamed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "علاء الدين سيد احمد",
     "meetings": [
       {
         "category": "01",
@@ -18906,6 +19898,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "572",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26679",
+        "displayName": "مصطفى السيد ابراهيم",
+        "emailAddress": "meibrahim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مصطفى السيد ابراهيم",
     "meetings": [
       {
         "category": "01",
@@ -19022,6 +20027,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "572",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26689",
+        "displayName": "مصطفى السيد ابراهيم",
+        "emailAddress": "meibrahim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مصطفى السيد ابراهيم",
     "meetings": [
       {
         "category": "01",
@@ -19138,6 +20156,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "572",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26574",
+        "displayName": "مصطفى السيد ابراهيم",
+        "emailAddress": "meibrahim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مصطفى السيد ابراهيم",
     "meetings": [
       {
         "category": "01",
@@ -19254,6 +20285,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "570",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26690",
+        "displayName": "ناصر محمد أحمد",
+        "emailAddress": "NMAAHMED@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ناصر محمد أحمد",
     "meetings": [
       {
         "category": "01",
@@ -19370,6 +20414,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "590",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26528",
+        "displayName": "عبدالعزيز ابراهيم سعد المحيميد",
+        "emailAddress": "aialmohimeed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالعزيز ابراهيم سعد المحيميد",
     "meetings": [
       {
         "category": "01",
@@ -19486,6 +20543,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "590",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26741",
+        "displayName": "عبدالعزيز ابراهيم سعد المحيميد",
+        "emailAddress": "aialmohimeed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالعزيز ابراهيم سعد المحيميد",
     "meetings": [
       {
         "category": "01",
@@ -19602,6 +20672,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "570",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27462",
+        "displayName": "ناصر محمد أحمد",
+        "emailAddress": "NMAAHMED@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ناصر محمد أحمد",
     "meetings": [
       {
         "category": "01",
@@ -19684,6 +20767,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "591",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26585",
+        "displayName": "غفران أحمد أنصاري",
+        "emailAddress": "GSAnsari@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غفران أحمد أنصاري",
     "meetings": [
       {
         "category": "01",
@@ -19834,6 +20930,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "591",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26427",
+        "displayName": "غفران أحمد أنصاري",
+        "emailAddress": "GSAnsari@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غفران أحمد أنصاري",
     "meetings": [
       {
         "category": "01",
@@ -19984,6 +21093,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "591",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26483",
+        "displayName": "غفران أحمد أنصاري",
+        "emailAddress": "GSAnsari@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غفران أحمد أنصاري",
     "meetings": [
       {
         "category": "01",
@@ -20100,6 +21222,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "587",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26338",
+        "displayName": "ابراهيم عبدالمنعم عبدالمجيد",
+        "emailAddress": "IAabdelmeguid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم عبدالمنعم عبدالمجيد",
     "meetings": [
       {
         "category": "01",
@@ -20250,6 +21385,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "587",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26443",
+        "displayName": "ابراهيم عبدالمنعم عبدالمجيد",
+        "emailAddress": "IAabdelmeguid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم عبدالمنعم عبدالمجيد",
     "meetings": [
       {
         "category": "01",
@@ -20400,6 +21548,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "587",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26393",
+        "displayName": "ابراهيم عبدالمنعم عبدالمجيد",
+        "emailAddress": "IAabdelmeguid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم عبدالمنعم عبدالمجيد",
     "meetings": [
       {
         "category": "01",
@@ -20550,6 +21711,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "592",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26567",
+        "displayName": "وليد محمد النويصر",
+        "emailAddress": "wmalnuwaiser@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وليد محمد النويصر",
     "meetings": [
       {
         "category": "01",
@@ -20666,6 +21840,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "592",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26410",
+        "displayName": "وليد محمد النويصر",
+        "emailAddress": "wmalnuwaiser@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وليد محمد النويصر",
     "meetings": [
       {
         "category": "01",
@@ -20782,6 +21969,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "592",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26429",
+        "displayName": "وليد محمد النويصر",
+        "emailAddress": "wmalnuwaiser@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وليد محمد النويصر",
     "meetings": [
       {
         "category": "01",
@@ -20932,6 +22132,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "571",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26553",
+        "displayName": "ميلاد محمد التزغدانتي",
+        "emailAddress": "mmtezeghdanti@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ميلاد محمد التزغدانتي",
     "meetings": [
       {
         "category": "01",
@@ -21048,6 +22261,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "571",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26609",
+        "displayName": "ميلاد محمد التزغدانتي",
+        "emailAddress": "mmtezeghdanti@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ميلاد محمد التزغدانتي",
     "meetings": [
       {
         "category": "01",
@@ -21164,6 +22390,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "571",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26742",
+        "displayName": "ميلاد محمد التزغدانتي",
+        "emailAddress": "mmtezeghdanti@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ميلاد محمد التزغدانتي",
     "meetings": [
       {
         "category": "01",
@@ -21280,6 +22519,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -21396,6 +22637,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "593",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26523",
+        "displayName": "عبدالله احمد العصيمي",
+        "emailAddress": "aalosaimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله احمد العصيمي",
     "meetings": [
       {
         "category": "01",
@@ -21546,6 +22800,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "593",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26354",
+        "displayName": "عبدالله احمد العصيمي",
+        "emailAddress": "aalosaimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله احمد العصيمي",
     "meetings": [
       {
         "category": "01",
@@ -21662,6 +22929,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "593",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26561",
+        "displayName": "عبدالله احمد العصيمي",
+        "emailAddress": "aalosaimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله احمد العصيمي",
     "meetings": [
       {
         "category": "01",
@@ -21812,6 +23092,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "584",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26670",
+        "displayName": "احمد محمد جاد الله",
+        "emailAddress": "amagadallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "احمد محمد جاد الله",
     "meetings": [
       {
         "category": "01",
@@ -21894,6 +23187,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -21976,6 +23271,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -22058,6 +23355,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "583",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26618",
+        "displayName": "حسين بيريز",
+        "emailAddress": "hperez@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حسين بيريز",
     "meetings": [
       {
         "category": "01",
@@ -22140,6 +23450,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "583",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26747",
+        "displayName": "حسين بيريز",
+        "emailAddress": "hperez@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حسين بيريز",
     "meetings": [
       {
         "category": "01",
@@ -22222,6 +23545,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "577",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26674",
+        "displayName": "محمد حبيب العربي بودهير",
+        "emailAddress": "MHEBOUDIHIR@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد حبيب العربي بودهير",
     "meetings": [
       {
         "category": "01",
@@ -22372,6 +23708,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -22522,6 +23860,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -22672,6 +24012,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "589",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26441",
+        "displayName": "غانيش كوما بيرومال",
+        "emailAddress": "gpperumal@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غانيش كوما بيرومال",
     "meetings": [
       {
         "category": "01",
@@ -22822,6 +24175,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "574",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26578",
+        "displayName": "محمد اصف حبيب ابيد",
+        "emailAddress": "maabid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد اصف حبيب ابيد",
     "meetings": [
       {
         "category": "01",
@@ -22972,6 +24338,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "574",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26673",
+        "displayName": "محمد اصف حبيب ابيد",
+        "emailAddress": "maabid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد اصف حبيب ابيد",
     "meetings": [
       {
         "category": "01",
@@ -23088,6 +24467,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "582",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26380",
+        "displayName": "فيصل عبدالعزيز العثمان",
+        "emailAddress": "fabalothman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فيصل عبدالعزيز العثمان",
     "meetings": [
       {
         "category": "01",
@@ -23204,6 +24596,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "593",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26636",
+        "displayName": "عبدالله احمد العصيمي",
+        "emailAddress": "aalosaimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله احمد العصيمي",
     "meetings": [
       {
         "category": "01",
@@ -23320,6 +24725,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "593",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26693",
+        "displayName": "عبدالله احمد العصيمي",
+        "emailAddress": "aalosaimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالله احمد العصيمي",
     "meetings": [
       {
         "category": "01",
@@ -23436,6 +24854,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "594",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26648",
+        "displayName": "هاشمي بن احمد بن ناصر",
+        "emailAddress": "hamnasser@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هاشمي بن احمد بن ناصر",
     "meetings": [
       {
         "category": "01",
@@ -23552,6 +24983,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "594",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26496",
+        "displayName": "هاشمي بن احمد بن ناصر",
+        "emailAddress": "hamnasser@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هاشمي بن احمد بن ناصر",
     "meetings": [
       {
         "category": "01",
@@ -23668,6 +25112,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "594",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26572",
+        "displayName": "هاشمي بن احمد بن ناصر",
+        "emailAddress": "hamnasser@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هاشمي بن احمد بن ناصر",
     "meetings": [
       {
         "category": "01",
@@ -23784,6 +25241,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "567",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27465",
+        "displayName": "فهمان علي اسماعيل سعيد",
+        "emailAddress": "faesaeed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فهمان علي اسماعيل سعيد",
     "meetings": [
       {
         "category": "01",
@@ -23866,6 +25336,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "582",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27467",
+        "displayName": "فيصل عبدالعزيز العثمان",
+        "emailAddress": "fabalothman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فيصل عبدالعزيز العثمان",
     "meetings": [
       {
         "category": "01",
@@ -23948,6 +25431,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "595",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26498",
+        "displayName": "قيصر عباس محمد عباس",
+        "emailAddress": "qaabbas@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "قيصر عباس محمد عباس",
     "meetings": [
       {
         "category": "01",
@@ -24098,6 +25594,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "595",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27468",
+        "displayName": "قيصر عباس محمد عباس",
+        "emailAddress": "qaabbas@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "قيصر عباس محمد عباس",
     "meetings": [
       {
         "category": "01",
@@ -24180,6 +25689,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "595",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26461",
+        "displayName": "قيصر عباس محمد عباس",
+        "emailAddress": "qaabbas@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "قيصر عباس محمد عباس",
     "meetings": [
       {
         "category": "01",
@@ -24296,6 +25818,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "595",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26662",
+        "displayName": "قيصر عباس محمد عباس",
+        "emailAddress": "qaabbas@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "قيصر عباس محمد عباس",
     "meetings": [
       {
         "category": "01",
@@ -24412,6 +25947,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "565",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26360",
+        "displayName": "محمد عبدالله الجماز",
+        "emailAddress": "majammaz@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عبدالله الجماز",
     "meetings": [
       {
         "category": "01",
@@ -24528,6 +26076,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "565",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26337",
+        "displayName": "محمد عبدالله الجماز",
+        "emailAddress": "majammaz@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عبدالله الجماز",
     "meetings": [
       {
         "category": "01",
@@ -24644,6 +26205,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "565",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26478",
+        "displayName": "محمد عبدالله الجماز",
+        "emailAddress": "majammaz@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عبدالله الجماز",
     "meetings": [
       {
         "category": "01",
@@ -24760,6 +26334,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 8,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -24808,6 +26384,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 8,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -24856,6 +26434,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 12,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -24904,6 +26484,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -24952,6 +26534,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25000,6 +26584,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25048,6 +26634,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25096,6 +26684,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25144,6 +26734,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25192,6 +26784,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25240,6 +26834,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25288,6 +26884,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25336,6 +26934,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25384,6 +26984,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25432,6 +27034,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25480,6 +27084,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25528,6 +27134,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25576,6 +27184,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25624,6 +27234,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25672,6 +27284,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25720,6 +27334,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25768,6 +27384,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25816,6 +27434,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25864,6 +27484,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25912,6 +27534,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -25960,6 +27584,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26008,6 +27634,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26056,6 +27684,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26104,6 +27734,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26152,6 +27784,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26200,6 +27834,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26248,6 +27884,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26296,6 +27934,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26344,6 +27984,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26392,6 +28034,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26440,6 +28084,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26488,6 +28134,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26536,6 +28184,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26584,6 +28234,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26632,6 +28284,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26680,6 +28334,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26728,6 +28384,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26776,6 +28434,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26824,6 +28484,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26872,6 +28534,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26920,6 +28584,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -26968,6 +28634,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27016,6 +28684,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27064,6 +28734,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27112,6 +28784,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27160,6 +28834,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27208,6 +28884,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27256,6 +28934,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27304,6 +28984,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27352,6 +29034,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27400,6 +29084,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27448,6 +29134,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27496,6 +29184,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27544,6 +29234,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27592,6 +29284,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27640,6 +29334,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27688,6 +29384,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27736,6 +29434,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27784,6 +29484,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27832,6 +29534,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27880,6 +29584,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -27918,6 +29624,982 @@ window.COURSE_DATA = [
     ]
   },
   {
+    "id": 2499310,
+    "crn": "27666",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6130",
+    "title": "شبكات الحاسب المتقدمة",
+    "credits": 3,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "574",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27666",
+        "displayName": "محمد اصف حبيب ابيد",
+        "emailAddress": "maabid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد اصف حبيب ابيد",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27666",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1600",
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27666",
+          "creditHourSession": 3.0,
+          "endDate": "05/29/2027",
+          "endTime": "1900",
+          "friday": false,
+          "hoursWeek": 3.0,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": true,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27666",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1600",
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27666",
+          "creditHourSession": 0.0,
+          "endDate": "06/13/2027",
+          "endTime": "1900",
+          "friday": false,
+          "hoursWeek": 3.0,
+          "meetingScheduleType": "01",
+          "meetingType": "EXAM",
+          "meetingTypeDescription": "اختبار",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "06/13/2027",
+          "sunday": true,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499308,
+    "crn": "27663",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6162",
+    "title": "التعلم العميق",
+    "credits": 3,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27663",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1600",
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27663",
+          "creditHourSession": 0.0,
+          "endDate": "06/10/2027",
+          "endTime": "1900",
+          "friday": false,
+          "hoursWeek": 3.0,
+          "meetingScheduleType": "01",
+          "meetingType": "EXAM",
+          "meetingTypeDescription": "اختبار",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "06/10/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": true,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27663",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1600",
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27663",
+          "creditHourSession": 3.0,
+          "endDate": "05/29/2027",
+          "endTime": "1900",
+          "friday": false,
+          "hoursWeek": 3.0,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": true,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499309,
+    "crn": "27664",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6165",
+    "title": "تنقيب البيانات وتحليل البيانات الكبيرة",
+    "credits": 3,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "584",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27664",
+        "displayName": "احمد محمد جاد الله",
+        "emailAddress": "amagadallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "احمد محمد جاد الله",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27664",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1600",
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27664",
+          "creditHourSession": 3.0,
+          "endDate": "05/29/2027",
+          "endTime": "1900",
+          "friday": false,
+          "hoursWeek": 3.0,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27664",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1600",
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27664",
+          "creditHourSession": 0.0,
+          "endDate": "06/10/2027",
+          "endTime": "1900",
+          "friday": false,
+          "hoursWeek": 3.0,
+          "meetingScheduleType": "01",
+          "meetingType": "EXAM",
+          "meetingTypeDescription": "اختبار",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "06/10/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": true,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499311,
+    "crn": "27667",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6195",
+    "title": "ندوة في طرق البحث",
+    "credits": 1,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27667",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1600",
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27667",
+          "creditHourSession": 1.0,
+          "endDate": "05/29/2027",
+          "endTime": "1700",
+          "friday": false,
+          "hoursWeek": 1.0,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": true
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27667",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1600",
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27667",
+          "creditHourSession": 0.0,
+          "endDate": "06/16/2027",
+          "endTime": "1900",
+          "friday": false,
+          "hoursWeek": 3.0,
+          "meetingScheduleType": "01",
+          "meetingType": "EXAM",
+          "meetingTypeDescription": "اختبار",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "06/16/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": true
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499312,
+    "crn": "27668",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27668",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27668",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499313,
+    "crn": "27669",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27669",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27669",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499314,
+    "crn": "27670",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27670",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27670",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499315,
+    "crn": "27671",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27671",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27671",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499316,
+    "crn": "27672",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27672",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27672",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499317,
+    "crn": "27673",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27673",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27673",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499318,
+    "crn": "27674",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27674",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27674",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499319,
+    "crn": "27675",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27675",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27675",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499320,
+    "crn": "27676",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27676",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27676",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2499321,
+    "crn": "27677",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "6299",
+    "title": "الرسالة",
+    "credits": 9,
+    "campus": "المدينة الجامعية انتظام - طلاب",
+    "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27677",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": null,
+          "building": null,
+          "buildingDescription": null,
+          "campus": null,
+          "campusDescription": null,
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27677",
+          "creditHourSession": 9.0,
+          "endDate": "05/29/2027",
+          "endTime": null,
+          "friday": false,
+          "hoursWeek": 9.0,
+          "meetingScheduleType": "08",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
+    "id": 2481823,
+    "crn": "19353",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "0115",
+    "title": "أساسيات البرمجة",
+    "credits": 4,
+    "campus": "مدينة الملك عبدالله -طالبات",
+    "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "19353",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1015",
+          "building": "321",
+          "buildingDescription": "الاقتصاد والاجتماع - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "19353",
+          "creditHourSession": 4.0,
+          "endDate": "05/29/2027",
+          "endTime": "1105",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "19353",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1110",
+          "building": "321",
+          "buildingDescription": "الاقتصاد والاجتماع - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "19353",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1200",
+          "friday": false,
+          "hoursWeek": 1.66,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": true,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "19353",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1230",
+          "building": "321",
+          "buildingDescription": "الاقتصاد والاجتماع - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "19353",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1320",
+          "friday": false,
+          "hoursWeek": 1.66,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": true,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
     "id": 2481696,
     "crn": "19226",
     "term": "144820",
@@ -27928,6 +30610,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -28044,6 +30728,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -28184,19 +30870,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2481823,
-    "crn": "19353",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "علوم الحاسب",
-    "courseNumber": "0115",
-    "title": "أساسيات البرمجة",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 35,
-    "meetings": []
-  },
-  {
     "id": 2482244,
     "crn": "19774",
     "term": "144820",
@@ -28207,6 +30880,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -28323,6 +30998,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -28473,6 +31150,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -28589,6 +31268,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -28705,6 +31386,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -28821,6 +31504,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -28937,6 +31622,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -29053,6 +31740,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -29169,6 +31858,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -29285,6 +31976,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -29401,6 +32094,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -29517,6 +32212,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -29633,6 +32330,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -29749,6 +32448,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -29865,6 +32566,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -29981,6 +32684,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -30131,6 +32836,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -30213,6 +32920,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -30363,6 +33072,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -30445,6 +33156,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -30595,6 +33308,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -30711,6 +33426,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -30724,6 +33441,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -30874,6 +33593,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -30956,6 +33677,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -31106,6 +33829,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -31188,6 +33913,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -31270,6 +33997,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -31352,6 +34081,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -31434,6 +34165,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -31447,6 +34180,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -31529,6 +34264,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -31611,6 +34348,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -31727,6 +34466,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -31877,6 +34618,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -32061,7 +34804,43 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "26959",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1845",
+          "building": "325",
+          "buildingDescription": "الاجتماع والتربية والاعلام",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "26959",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1935",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": true,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
       {
         "category": "01",
         "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
@@ -32163,40 +34942,6 @@ window.COURSE_DATA = [
           "wednesday": true
         },
         "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26959",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1845",
-          "building": "325",
-          "buildingDescription": "الاجتماع والتربية والاعلام",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26959",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1935",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
       }
     ]
   },
@@ -32211,6 +34956,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -32385,6 +35132,90 @@ window.COURSE_DATA = [
     ]
   },
   {
+    "id": 2499428,
+    "crn": "27729",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "علوم الحاسب",
+    "courseNumber": "0207",
+    "title": "أساسيات الحوسبة السحابية",
+    "credits": 3,
+    "campus": "مدينة الملك عبدالله -طالبات",
+    "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27729",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "0920",
+          "building": "321",
+          "buildingDescription": "الاقتصاد والاجتماع - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27729",
+          "creditHourSession": 3.0,
+          "endDate": "05/29/2027",
+          "endTime": "1010",
+          "friday": false,
+          "hoursWeek": 1.66,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": true,
+          "tuesday": true,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27729",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1015",
+          "building": "321",
+          "buildingDescription": "الاقتصاد والاجتماع - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27729",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1105",
+          "friday": false,
+          "hoursWeek": 1.66,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": true,
+          "tuesday": true,
+          "wednesday": false
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
     "id": 2481706,
     "crn": "19236",
     "term": "144820",
@@ -32395,6 +35226,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -32477,6 +35310,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -32559,6 +35394,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -32641,6 +35478,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -32723,6 +35562,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -32805,6 +35646,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -32955,6 +35798,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -33037,6 +35882,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 35,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -33187,6 +36034,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -33337,6 +36186,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -33487,6 +36338,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -33569,6 +36422,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -33685,6 +36540,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -33801,6 +36658,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -33917,6 +36776,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 8,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -33930,6 +36791,8 @@ window.COURSE_DATA = [
     "credits": 8,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 16,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -33943,6 +36806,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -34025,6 +36890,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -34107,6 +36974,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -34189,6 +37058,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -34271,6 +37142,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -34353,6 +37226,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -34435,6 +37310,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -34484,252 +37361,6 @@ window.COURSE_DATA = [
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "10481",
-          "creditHourSession": 2.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2472833,
-    "crn": "10633",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "علوم الحاسب",
-    "courseNumber": "1001",
-    "title": "أساسيات الذكاء الاصطناعي",
-    "credits": 2,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 150,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "10633",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0930",
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "10633",
-          "creditHourSession": 0.0,
-          "endDate": "06/01/2027",
-          "endTime": "1100",
-          "friday": false,
-          "hoursWeek": 1.5,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/01/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "10633",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": "عن بعد",
-          "buildingDescription": "دراسة الكترونية عن بعد",
-          "campus": "005",
-          "campusDescription": "التعليم عن بعد",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "10633",
-          "creditHourSession": 2.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2472534,
-    "crn": "10334",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "علوم الحاسب",
-    "courseNumber": "1001",
-    "title": "أساسيات الذكاء الاصطناعي",
-    "credits": 2,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 150,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "10334",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0930",
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "10334",
-          "creditHourSession": 0.0,
-          "endDate": "06/01/2027",
-          "endTime": "1100",
-          "friday": false,
-          "hoursWeek": 1.5,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/01/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "10334",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": "عن بعد",
-          "buildingDescription": "دراسة الكترونية عن بعد",
-          "campus": "005",
-          "campusDescription": "التعليم عن بعد",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "10334",
-          "creditHourSession": 2.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2472327,
-    "crn": "10127",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "علوم الحاسب",
-    "courseNumber": "1001",
-    "title": "أساسيات الذكاء الاصطناعي",
-    "credits": 2,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 150,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "10127",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0930",
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "10127",
-          "creditHourSession": 0.0,
-          "endDate": "06/01/2027",
-          "endTime": "1100",
-          "friday": false,
-          "hoursWeek": 1.5,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/01/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "10127",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": "عن بعد",
-          "buildingDescription": "دراسة الكترونية عن بعد",
-          "campus": "005",
-          "campusDescription": "التعليم عن بعد",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "10127",
           "creditHourSession": 2.0,
           "endDate": "05/29/2027",
           "endTime": null,
@@ -34763,6 +37394,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -34845,6 +37478,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -34927,6 +37562,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -35009,6 +37646,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -35091,6 +37730,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -35173,6 +37814,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -35255,6 +37898,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -35337,6 +37982,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -35419,6 +38066,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -35501,6 +38150,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4384",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17342",
+        "displayName": "مضاوي صقر العتيبي",
+        "emailAddress": "msalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مضاوي صقر العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -35617,6 +38279,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4387",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17392",
+        "displayName": "هيفاء عبدالله سليمان العقل",
+        "emailAddress": "haagel@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هيفاء عبدالله سليمان العقل",
     "meetings": [
       {
         "category": "01",
@@ -35733,6 +38408,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4386",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17299",
+        "displayName": "نوف محمد العلولا",
+        "emailAddress": "nmaloula@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نوف محمد العلولا",
     "meetings": [
       {
         "category": "01",
@@ -35849,6 +38537,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4384",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17277",
+        "displayName": "مضاوي صقر العتيبي",
+        "emailAddress": "msalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مضاوي صقر العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -35999,6 +38700,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4385",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17289",
+        "displayName": "بسمه سليمان القاضي",
+        "emailAddress": "bsalqadi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "بسمه سليمان القاضي",
     "meetings": [
       {
         "category": "01",
@@ -36115,6 +38829,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4385",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17426",
+        "displayName": "بسمه سليمان القاضي",
+        "emailAddress": "bsalqadi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "بسمه سليمان القاضي",
     "meetings": [
       {
         "category": "01",
@@ -36231,6 +38958,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4383",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17240",
+        "displayName": "سهى صالح الثنيان",
+        "emailAddress": "sthunyyan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سهى صالح الثنيان",
     "meetings": [
       {
         "category": "01",
@@ -36347,6 +39087,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4383",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17243",
+        "displayName": "سهى صالح الثنيان",
+        "emailAddress": "sthunyyan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سهى صالح الثنيان",
     "meetings": [
       {
         "category": "01",
@@ -36463,6 +39216,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4497",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22767",
+        "displayName": "هدى عبدالرحمن المزيني",
+        "emailAddress": "hamozeani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هدى عبدالرحمن المزيني",
     "meetings": [
       {
         "category": "01",
@@ -36579,6 +39345,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4497",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22770",
+        "displayName": "هدى عبدالرحمن المزيني",
+        "emailAddress": "hamozeani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هدى عبدالرحمن المزيني",
     "meetings": [
       {
         "category": "01",
@@ -36695,6 +39474,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4386",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22772",
+        "displayName": "نوف محمد العلولا",
+        "emailAddress": "nmaloula@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نوف محمد العلولا",
     "meetings": [
       {
         "category": "01",
@@ -36811,6 +39603,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4497",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22774",
+        "displayName": "هدى عبدالرحمن المزيني",
+        "emailAddress": "hamozeani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هدى عبدالرحمن المزيني",
     "meetings": [
       {
         "category": "01",
@@ -36927,6 +39732,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -37043,6 +39850,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -37158,7 +39967,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 25,
+    "seatsAvailable": 24,
+    "faculty": [
+      {
+        "bannerId": "4496",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17578",
+        "displayName": "ابتهال تركي العتيبي",
+        "emailAddress": "etalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتهال تركي العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -37274,7 +40096,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 25,
+    "seatsAvailable": 12,
+    "faculty": [
+      {
+        "bannerId": "4495",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17321",
+        "displayName": "ساره سعيد الزهراني",
+        "emailAddress": "ssmalzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ساره سعيد الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -37391,6 +40226,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4496",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17546",
+        "displayName": "ابتهال تركي العتيبي",
+        "emailAddress": "etalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتهال تركي العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -37497,122 +40345,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2479917,
-    "crn": "17447",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "علوم الحاسب",
-    "courseNumber": "1111",
-    "title": "أساسيات الحوسبة والأخلاقيات",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17447",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1300",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17447",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "1500",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/06/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17447",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17447",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-315",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17447",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17447",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-315",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2479942,
     "crn": "17472",
     "term": "144820",
@@ -37622,7 +40354,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 25,
+    "seatsAvailable": 13,
+    "faculty": [
+      {
+        "bannerId": "4495",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17472",
+        "displayName": "ساره سعيد الزهراني",
+        "emailAddress": "ssmalzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ساره سعيد الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -37729,122 +40474,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2479829,
-    "crn": "17359",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "علوم الحاسب",
-    "courseNumber": "1111",
-    "title": "أساسيات الحوسبة والأخلاقيات",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17359",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1300",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17359",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "1500",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/06/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17359",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17359",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-417",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17359",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17359",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-323",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2479740,
     "crn": "17270",
     "term": "144820",
@@ -37854,7 +40483,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 25,
+    "seatsAvailable": 13,
+    "faculty": [
+      {
+        "bannerId": "4524",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17270",
+        "displayName": "اروى عبدالرحمن الرميح",
+        "emailAddress": "aamalrumaih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اروى عبدالرحمن الرميح",
     "meetings": [
       {
         "category": "01",
@@ -37970,7 +40612,20 @@ window.COURSE_DATA = [
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 25,
+    "seatsAvailable": 17,
+    "faculty": [
+      {
+        "bannerId": "4524",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17320",
+        "displayName": "اروى عبدالرحمن الرميح",
+        "emailAddress": "aamalrumaih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اروى عبدالرحمن الرميح",
     "meetings": [
       {
         "category": "01",
@@ -38077,238 +40732,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2479789,
-    "crn": "17319",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "علوم الحاسب",
-    "courseNumber": "1111",
-    "title": "أساسيات الحوسبة والأخلاقيات",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17319",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17319",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-418",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17319",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17319",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-218",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17319",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1300",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17319",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "1500",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/06/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480049,
-    "crn": "17579",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "علوم الحاسب",
-    "courseNumber": "1111",
-    "title": "أساسيات الحوسبة والأخلاقيات",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17579",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17579",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-115",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17579",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17579",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-315",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17579",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1300",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17579",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "1500",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/06/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2496001,
     "crn": "26314",
     "term": "144820",
@@ -38319,6 +40742,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -38435,6 +40860,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -38551,6 +40978,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4524",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17512",
+        "displayName": "اروى عبدالرحمن الرميح",
+        "emailAddress": "aamalrumaih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اروى عبدالرحمن الرميح",
     "meetings": [
       {
         "category": "01",
@@ -38667,6 +41107,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4524",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17268",
+        "displayName": "اروى عبدالرحمن الرميح",
+        "emailAddress": "aamalrumaih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اروى عبدالرحمن الرميح",
     "meetings": [
       {
         "category": "01",
@@ -38783,6 +41236,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4524",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17408",
+        "displayName": "اروى عبدالرحمن الرميح",
+        "emailAddress": "aamalrumaih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اروى عبدالرحمن الرميح",
     "meetings": [
       {
         "category": "01",
@@ -38899,6 +41365,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4525",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17458",
+        "displayName": "ندى فهد السليمان",
+        "emailAddress": "nfalsulaiman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ندى فهد السليمان",
     "meetings": [
       {
         "category": "01",
@@ -39015,6 +41494,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4525",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17560",
+        "displayName": "ندى فهد السليمان",
+        "emailAddress": "nfalsulaiman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ندى فهد السليمان",
     "meetings": [
       {
         "category": "01",
@@ -39131,6 +41623,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4525",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17281",
+        "displayName": "ندى فهد السليمان",
+        "emailAddress": "nfalsulaiman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ندى فهد السليمان",
     "meetings": [
       {
         "category": "01",
@@ -39247,6 +41752,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4528",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17515",
+        "displayName": "لينه سعود المطير",
+        "emailAddress": "lsmutair@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "لينه سعود المطير",
     "meetings": [
       {
         "category": "01",
@@ -39363,6 +41881,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4527",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17454",
+        "displayName": "نجود فهد البدراني",
+        "emailAddress": "nfmalbadrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نجود فهد البدراني",
     "meetings": [
       {
         "category": "01",
@@ -39378,19 +41909,121 @@ window.COURSE_DATA = [
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "17454",
-          "creditHourSession": 4.0,
+          "creditHourSession": 0.0,
           "endDate": "05/29/2027",
           "endTime": "1105",
           "friday": false,
-          "hoursWeek": 2.5,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": "2C-224",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": true,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "17454",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1015",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "17454",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1105",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": "3C-118",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": true
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "17454",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1110",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "17454",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1200",
+          "friday": false,
+          "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
           "monday": true,
-          "room": "2C-417",
+          "room": "2C-123",
           "saturday": false,
           "startDate": "01/17/2027",
-          "sunday": true,
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "17454",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1110",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "17454",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1200",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": "2C-224",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
           "term": "144820",
           "thursday": false,
           "tuesday": true,
@@ -39416,19 +42049,19 @@ window.COURSE_DATA = [
           "endDate": "05/29/2027",
           "endTime": "1200",
           "friday": false,
-          "hoursWeek": 1.66,
+          "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-123",
+          "monday": false,
+          "room": "3C-118",
           "saturday": false,
           "startDate": "01/17/2027",
-          "sunday": true,
+          "sunday": false,
           "term": "144820",
           "thursday": false,
           "tuesday": false,
-          "wednesday": false
+          "wednesday": true
         },
         "term": "144820"
       },
@@ -39479,6 +42112,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4528",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22796",
+        "displayName": "لينه سعود المطير",
+        "emailAddress": "lsmutair@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "لينه سعود المطير",
     "meetings": [
       {
         "category": "01",
@@ -39595,6 +42241,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "0",
@@ -39711,6 +42359,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4496",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17282",
+        "displayName": "ابتهال تركي العتيبي",
+        "emailAddress": "etalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتهال تركي العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -39827,6 +42488,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4496",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17545",
+        "displayName": "ابتهال تركي العتيبي",
+        "emailAddress": "etalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتهال تركي العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -39943,6 +42617,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -40093,6 +42769,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -40243,6 +42921,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4526",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17305",
+        "displayName": "ساره محمد الحسن",
+        "emailAddress": "smhasn@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ساره محمد الحسن",
     "meetings": [
       {
         "category": "01",
@@ -40359,6 +43050,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4529",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17377",
+        "displayName": "ابتسام محمد عبدالله العبود",
+        "emailAddress": "emoboud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتسام محمد عبدالله العبود",
     "meetings": [
       {
         "category": "01",
@@ -40475,6 +43179,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4526",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17581",
+        "displayName": "ساره محمد الحسن",
+        "emailAddress": "smhasn@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ساره محمد الحسن",
     "meetings": [
       {
         "category": "01",
@@ -40591,6 +43308,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4530",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17580",
+        "displayName": "دانية عبدالرحمن العمر",
+        "emailAddress": "daiomar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "دانية عبدالرحمن العمر",
     "meetings": [
       {
         "category": "01",
@@ -40707,6 +43437,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4530",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17389",
+        "displayName": "دانية عبدالرحمن العمر",
+        "emailAddress": "daiomar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "دانية عبدالرحمن العمر",
     "meetings": [
       {
         "category": "01",
@@ -40823,6 +43566,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4530",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22802",
+        "displayName": "دانية عبدالرحمن العمر",
+        "emailAddress": "daiomar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "دانية عبدالرحمن العمر",
     "meetings": [
       {
         "category": "01",
@@ -40939,6 +43695,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -41055,6 +43813,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4525",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17523",
+        "displayName": "ندى فهد السليمان",
+        "emailAddress": "nfalsulaiman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ندى فهد السليمان",
     "meetings": [
       {
         "category": "01",
@@ -41171,6 +43942,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4525",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17367",
+        "displayName": "ندى فهد السليمان",
+        "emailAddress": "nfalsulaiman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ندى فهد السليمان",
     "meetings": [
       {
         "category": "01",
@@ -41287,6 +44071,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4531",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17462",
+        "displayName": "حياة صالح محمد المسلم",
+        "emailAddress": "hsmuslem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حياة صالح محمد المسلم",
     "meetings": [
       {
         "category": "01",
@@ -41437,6 +44234,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4531",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17452",
+        "displayName": "حياة صالح محمد المسلم",
+        "emailAddress": "hsmuslem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حياة صالح محمد المسلم",
     "meetings": [
       {
         "category": "01",
@@ -41553,6 +44363,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -41669,6 +44481,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4531",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17467",
+        "displayName": "حياة صالح محمد المسلم",
+        "emailAddress": "hsmuslem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حياة صالح محمد المسلم",
     "meetings": [
       {
         "category": "01",
@@ -41785,6 +44610,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4530",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17582",
+        "displayName": "دانية عبدالرحمن العمر",
+        "emailAddress": "daiomar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "دانية عبدالرحمن العمر",
     "meetings": [
       {
         "category": "01",
@@ -41901,6 +44739,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4530",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17583",
+        "displayName": "دانية عبدالرحمن العمر",
+        "emailAddress": "daiomar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "دانية عبدالرحمن العمر",
     "meetings": [
       {
         "category": "01",
@@ -42017,6 +44868,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -42167,6 +45020,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -42317,6 +45172,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -42433,6 +45290,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4533",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17553",
+        "displayName": "بسمه عبدالعزيز الصولي",
+        "emailAddress": "basoli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "بسمه عبدالعزيز الصولي",
     "meetings": [
       {
         "category": "01",
@@ -42549,6 +45419,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4532",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17275",
+        "displayName": "دلال عبدالرزاق الضويلع",
+        "emailAddress": "daduwaila@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "دلال عبدالرزاق الضويلع",
     "meetings": [
       {
         "category": "01",
@@ -42665,6 +45548,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4532",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17496",
+        "displayName": "دلال عبدالرزاق الضويلع",
+        "emailAddress": "daduwaila@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "دلال عبدالرزاق الضويلع",
     "meetings": [
       {
         "category": "01",
@@ -42781,6 +45677,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4532",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17638",
+        "displayName": "دلال عبدالرزاق الضويلع",
+        "emailAddress": "daduwaila@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "دلال عبدالرزاق الضويلع",
     "meetings": [
       {
         "category": "01",
@@ -42897,6 +45806,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4533",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22816",
+        "displayName": "بسمه عبدالعزيز الصولي",
+        "emailAddress": "basoli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "بسمه عبدالعزيز الصولي",
     "meetings": [
       {
         "category": "01",
@@ -43013,6 +45935,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -43129,6 +46053,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4535",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22821",
+        "displayName": "منان محمد زيد المسلم",
+        "emailAddress": "mmmusallam@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منان محمد زيد المسلم",
     "meetings": [
       {
         "category": "01",
@@ -43245,6 +46182,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4533",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22824",
+        "displayName": "بسمه عبدالعزيز الصولي",
+        "emailAddress": "basoli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "بسمه عبدالعزيز الصولي",
     "meetings": [
       {
         "category": "01",
@@ -43361,6 +46311,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4535",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "22829",
+        "displayName": "منان محمد زيد المسلم",
+        "emailAddress": "mmmusallam@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منان محمد زيد المسلم",
     "meetings": [
       {
         "category": "01",
@@ -43477,6 +46440,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -43593,6 +46558,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4533",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17398",
+        "displayName": "بسمه عبدالعزيز الصولي",
+        "emailAddress": "basoli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "بسمه عبدالعزيز الصولي",
     "meetings": [
       {
         "category": "01",
@@ -43709,6 +46687,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4534",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17341",
+        "displayName": "مشاعل ابراهيم المدلج",
+        "emailAddress": "mialmedlej@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مشاعل ابراهيم المدلج",
     "meetings": [
       {
         "category": "01",
@@ -43825,6 +46816,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4386",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17329",
+        "displayName": "نوف محمد العلولا",
+        "emailAddress": "nmaloula@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نوف محمد العلولا",
     "meetings": [
       {
         "category": "01",
@@ -43941,6 +46945,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4495",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17444",
+        "displayName": "ساره سعيد الزهراني",
+        "emailAddress": "ssmalzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ساره سعيد الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -44057,6 +47074,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4537",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17587",
+        "displayName": "مي عبدالله العمار",
+        "emailAddress": "maammar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مي عبدالله العمار",
     "meetings": [
       {
         "category": "01",
@@ -44173,6 +47203,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4534",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17556",
+        "displayName": "مشاعل ابراهيم المدلج",
+        "emailAddress": "mialmedlej@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مشاعل ابراهيم المدلج",
     "meetings": [
       {
         "category": "01",
@@ -44289,6 +47332,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4536",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17532",
+        "displayName": "افنان عبدالرحمن المعمر",
+        "emailAddress": "aalmoammar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "افنان عبدالرحمن المعمر",
     "meetings": [
       {
         "category": "01",
@@ -44308,15 +47364,117 @@ window.COURSE_DATA = [
           "endDate": "05/29/2027",
           "endTime": "0915",
           "friday": false,
-          "hoursWeek": 1.66,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": "2C-223",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "17532",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "0825",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "17532",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "0915",
+          "friday": false,
+          "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
           "monday": false,
-          "room": "3C-223",
+          "room": "2C-224",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": true,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "17532",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "0920",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "17532",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1010",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": "2C-223",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "17532",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "0920",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "17532",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1010",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": "2C-223",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
           "term": "144820",
           "thursday": false,
           "tuesday": true,
@@ -44342,18 +47500,18 @@ window.COURSE_DATA = [
           "endDate": "05/29/2027",
           "endTime": "1010",
           "friday": false,
-          "hoursWeek": 2.5,
+          "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "1C-224",
+          "monday": false,
+          "room": "2C-224",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": true,
           "term": "144820",
           "thursday": false,
-          "tuesday": true,
+          "tuesday": false,
           "wednesday": false
         },
         "term": "144820"
@@ -44405,6 +47563,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4533",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17588",
+        "displayName": "بسمه عبدالعزيز الصولي",
+        "emailAddress": "basoli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "بسمه عبدالعزيز الصولي",
     "meetings": [
       {
         "category": "01",
@@ -44521,6 +47692,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4386",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17494",
+        "displayName": "نوف محمد العلولا",
+        "emailAddress": "nmaloula@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نوف محمد العلولا",
     "meetings": [
       {
         "category": "01",
@@ -44637,6 +47821,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4495",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17513",
+        "displayName": "ساره سعيد الزهراني",
+        "emailAddress": "ssmalzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ساره سعيد الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -44753,6 +47950,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4536",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17589",
+        "displayName": "افنان عبدالرحمن المعمر",
+        "emailAddress": "aalmoammar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "افنان عبدالرحمن المعمر",
     "meetings": [
       {
         "category": "01",
@@ -44869,6 +48079,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -45019,6 +48231,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -45169,6 +48383,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4539",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17503",
+        "displayName": "إيمان عبدالحميد الزيد",
+        "emailAddress": "eazaid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "إيمان عبدالحميد الزيد",
     "meetings": [
       {
         "category": "01",
@@ -45285,6 +48512,29 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4539",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17358",
+        "displayName": "إيمان عبدالحميد الزيد",
+        "emailAddress": "eazaid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      },
+      {
+        "bannerId": "4540",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17358",
+        "displayName": "فاطمة ناصر ابا الخيل",
+        "emailAddress": "fnhkhail@imamu.edu.sa",
+        "primaryIndicator": false,
+        "term": "144820"
+      }
+    ],
+    "instructor": "إيمان عبدالحميد الزيد، فاطمة ناصر ابا الخيل",
     "meetings": [
       {
         "category": "01",
@@ -45401,6 +48651,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4531",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17251",
+        "displayName": "حياة صالح محمد المسلم",
+        "emailAddress": "hsmuslem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حياة صالح محمد المسلم",
     "meetings": [
       {
         "category": "01",
@@ -45517,6 +48780,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4531",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17271",
+        "displayName": "حياة صالح محمد المسلم",
+        "emailAddress": "hsmuslem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حياة صالح محمد المسلم",
     "meetings": [
       {
         "category": "01",
@@ -45633,6 +48909,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4541",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17400",
+        "displayName": "أمجاد محمد العفيدلي",
+        "emailAddress": "amofaidli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "أمجاد محمد العفيدلي",
     "meetings": [
       {
         "category": "01",
@@ -45749,6 +49038,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4538",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17351",
+        "displayName": "ريهام سليمان الماجد",
+        "emailAddress": "RSAlmajed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ريهام سليمان الماجد",
     "meetings": [
       {
         "category": "01",
@@ -45865,6 +49167,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4538",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17518",
+        "displayName": "ريهام سليمان الماجد",
+        "emailAddress": "RSAlmajed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ريهام سليمان الماجد",
     "meetings": [
       {
         "category": "01",
@@ -45981,6 +49296,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4541",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17428",
+        "displayName": "أمجاد محمد العفيدلي",
+        "emailAddress": "amofaidli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "أمجاد محمد العفيدلي",
     "meetings": [
       {
         "category": "01",
@@ -46097,6 +49425,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4542",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17644",
+        "displayName": "سندس عبدالرحمن الحميضي",
+        "emailAddress": "salhomaidhi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سندس عبدالرحمن الحميضي",
     "meetings": [
       {
         "category": "01",
@@ -46213,6 +49554,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4542",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23014",
+        "displayName": "سندس عبدالرحمن الحميضي",
+        "emailAddress": "salhomaidhi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سندس عبدالرحمن الحميضي",
     "meetings": [
       {
         "category": "01",
@@ -46329,6 +49683,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4542",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23027",
+        "displayName": "سندس عبدالرحمن الحميضي",
+        "emailAddress": "salhomaidhi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سندس عبدالرحمن الحميضي",
     "meetings": [
       {
         "category": "01",
@@ -46445,6 +49812,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4536",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23034",
+        "displayName": "افنان عبدالرحمن المعمر",
+        "emailAddress": "aalmoammar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "افنان عبدالرحمن المعمر",
     "meetings": [
       {
         "category": "01",
@@ -46561,6 +49941,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4536",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23042",
+        "displayName": "افنان عبدالرحمن المعمر",
+        "emailAddress": "aalmoammar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "افنان عبدالرحمن المعمر",
     "meetings": [
       {
         "category": "01",
@@ -46677,6 +50070,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4536",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23048",
+        "displayName": "افنان عبدالرحمن المعمر",
+        "emailAddress": "aalmoammar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "افنان عبدالرحمن المعمر",
     "meetings": [
       {
         "category": "01",
@@ -46793,6 +50199,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -46943,6 +50351,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -47092,7 +50502,9 @@ window.COURSE_DATA = [
     "title": "برمجة الحاسب للعلوم",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 30,
+    "seatsAvailable": 11,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -47109,7 +50521,7 @@ window.COURSE_DATA = [
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "26021",
           "creditHourSession": 0.0,
-          "endDate": "06/16/2027",
+          "endDate": "06/17/2027",
           "endTime": "0930",
           "friday": false,
           "hoursWeek": 2.0,
@@ -47119,7 +50531,7 @@ window.COURSE_DATA = [
           "monday": false,
           "room": null,
           "saturday": false,
-          "startDate": "06/16/2027",
+          "startDate": "06/17/2027",
           "sunday": false,
           "term": "144820",
           "thursday": true,
@@ -47276,7 +50688,9 @@ window.COURSE_DATA = [
     "title": "برمجة الحاسب للعلوم",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 35,
+    "seatsAvailable": 27,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -47392,7 +50806,9 @@ window.COURSE_DATA = [
     "title": "برمجة الحاسب للعلوم",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 35,
+    "seatsAvailable": 28,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -47543,6 +50959,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4537",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23054",
+        "displayName": "مي عبدالله العمار",
+        "emailAddress": "maammar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مي عبدالله العمار",
     "meetings": [
       {
         "category": "01",
@@ -47659,6 +51088,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4544",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17313",
+        "displayName": "اسماء بدر الصالح",
+        "emailAddress": "absaleh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اسماء بدر الصالح",
     "meetings": [
       {
         "category": "01",
@@ -47775,6 +51217,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4537",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17439",
+        "displayName": "مي عبدالله العمار",
+        "emailAddress": "maammar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مي عبدالله العمار",
     "meetings": [
       {
         "category": "01",
@@ -47891,6 +51346,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4544",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17557",
+        "displayName": "اسماء بدر الصالح",
+        "emailAddress": "absaleh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اسماء بدر الصالح",
     "meetings": [
       {
         "category": "01",
@@ -48007,6 +51475,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4544",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17311",
+        "displayName": "اسماء بدر الصالح",
+        "emailAddress": "absaleh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اسماء بدر الصالح",
     "meetings": [
       {
         "category": "01",
@@ -48123,6 +51604,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4544",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23071",
+        "displayName": "اسماء بدر الصالح",
+        "emailAddress": "absaleh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اسماء بدر الصالح",
     "meetings": [
       {
         "category": "01",
@@ -48239,6 +51733,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -48389,6 +51885,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4545",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23072",
+        "displayName": "جبين سلطانة",
+        "emailAddress": "jsmali@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "جبين سلطانة",
     "meetings": [
       {
         "category": "01",
@@ -48539,6 +52048,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4545",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17497",
+        "displayName": "جبين سلطانة",
+        "emailAddress": "jsmali@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "جبين سلطانة",
     "meetings": [
       {
         "category": "01",
@@ -48655,6 +52177,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4543",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17269",
+        "displayName": "امل سليمان السيف",
+        "emailAddress": "asmalsaif@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "امل سليمان السيف",
     "meetings": [
       {
         "category": "01",
@@ -48771,6 +52306,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4543",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17254",
+        "displayName": "امل سليمان السيف",
+        "emailAddress": "asmalsaif@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "امل سليمان السيف",
     "meetings": [
       {
         "category": "01",
@@ -48887,6 +52435,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4543",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17478",
+        "displayName": "امل سليمان السيف",
+        "emailAddress": "asmalsaif@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "امل سليمان السيف",
     "meetings": [
       {
         "category": "01",
@@ -49003,6 +52564,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4546",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17264",
+        "displayName": "وفاء عبدالله الراجحي",
+        "emailAddress": "waalrajhi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وفاء عبدالله الراجحي",
     "meetings": [
       {
         "category": "01",
@@ -49119,6 +52693,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4548",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17391",
+        "displayName": "هيفاء خليل ابراهيم الدايل",
+        "emailAddress": "hkdayel@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هيفاء خليل ابراهيم الدايل",
     "meetings": [
       {
         "category": "01",
@@ -49235,6 +52822,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4548",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17396",
+        "displayName": "هيفاء خليل ابراهيم الدايل",
+        "emailAddress": "hkdayel@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هيفاء خليل ابراهيم الدايل",
     "meetings": [
       {
         "category": "01",
@@ -49351,6 +52951,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4546",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17484",
+        "displayName": "وفاء عبدالله الراجحي",
+        "emailAddress": "waalrajhi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وفاء عبدالله الراجحي",
     "meetings": [
       {
         "category": "01",
@@ -49467,6 +53080,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4548",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17524",
+        "displayName": "هيفاء خليل ابراهيم الدايل",
+        "emailAddress": "hkdayel@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هيفاء خليل ابراهيم الدايل",
     "meetings": [
       {
         "category": "01",
@@ -49583,6 +53209,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -49733,6 +53361,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -49849,6 +53479,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4547",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17322",
+        "displayName": "بسمه خالد العتيبي",
+        "emailAddress": "bkotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "بسمه خالد العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -49965,6 +53608,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4549",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17591",
+        "displayName": "تهاني فهد البلوي",
+        "emailAddress": "tfalbalawi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "تهاني فهد البلوي",
     "meetings": [
       {
         "category": "01",
@@ -50081,6 +53737,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4549",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23077",
+        "displayName": "تهاني فهد البلوي",
+        "emailAddress": "tfalbalawi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "تهاني فهد البلوي",
     "meetings": [
       {
         "category": "01",
@@ -50197,6 +53866,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4550",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17357",
+        "displayName": "روان البصيلي",
+        "emailAddress": "rbusayli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "روان البصيلي",
     "meetings": [
       {
         "category": "01",
@@ -50313,6 +53995,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4550",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17239",
+        "displayName": "روان البصيلي",
+        "emailAddress": "rbusayli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "روان البصيلي",
     "meetings": [
       {
         "category": "01",
@@ -50429,6 +54124,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4550",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17296",
+        "displayName": "روان البصيلي",
+        "emailAddress": "rbusayli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "روان البصيلي",
     "meetings": [
       {
         "category": "01",
@@ -50545,6 +54253,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4550",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23079",
+        "displayName": "روان البصيلي",
+        "emailAddress": "rbusayli@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "روان البصيلي",
     "meetings": [
       {
         "category": "01",
@@ -50661,6 +54382,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -50777,6 +54500,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4551",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17387",
+        "displayName": "ابتسام صالح صعب الجلعود",
+        "emailAddress": "esjaloud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتسام صالح صعب الجلعود",
     "meetings": [
       {
         "category": "01",
@@ -50893,6 +54629,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4551",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17483",
+        "displayName": "ابتسام صالح صعب الجلعود",
+        "emailAddress": "esjaloud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتسام صالح صعب الجلعود",
     "meetings": [
       {
         "category": "01",
@@ -51009,6 +54758,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4551",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23082",
+        "displayName": "ابتسام صالح صعب الجلعود",
+        "emailAddress": "esjaloud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتسام صالح صعب الجلعود",
     "meetings": [
       {
         "category": "01",
@@ -51125,6 +54887,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4551",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17592",
+        "displayName": "ابتسام صالح صعب الجلعود",
+        "emailAddress": "esjaloud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتسام صالح صعب الجلعود",
     "meetings": [
       {
         "category": "01",
@@ -51241,6 +55016,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4545",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17236",
+        "displayName": "جبين سلطانة",
+        "emailAddress": "jsmali@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "جبين سلطانة",
     "meetings": [
       {
         "category": "01",
@@ -51357,6 +55145,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4545",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17227",
+        "displayName": "جبين سلطانة",
+        "emailAddress": "jsmali@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "جبين سلطانة",
     "meetings": [
       {
         "category": "01",
@@ -51473,6 +55274,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4545",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17520",
+        "displayName": "جبين سلطانة",
+        "emailAddress": "jsmali@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "جبين سلطانة",
     "meetings": [
       {
         "category": "01",
@@ -51589,6 +55403,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4553",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17480",
+        "displayName": "وعد محمد عبدالله الحوشان",
+        "emailAddress": "wmaboud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وعد محمد عبدالله الحوشان",
     "meetings": [
       {
         "category": "01",
@@ -51739,6 +55566,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -51855,6 +55684,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4552",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23084",
+        "displayName": "حنان عبدالعزيز الصولي",
+        "emailAddress": "hsouly@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حنان عبدالعزيز الصولي",
     "meetings": [
       {
         "category": "01",
@@ -52039,6 +55881,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4552",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17440",
+        "displayName": "حنان عبدالعزيز الصولي",
+        "emailAddress": "hsouly@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حنان عبدالعزيز الصولي",
     "meetings": [
       {
         "category": "01",
@@ -52155,6 +56010,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4554",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17593",
+        "displayName": "فاتن صالح الجلعود",
+        "emailAddress": "fsjaloud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فاتن صالح الجلعود",
     "meetings": [
       {
         "category": "01",
@@ -52271,6 +56139,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4552",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17594",
+        "displayName": "حنان عبدالعزيز الصولي",
+        "emailAddress": "hsouly@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حنان عبدالعزيز الصولي",
     "meetings": [
       {
         "category": "01",
@@ -52387,6 +56268,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4555",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17595",
+        "displayName": "آرام صالح السدراني",
+        "emailAddress": "assedrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "آرام صالح السدراني",
     "meetings": [
       {
         "category": "01",
@@ -52503,6 +56397,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4559",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17337",
+        "displayName": "منال خالد السبهان",
+        "emailAddress": "mksabhan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منال خالد السبهان",
     "meetings": [
       {
         "category": "01",
@@ -52619,6 +56526,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4559",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17286",
+        "displayName": "منال خالد السبهان",
+        "emailAddress": "mksabhan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منال خالد السبهان",
     "meetings": [
       {
         "category": "01",
@@ -52735,6 +56655,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4529",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17501",
+        "displayName": "ابتسام محمد عبدالله العبود",
+        "emailAddress": "emoboud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتسام محمد عبدالله العبود",
     "meetings": [
       {
         "category": "01",
@@ -52851,6 +56784,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4529",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17596",
+        "displayName": "ابتسام محمد عبدالله العبود",
+        "emailAddress": "emoboud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابتسام محمد عبدالله العبود",
     "meetings": [
       {
         "category": "01",
@@ -52967,6 +56913,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -53083,6 +57031,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4562",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23104",
+        "displayName": "لميس عبدالله الهزاع",
+        "emailAddress": "lahazzaa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "لميس عبدالله الهزاع",
     "meetings": [
       {
         "category": "01",
@@ -53165,6 +57126,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4562",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23105",
+        "displayName": "لميس عبدالله الهزاع",
+        "emailAddress": "lahazzaa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "لميس عبدالله الهزاع",
     "meetings": [
       {
         "category": "01",
@@ -53247,6 +57221,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4560",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17495",
+        "displayName": "فاطمة رطيان زعل العنزي",
+        "emailAddress": "frzanazi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فاطمة رطيان زعل العنزي",
     "meetings": [
       {
         "category": "01",
@@ -53329,6 +57316,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4560",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17597",
+        "displayName": "فاطمة رطيان زعل العنزي",
+        "emailAddress": "frzanazi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فاطمة رطيان زعل العنزي",
     "meetings": [
       {
         "category": "01",
@@ -53411,6 +57411,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4561",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17550",
+        "displayName": "شهد صالح القفاري",
+        "emailAddress": "ssalqefari@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شهد صالح القفاري",
     "meetings": [
       {
         "category": "01",
@@ -53527,6 +57540,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -53677,6 +57692,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -53827,6 +57844,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -53977,6 +57996,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4738",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17374",
+        "displayName": "سحر عمر بوسعيد",
+        "emailAddress": "sobosaeed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سحر عمر بوسعيد",
     "meetings": [
       {
         "category": "01",
@@ -54093,6 +58125,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -54209,6 +58243,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4554",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17327",
+        "displayName": "فاتن صالح الجلعود",
+        "emailAddress": "fsjaloud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فاتن صالح الجلعود",
     "meetings": [
       {
         "category": "01",
@@ -54359,6 +58406,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4554",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17405",
+        "displayName": "فاتن صالح الجلعود",
+        "emailAddress": "fsjaloud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فاتن صالح الجلعود",
     "meetings": [
       {
         "category": "01",
@@ -54475,6 +58535,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4739",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17533",
+        "displayName": "ايمان الرشود",
+        "emailAddress": "emalrashoud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايمان الرشود",
     "meetings": [
       {
         "category": "01",
@@ -54591,6 +58664,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4737",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17491",
+        "displayName": "شمس فهد الشماسي",
+        "emailAddress": "sfalshmasi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شمس فهد الشماسي",
     "meetings": [
       {
         "category": "01",
@@ -54707,6 +58793,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4737",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17363",
+        "displayName": "شمس فهد الشماسي",
+        "emailAddress": "sfalshmasi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شمس فهد الشماسي",
     "meetings": [
       {
         "category": "01",
@@ -54857,6 +58956,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4741",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17436",
+        "displayName": "عبير سعد الشدي",
+        "emailAddress": "asalsheddi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبير سعد الشدي",
     "meetings": [
       {
         "category": "01",
@@ -54973,6 +59085,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4740",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17394",
+        "displayName": "مها سليمان الربيعة",
+        "emailAddress": "msalrabiah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مها سليمان الربيعة",
     "meetings": [
       {
         "category": "01",
@@ -55089,6 +59214,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4740",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17356",
+        "displayName": "مها سليمان الربيعة",
+        "emailAddress": "msalrabiah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مها سليمان الربيعة",
     "meetings": [
       {
         "category": "01",
@@ -55205,6 +59343,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4741",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23106",
+        "displayName": "عبير سعد الشدي",
+        "emailAddress": "asalsheddi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبير سعد الشدي",
     "meetings": [
       {
         "category": "01",
@@ -55321,6 +59472,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4741",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23107",
+        "displayName": "عبير سعد الشدي",
+        "emailAddress": "asalsheddi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبير سعد الشدي",
     "meetings": [
       {
         "category": "01",
@@ -55437,6 +59601,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4528",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23108",
+        "displayName": "لينه سعود المطير",
+        "emailAddress": "lsmutair@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "لينه سعود المطير",
     "meetings": [
       {
         "category": "01",
@@ -55553,6 +59730,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4526",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17242",
+        "displayName": "ساره محمد الحسن",
+        "emailAddress": "smhasn@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ساره محمد الحسن",
     "meetings": [
       {
         "category": "01",
@@ -55703,6 +59893,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4526",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17516",
+        "displayName": "ساره محمد الحسن",
+        "emailAddress": "smhasn@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ساره محمد الحسن",
     "meetings": [
       {
         "category": "01",
@@ -55819,6 +60022,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -55935,6 +60140,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4555",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17303",
+        "displayName": "آرام صالح السدراني",
+        "emailAddress": "assedrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "آرام صالح السدراني",
     "meetings": [
       {
         "category": "01",
@@ -56051,6 +60269,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4555",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17519",
+        "displayName": "آرام صالح السدراني",
+        "emailAddress": "assedrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "آرام صالح السدراني",
     "meetings": [
       {
         "category": "01",
@@ -56167,6 +60398,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4742",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17463",
+        "displayName": "ايمان محمد عاشور",
+        "emailAddress": "IMAchour@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايمان محمد عاشور",
     "meetings": [
       {
         "category": "01",
@@ -56283,6 +60527,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4742",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23110",
+        "displayName": "ايمان محمد عاشور",
+        "emailAddress": "IMAchour@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايمان محمد عاشور",
     "meetings": [
       {
         "category": "01",
@@ -56399,6 +60656,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4742",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17415",
+        "displayName": "ايمان محمد عاشور",
+        "emailAddress": "IMAchour@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايمان محمد عاشور",
     "meetings": [
       {
         "category": "01",
@@ -56515,6 +60785,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 8,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -56528,6 +60800,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 8,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -56541,6 +60815,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 10,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -56554,6 +60830,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -56602,6 +60880,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -56650,6 +60930,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -56698,6 +60980,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -56746,6 +61030,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -56794,6 +61080,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -56842,6 +61130,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -56890,6 +61180,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -56938,6 +61230,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -56986,6 +61280,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57034,6 +61330,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57082,6 +61380,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57130,6 +61430,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57178,6 +61480,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57226,6 +61530,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57274,6 +61580,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57322,6 +61630,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57370,6 +61680,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57418,6 +61730,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57466,6 +61780,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57514,6 +61830,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57562,6 +61880,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57610,6 +61930,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57658,6 +61980,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57706,6 +62030,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57754,6 +62080,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57802,6 +62130,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57850,6 +62180,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57898,6 +62230,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57946,6 +62280,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -57994,6 +62330,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -58042,6 +62380,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -58090,6 +62430,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 4,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -58138,6 +62480,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -58288,6 +62632,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -58438,6 +62784,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "4745",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10383",
+        "displayName": "ماجد عبدالعزيز البريثن",
+        "emailAddress": "maalbraithen@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ماجد عبدالعزيز البريثن",
     "meetings": [
       {
         "category": "01",
@@ -58554,6 +62913,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "4744",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10277",
+        "displayName": "يوسف احمد الدريويش",
+        "emailAddress": "yalduraywish@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "يوسف احمد الدريويش",
     "meetings": [
       {
         "category": "01",
@@ -58670,6 +63042,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "4745",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10866",
+        "displayName": "ماجد عبدالعزيز البريثن",
+        "emailAddress": "maalbraithen@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ماجد عبدالعزيز البريثن",
     "meetings": [
       {
         "category": "01",
@@ -58786,6 +63171,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "4743",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10668",
+        "displayName": "وائل جمعه محمد عبيدالله",
+        "emailAddress": "wobaidallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وائل جمعه محمد عبيدالله",
     "meetings": [
       {
         "category": "01",
@@ -58902,6 +63300,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "4745",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10532",
+        "displayName": "ماجد عبدالعزيز البريثن",
+        "emailAddress": "maalbraithen@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ماجد عبدالعزيز البريثن",
     "meetings": [
       {
         "category": "01",
@@ -59018,6 +63429,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "4743",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10265",
+        "displayName": "وائل جمعه محمد عبيدالله",
+        "emailAddress": "wobaidallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وائل جمعه محمد عبيدالله",
     "meetings": [
       {
         "category": "01",
@@ -59134,6 +63558,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "4744",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10527",
+        "displayName": "يوسف احمد الدريويش",
+        "emailAddress": "yalduraywish@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "يوسف احمد الدريويش",
     "meetings": [
       {
         "category": "01",
@@ -59250,6 +63687,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "4743",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24206",
+        "displayName": "وائل جمعه محمد عبيدالله",
+        "emailAddress": "wobaidallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وائل جمعه محمد عبيدالله",
     "meetings": [
       {
         "category": "01",
@@ -59366,6 +63816,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4748",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26536",
+        "displayName": "ياسر قطب السيد قطب",
+        "emailAddress": "ykkotb@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ياسر قطب السيد قطب",
     "meetings": [
       {
         "category": "01",
@@ -59482,6 +63945,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4748",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26444",
+        "displayName": "ياسر قطب السيد قطب",
+        "emailAddress": "ykkotb@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ياسر قطب السيد قطب",
     "meetings": [
       {
         "category": "01",
@@ -59598,6 +64074,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4748",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26406",
+        "displayName": "ياسر قطب السيد قطب",
+        "emailAddress": "ykkotb@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ياسر قطب السيد قطب",
     "meetings": [
       {
         "category": "01",
@@ -59714,6 +64203,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4747",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26471",
+        "displayName": "محمد عثمان خالد",
+        "emailAddress": "mukhalid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عثمان خالد",
     "meetings": [
       {
         "category": "01",
@@ -59830,6 +64332,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4747",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26595",
+        "displayName": "محمد عثمان خالد",
+        "emailAddress": "mukhalid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عثمان خالد",
     "meetings": [
       {
         "category": "01",
@@ -59946,6 +64461,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4747",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26404",
+        "displayName": "محمد عثمان خالد",
+        "emailAddress": "mukhalid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عثمان خالد",
     "meetings": [
       {
         "category": "01",
@@ -60062,6 +64590,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4746",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26560",
+        "displayName": "محمد بدر الدين خان",
+        "emailAddress": "mbkhan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد بدر الدين خان",
     "meetings": [
       {
         "category": "01",
@@ -60280,6 +64821,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4746",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26390",
+        "displayName": "محمد بدر الدين خان",
+        "emailAddress": "mbkhan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد بدر الدين خان",
     "meetings": [
       {
         "category": "01",
@@ -60498,6 +65052,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4746",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26591",
+        "displayName": "محمد بدر الدين خان",
+        "emailAddress": "mbkhan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد بدر الدين خان",
     "meetings": [
       {
         "category": "01",
@@ -60716,6 +65283,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4749",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26601",
+        "displayName": "اويس احمد باز محمد",
+        "emailAddress": "abmohmmed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اويس احمد باز محمد",
     "meetings": [
       {
         "category": "01",
@@ -60832,6 +65412,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4749",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26665",
+        "displayName": "اويس احمد باز محمد",
+        "emailAddress": "abmohmmed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اويس احمد باز محمد",
     "meetings": [
       {
         "category": "01",
@@ -60948,6 +65541,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4749",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26372",
+        "displayName": "اويس احمد باز محمد",
+        "emailAddress": "abmohmmed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اويس احمد باز محمد",
     "meetings": [
       {
         "category": "01",
@@ -61098,6 +65704,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4745",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26458",
+        "displayName": "ماجد عبدالعزيز البريثن",
+        "emailAddress": "maalbraithen@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ماجد عبدالعزيز البريثن",
     "meetings": [
       {
         "category": "01",
@@ -61214,6 +65833,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4745",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26365",
+        "displayName": "ماجد عبدالعزيز البريثن",
+        "emailAddress": "maalbraithen@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ماجد عبدالعزيز البريثن",
     "meetings": [
       {
         "category": "01",
@@ -61330,6 +65962,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4745",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26411",
+        "displayName": "ماجد عبدالعزيز البريثن",
+        "emailAddress": "maalbraithen@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ماجد عبدالعزيز البريثن",
     "meetings": [
       {
         "category": "01",
@@ -61446,6 +66091,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4751",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26359",
+        "displayName": "مطلق بن بدر قبلان الدعجاني",
+        "emailAddress": "motaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مطلق بن بدر قبلان الدعجاني",
     "meetings": [
       {
         "category": "01",
@@ -61562,6 +66220,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4752",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26386",
+        "displayName": "صالح غرم الله الزهراني",
+        "emailAddress": "sgzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "صالح غرم الله الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -61644,6 +66315,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4750",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26550",
+        "displayName": "محمد احمد الخثعمي",
+        "emailAddress": "maalkhathami@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد احمد الخثعمي",
     "meetings": [
       {
         "category": "01",
@@ -61726,6 +66410,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4752",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26439",
+        "displayName": "صالح غرم الله الزهراني",
+        "emailAddress": "sgzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "صالح غرم الله الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -61808,6 +66505,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4750",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26345",
+        "displayName": "محمد احمد الخثعمي",
+        "emailAddress": "maalkhathami@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد احمد الخثعمي",
     "meetings": [
       {
         "category": "01",
@@ -61890,6 +66600,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4747",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26645",
+        "displayName": "محمد عثمان خالد",
+        "emailAddress": "mukhalid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عثمان خالد",
     "meetings": [
       {
         "category": "01",
@@ -62040,6 +66763,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4789",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26552",
+        "displayName": "شيراز اكرم محمد اكرم",
+        "emailAddress": "sAkram@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شيراز اكرم محمد اكرم",
     "meetings": [
       {
         "category": "01",
@@ -62190,6 +66926,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4789",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26446",
+        "displayName": "شيراز اكرم محمد اكرم",
+        "emailAddress": "sAkram@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شيراز اكرم محمد اكرم",
     "meetings": [
       {
         "category": "01",
@@ -62306,6 +67055,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4747",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27471",
+        "displayName": "محمد عثمان خالد",
+        "emailAddress": "mukhalid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عثمان خالد",
     "meetings": [
       {
         "category": "01",
@@ -62388,6 +67150,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4747",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27472",
+        "displayName": "محمد عثمان خالد",
+        "emailAddress": "mukhalid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد عثمان خالد",
     "meetings": [
       {
         "category": "01",
@@ -62470,6 +67245,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4791",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26466",
+        "displayName": "عبالقادر سداقر جيلاني",
+        "emailAddress": "aksaudagar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبالقادر سداقر جيلاني",
     "meetings": [
       {
         "category": "01",
@@ -62688,6 +67476,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4793",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26616",
+        "displayName": "عبدالعزيز عسوج الشمري",
+        "emailAddress": "aashammari@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالعزيز عسوج الشمري",
     "meetings": [
       {
         "category": "01",
@@ -62804,6 +67605,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4791",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26537",
+        "displayName": "عبالقادر سداقر جيلاني",
+        "emailAddress": "aksaudagar@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبالقادر سداقر جيلاني",
     "meetings": [
       {
         "category": "01",
@@ -63022,6 +67836,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4792",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26482",
+        "displayName": "محمد سعد صالح",
+        "emailAddress": "msmsaleh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد سعد صالح",
     "meetings": [
       {
         "category": "01",
@@ -63206,6 +68033,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4792",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26582",
+        "displayName": "محمد سعد صالح",
+        "emailAddress": "msmsaleh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد سعد صالح",
     "meetings": [
       {
         "category": "01",
@@ -63390,6 +68230,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4830",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26686",
+        "displayName": "برابو باتشيانن",
+        "emailAddress": "ppachiyannan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "برابو باتشيانن",
     "meetings": [
       {
         "category": "01",
@@ -63506,6 +68359,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4830",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26594",
+        "displayName": "برابو باتشيانن",
+        "emailAddress": "ppachiyannan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "برابو باتشيانن",
     "meetings": [
       {
         "category": "01",
@@ -63690,6 +68556,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4830",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26620",
+        "displayName": "برابو باتشيانن",
+        "emailAddress": "ppachiyannan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "برابو باتشيانن",
     "meetings": [
       {
         "category": "01",
@@ -63874,6 +68753,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4830",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26701",
+        "displayName": "برابو باتشيانن",
+        "emailAddress": "ppachiyannan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "برابو باتشيانن",
     "meetings": [
       {
         "category": "01",
@@ -64058,6 +68950,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4792",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26641",
+        "displayName": "محمد سعد صالح",
+        "emailAddress": "msmsaleh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد سعد صالح",
     "meetings": [
       {
         "category": "01",
@@ -64208,6 +69113,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4792",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26705",
+        "displayName": "محمد سعد صالح",
+        "emailAddress": "msmsaleh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد سعد صالح",
     "meetings": [
       {
         "category": "01",
@@ -64358,6 +69276,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4828",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26752",
+        "displayName": "هشام عبدالرحمن الهليل",
+        "emailAddress": "halhulayyil@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هشام عبدالرحمن الهليل",
     "meetings": [
       {
         "category": "01",
@@ -64474,6 +69405,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4828",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26449",
+        "displayName": "هشام عبدالرحمن الهليل",
+        "emailAddress": "halhulayyil@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هشام عبدالرحمن الهليل",
     "meetings": [
       {
         "category": "01",
@@ -64590,6 +69534,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27474",
+        "displayName": "وليد محمد رشايدة",
+        "emailAddress": "wmrashideh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وليد محمد رشايدة",
     "meetings": [
       {
         "category": "01",
@@ -64672,6 +69629,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4829",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26565",
+        "displayName": "زاهد الله امير سلطان",
+        "emailAddress": "zsultan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "زاهد الله امير سلطان",
     "meetings": [
       {
         "category": "01",
@@ -64788,6 +69758,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4829",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26663",
+        "displayName": "زاهد الله امير سلطان",
+        "emailAddress": "zsultan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "زاهد الله امير سلطان",
     "meetings": [
       {
         "category": "01",
@@ -64904,6 +69887,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4829",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26462",
+        "displayName": "زاهد الله امير سلطان",
+        "emailAddress": "zsultan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "زاهد الله امير سلطان",
     "meetings": [
       {
         "category": "01",
@@ -65054,6 +70050,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4746",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26394",
+        "displayName": "محمد بدر الدين خان",
+        "emailAddress": "mbkhan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد بدر الدين خان",
     "meetings": [
       {
         "category": "01",
@@ -65095,7 +70104,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26394",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0825",
+          "beginTime": "1420",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -65103,9 +70112,9 @@ window.COURSE_DATA = [
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "26394",
-          "creditHourSession": 0.0,
+          "creditHourSession": 3.0,
           "endDate": "05/29/2027",
-          "endTime": "0915",
+          "endTime": "1510",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
@@ -65115,9 +70124,9 @@ window.COURSE_DATA = [
           "room": "3041",
           "saturday": false,
           "startDate": "01/17/2027",
-          "sunday": false,
+          "sunday": true,
           "term": "144820",
-          "thursday": true,
+          "thursday": false,
           "tuesday": false,
           "wednesday": false
         },
@@ -65129,7 +70138,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26394",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0920",
+          "beginTime": "1540",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -65137,9 +70146,9 @@ window.COURSE_DATA = [
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "26394",
-          "creditHourSession": 3.0,
+          "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1010",
+          "endTime": "1630",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
@@ -65149,10 +70158,10 @@ window.COURSE_DATA = [
           "room": "3041",
           "saturday": false,
           "startDate": "01/17/2027",
-          "sunday": false,
+          "sunday": true,
           "term": "144820",
           "thursday": false,
-          "tuesday": true,
+          "tuesday": false,
           "wednesday": false
         },
         "term": "144820"
@@ -65163,7 +70172,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26394",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0920",
+          "beginTime": "1635",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -65173,7 +70182,7 @@ window.COURSE_DATA = [
           "courseReferenceNumber": "26394",
           "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1010",
+          "endTime": "1725",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
@@ -65183,9 +70192,9 @@ window.COURSE_DATA = [
           "room": "3041",
           "saturday": false,
           "startDate": "01/17/2027",
-          "sunday": false,
+          "sunday": true,
           "term": "144820",
-          "thursday": true,
+          "thursday": false,
           "tuesday": false,
           "wednesday": false
         },
@@ -65204,6 +70213,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -65286,6 +70297,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4751",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26349",
+        "displayName": "مطلق بن بدر قبلان الدعجاني",
+        "emailAddress": "motaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مطلق بن بدر قبلان الدعجاني",
     "meetings": [
       {
         "category": "01",
@@ -65402,6 +70426,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -65518,6 +70544,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -65634,6 +70662,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4902",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26438",
+        "displayName": "طاهر عبدالله سالم الزهراني",
+        "emailAddress": "talzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "طاهر عبدالله سالم الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -65750,6 +70791,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4902",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26671",
+        "displayName": "طاهر عبدالله سالم الزهراني",
+        "emailAddress": "talzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "طاهر عبدالله سالم الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -65866,6 +70920,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4752",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26490",
+        "displayName": "صالح غرم الله الزهراني",
+        "emailAddress": "sgzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "صالح غرم الله الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -65982,6 +71049,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4752",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26710",
+        "displayName": "صالح غرم الله الزهراني",
+        "emailAddress": "sgzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "صالح غرم الله الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -66098,6 +71178,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4752",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26417",
+        "displayName": "صالح غرم الله الزهراني",
+        "emailAddress": "sgzahrani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "صالح غرم الله الزهراني",
     "meetings": [
       {
         "category": "01",
@@ -66214,6 +71307,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4751",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27478",
+        "displayName": "مطلق بن بدر قبلان الدعجاني",
+        "emailAddress": "motaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مطلق بن بدر قبلان الدعجاني",
     "meetings": [
       {
         "category": "01",
@@ -66296,6 +71402,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4829",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26577",
+        "displayName": "زاهد الله امير سلطان",
+        "emailAddress": "zsultan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "زاهد الله امير سلطان",
     "meetings": [
       {
         "category": "01",
@@ -66412,6 +71531,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4829",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27479",
+        "displayName": "زاهد الله امير سلطان",
+        "emailAddress": "zsultan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "زاهد الله امير سلطان",
     "meetings": [
       {
         "category": "01",
@@ -66494,6 +71626,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -66501,7 +71635,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "27480",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0825",
+          "beginTime": "1540",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -66511,7 +71645,7 @@ window.COURSE_DATA = [
           "courseReferenceNumber": "27480",
           "creditHourSession": 3.0,
           "endDate": "05/29/2027",
-          "endTime": "0915",
+          "endTime": "1630",
           "friday": false,
           "hoursWeek": 1.66,
           "meetingScheduleType": "01",
@@ -66523,9 +71657,9 @@ window.COURSE_DATA = [
           "startDate": "01/17/2027",
           "sunday": false,
           "term": "144820",
-          "thursday": false,
+          "thursday": true,
           "tuesday": false,
-          "wednesday": true
+          "wednesday": false
         },
         "term": "144820"
       },
@@ -66535,7 +71669,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "27480",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0920",
+          "beginTime": "1635",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -66545,13 +71679,13 @@ window.COURSE_DATA = [
           "courseReferenceNumber": "27480",
           "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1010",
+          "endTime": "1725",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
-          "monday": false,
+          "monday": true,
           "room": "2166",
           "saturday": false,
           "startDate": "01/17/2027",
@@ -66559,7 +71693,7 @@ window.COURSE_DATA = [
           "term": "144820",
           "thursday": false,
           "tuesday": false,
-          "wednesday": true
+          "wednesday": false
         },
         "term": "144820"
       }
@@ -66576,6 +71710,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -66658,6 +71794,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4744",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26709",
+        "displayName": "يوسف احمد الدريويش",
+        "emailAddress": "yalduraywish@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "يوسف احمد الدريويش",
     "meetings": [
       {
         "category": "01",
@@ -66808,6 +71957,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4908",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26753",
+        "displayName": "حاتم محمد ابراهيم",
+        "emailAddress": "hmibrahim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حاتم محمد ابراهيم",
     "meetings": [
       {
         "category": "01",
@@ -66958,6 +72120,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4789",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26530",
+        "displayName": "شيراز اكرم محمد اكرم",
+        "emailAddress": "sAkram@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شيراز اكرم محمد اكرم",
     "meetings": [
       {
         "category": "01",
@@ -67074,6 +72249,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4789",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26460",
+        "displayName": "شيراز اكرم محمد اكرم",
+        "emailAddress": "sAkram@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شيراز اكرم محمد اكرم",
     "meetings": [
       {
         "category": "01",
@@ -67190,6 +72378,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26706",
+        "displayName": "وليد محمد رشايدة",
+        "emailAddress": "wmrashideh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وليد محمد رشايدة",
     "meetings": [
       {
         "category": "01",
@@ -67306,6 +72507,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "4831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26707",
+        "displayName": "وليد محمد رشايدة",
+        "emailAddress": "wmrashideh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وليد محمد رشايدة",
     "meetings": [
       {
         "category": "01",
@@ -67422,6 +72636,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67470,6 +72686,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67518,6 +72736,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67566,6 +72786,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67614,6 +72836,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67662,6 +72886,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67710,6 +72936,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67758,6 +72986,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67806,6 +73036,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67854,6 +73086,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67902,6 +73136,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67950,6 +73186,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -67998,6 +73236,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68046,6 +73286,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68094,6 +73336,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68142,6 +73386,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68190,6 +73436,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68238,6 +73486,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68286,6 +73536,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68334,6 +73586,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68382,6 +73636,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68430,6 +73686,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68478,6 +73736,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68526,6 +73786,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68574,6 +73836,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68622,6 +73886,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68670,6 +73936,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68718,6 +73986,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68766,6 +74036,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68814,6 +74086,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68862,6 +74136,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68910,6 +74186,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -68958,6 +74236,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69006,6 +74286,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69054,6 +74336,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69102,6 +74386,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69150,6 +74436,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 100,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69198,6 +74486,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69246,6 +74536,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69294,6 +74586,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69342,6 +74636,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69390,6 +74686,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69438,6 +74736,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69486,6 +74786,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69534,6 +74836,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69582,6 +74886,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69630,6 +74936,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69678,6 +74986,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69726,6 +75036,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69774,6 +75086,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69822,6 +75136,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69870,6 +75186,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69918,6 +75236,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -69966,6 +75286,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70014,6 +75336,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70062,6 +75386,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 5,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70110,6 +75436,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4908",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26545",
+        "displayName": "حاتم محمد ابراهيم",
+        "emailAddress": "hmibrahim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حاتم محمد ابراهيم",
     "meetings": [
       {
         "category": "01",
@@ -70226,6 +75565,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4908",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26642",
+        "displayName": "حاتم محمد ابراهيم",
+        "emailAddress": "hmibrahim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حاتم محمد ابراهيم",
     "meetings": [
       {
         "category": "01",
@@ -70342,6 +75694,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "4908",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26619",
+        "displayName": "حاتم محمد ابراهيم",
+        "emailAddress": "hmibrahim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حاتم محمد ابراهيم",
     "meetings": [
       {
         "category": "01",
@@ -70492,6 +75857,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70574,6 +75941,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70656,6 +76025,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70738,6 +76109,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70820,6 +76193,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70902,6 +76277,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 2,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70950,6 +76327,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 2,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -70998,6 +76377,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71046,6 +76427,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71094,6 +76477,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71142,6 +76527,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71190,6 +76577,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71238,6 +76627,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71286,6 +76677,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71334,6 +76727,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71382,6 +76777,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71430,6 +76827,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71478,6 +76877,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71526,6 +76927,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71574,6 +76977,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71622,6 +77027,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71670,6 +77077,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71718,6 +77127,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71766,6 +77177,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71814,6 +77227,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71862,6 +77277,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71910,6 +77327,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -71958,6 +77377,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -72006,6 +77427,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -72054,6 +77477,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -72102,6 +77527,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -72150,6 +77577,8 @@ window.COURSE_DATA = [
     "credits": 9,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -72198,6 +77627,8 @@ window.COURSE_DATA = [
     "credits": 6,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -72246,6 +77677,8 @@ window.COURSE_DATA = [
     "credits": 6,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 1,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -72294,6 +77727,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -72376,6 +77811,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -72458,6 +77895,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -72471,6 +77910,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "111",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10678",
+        "displayName": "موضي عبدالحميد آل الشيخ",
+        "emailAddress": "masheikh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "موضي عبدالحميد آل الشيخ",
     "meetings": [
       {
         "category": "01",
@@ -72587,6 +78039,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "109",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10347",
+        "displayName": "ايات عثمان محمد علي",
+        "emailAddress": "aohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايات عثمان محمد علي",
     "meetings": [
       {
         "category": "01",
@@ -72703,6 +78168,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "112",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10843",
+        "displayName": "صالحة فرحان العتيبي",
+        "emailAddress": "sfosimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "صالحة فرحان العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -72819,6 +78297,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "108",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10291",
+        "displayName": "يارا ابراهيم المهناء",
+        "emailAddress": "yalmohana@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "يارا ابراهيم المهناء",
     "meetings": [
       {
         "category": "01",
@@ -72935,6 +78426,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "107",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10241",
+        "displayName": "سمية فهد ناصر الغنام",
+        "emailAddress": "sfalghannam@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سمية فهد ناصر الغنام",
     "meetings": [
       {
         "category": "01",
@@ -73051,6 +78555,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "110",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10452",
+        "displayName": "شذا عبدالعزيز العجلان",
+        "emailAddress": "samalajlan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شذا عبدالعزيز العجلان",
     "meetings": [
       {
         "category": "01",
@@ -73167,6 +78684,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "109",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10317",
+        "displayName": "ايات عثمان محمد علي",
+        "emailAddress": "aohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايات عثمان محمد علي",
     "meetings": [
       {
         "category": "01",
@@ -73283,6 +78813,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "115",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24082",
+        "displayName": "حنان عوض عسيري",
+        "emailAddress": "HAWASIRI@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حنان عوض عسيري",
     "meetings": [
       {
         "category": "01",
@@ -73399,6 +78942,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "113",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17309",
+        "displayName": "هلا محمد المطير",
+        "emailAddress": "hmmuter@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هلا محمد المطير",
     "meetings": [
       {
         "category": "01",
@@ -73515,6 +79071,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "113",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17558",
+        "displayName": "هلا محمد المطير",
+        "emailAddress": "hmmuter@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هلا محمد المطير",
     "meetings": [
       {
         "category": "01",
@@ -73631,6 +79200,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -73747,6 +79318,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -73897,6 +79470,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -73954,13 +79529,13 @@ window.COURSE_DATA = [
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": null,
+          "monday": false,
+          "room": "2C-215",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
           "term": "144820",
-          "thursday": false,
+          "thursday": true,
           "tuesday": false,
           "wednesday": false
         },
@@ -73988,13 +79563,13 @@ window.COURSE_DATA = [
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": null,
+          "monday": false,
+          "room": "2C-215",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
           "term": "144820",
-          "thursday": false,
+          "thursday": true,
           "tuesday": false,
           "wednesday": false
         },
@@ -74013,6 +79588,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -74070,13 +79647,13 @@ window.COURSE_DATA = [
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": null,
+          "monday": false,
+          "room": "2C-215",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
           "term": "144820",
-          "thursday": false,
+          "thursday": true,
           "tuesday": false,
           "wednesday": false
         },
@@ -74104,13 +79681,13 @@ window.COURSE_DATA = [
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": null,
+          "monday": false,
+          "room": "2C-215",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
           "term": "144820",
-          "thursday": false,
+          "thursday": true,
           "tuesday": false,
           "wednesday": false
         },
@@ -74129,6 +79706,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "109",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17535",
+        "displayName": "ايات عثمان محمد علي",
+        "emailAddress": "aohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايات عثمان محمد علي",
     "meetings": [
       {
         "category": "01",
@@ -74245,6 +79835,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -74361,6 +79953,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "114",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17365",
+        "displayName": "هلا عبدالله حمد الرميح",
+        "emailAddress": "haalrumaih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هلا عبدالله حمد الرميح",
     "meetings": [
       {
         "category": "01",
@@ -74477,6 +80082,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "114",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17547",
+        "displayName": "هلا عبدالله حمد الرميح",
+        "emailAddress": "haalrumaih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هلا عبدالله حمد الرميح",
     "meetings": [
       {
         "category": "01",
@@ -74593,6 +80211,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "114",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17230",
+        "displayName": "هلا عبدالله حمد الرميح",
+        "emailAddress": "haalrumaih@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هلا عبدالله حمد الرميح",
     "meetings": [
       {
         "category": "01",
@@ -74709,6 +80340,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -74859,6 +80492,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "116",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17238",
+        "displayName": "وضحى صالح المحامض",
+        "emailAddress": "wsalmuhamidh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وضحى صالح المحامض",
     "meetings": [
       {
         "category": "01",
@@ -74975,6 +80621,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "116",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17384",
+        "displayName": "وضحى صالح المحامض",
+        "emailAddress": "wsalmuhamidh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وضحى صالح المحامض",
     "meetings": [
       {
         "category": "01",
@@ -75091,6 +80750,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "116",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17471",
+        "displayName": "وضحى صالح المحامض",
+        "emailAddress": "wsalmuhamidh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وضحى صالح المحامض",
     "meetings": [
       {
         "category": "01",
@@ -75207,6 +80879,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -75391,6 +81065,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "115",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17617",
+        "displayName": "حنان عوض عسيري",
+        "emailAddress": "HAWASIRI@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حنان عوض عسيري",
     "meetings": [
       {
         "category": "01",
@@ -75507,6 +81194,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "115",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17423",
+        "displayName": "حنان عوض عسيري",
+        "emailAddress": "HAWASIRI@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حنان عوض عسيري",
     "meetings": [
       {
         "category": "01",
@@ -75623,6 +81323,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "115",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17562",
+        "displayName": "حنان عوض عسيري",
+        "emailAddress": "HAWASIRI@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حنان عوض عسيري",
     "meetings": [
       {
         "category": "01",
@@ -75739,6 +81452,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -75889,6 +81604,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "117",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17228",
+        "displayName": "نجلاء عبدالرحمن الحسون",
+        "emailAddress": "naahasson@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نجلاء عبدالرحمن الحسون",
     "meetings": [
       {
         "category": "01",
@@ -75971,6 +81699,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "110",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17469",
+        "displayName": "شذا عبدالعزيز العجلان",
+        "emailAddress": "samalajlan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شذا عبدالعزيز العجلان",
     "meetings": [
       {
         "category": "01",
@@ -76053,6 +81794,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "110",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17259",
+        "displayName": "شذا عبدالعزيز العجلان",
+        "emailAddress": "samalajlan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شذا عبدالعزيز العجلان",
     "meetings": [
       {
         "category": "01",
@@ -76135,6 +81889,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "117",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17457",
+        "displayName": "نجلاء عبدالرحمن الحسون",
+        "emailAddress": "naahasson@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نجلاء عبدالرحمن الحسون",
     "meetings": [
       {
         "category": "01",
@@ -76217,6 +81984,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "119",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17510",
+        "displayName": "فريحة أنور اعجاز",
+        "emailAddress": "fejaz@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فريحة أنور اعجاز",
     "meetings": [
       {
         "category": "01",
@@ -76333,6 +82113,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "119",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17411",
+        "displayName": "فريحة أنور اعجاز",
+        "emailAddress": "fejaz@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فريحة أنور اعجاز",
     "meetings": [
       {
         "category": "01",
@@ -76449,6 +82242,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "119",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24169",
+        "displayName": "فريحة أنور اعجاز",
+        "emailAddress": "fejaz@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فريحة أنور اعجاز",
     "meetings": [
       {
         "category": "01",
@@ -76565,6 +82371,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -76715,6 +82523,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "118",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17256",
+        "displayName": "منيرة عبدالعزيز الوهيبي",
+        "emailAddress": "maalwhibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منيرة عبدالعزيز الوهيبي",
     "meetings": [
       {
         "category": "01",
@@ -76831,6 +82652,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "118",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17361",
+        "displayName": "منيرة عبدالعزيز الوهيبي",
+        "emailAddress": "maalwhibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منيرة عبدالعزيز الوهيبي",
     "meetings": [
       {
         "category": "01",
@@ -76947,6 +82781,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "118",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17429",
+        "displayName": "منيرة عبدالعزيز الوهيبي",
+        "emailAddress": "maalwhibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منيرة عبدالعزيز الوهيبي",
     "meetings": [
       {
         "category": "01",
@@ -77063,6 +82910,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -77213,6 +83062,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "121",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17548",
+        "displayName": "العنود مرزوق العتيبي",
+        "emailAddress": "amdotibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "العنود مرزوق العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -77329,6 +83191,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "121",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17525",
+        "displayName": "العنود مرزوق العتيبي",
+        "emailAddress": "amdotibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "العنود مرزوق العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -77445,6 +83320,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "120",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17554",
+        "displayName": "هالة عبدالعزيز محمد آل الشيخ",
+        "emailAddress": "hamshaikh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هالة عبدالعزيز محمد آل الشيخ",
     "meetings": [
       {
         "category": "01",
@@ -77561,6 +83449,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "120",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17381",
+        "displayName": "هالة عبدالعزيز محمد آل الشيخ",
+        "emailAddress": "hamshaikh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هالة عبدالعزيز محمد آل الشيخ",
     "meetings": [
       {
         "category": "01",
@@ -77677,6 +83578,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -77793,6 +83696,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "119",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17402",
+        "displayName": "فريحة أنور اعجاز",
+        "emailAddress": "fejaz@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فريحة أنور اعجاز",
     "meetings": [
       {
         "category": "01",
@@ -77909,6 +83825,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "119",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17619",
+        "displayName": "فريحة أنور اعجاز",
+        "emailAddress": "fejaz@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فريحة أنور اعجاز",
     "meetings": [
       {
         "category": "01",
@@ -78025,6 +83954,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "109",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17430",
+        "displayName": "ايات عثمان محمد علي",
+        "emailAddress": "aohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايات عثمان محمد علي",
     "meetings": [
       {
         "category": "01",
@@ -78141,6 +84083,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "109",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17354",
+        "displayName": "ايات عثمان محمد علي",
+        "emailAddress": "aohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايات عثمان محمد علي",
     "meetings": [
       {
         "category": "01",
@@ -78257,6 +84212,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "109",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24172",
+        "displayName": "ايات عثمان محمد علي",
+        "emailAddress": "aohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايات عثمان محمد علي",
     "meetings": [
       {
         "category": "01",
@@ -78373,6 +84341,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -78523,6 +84493,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "123",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17555",
+        "displayName": "البتول صالح الثنيان",
+        "emailAddress": "asthanyan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "البتول صالح الثنيان",
     "meetings": [
       {
         "category": "01",
@@ -78639,6 +84622,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "123",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17401",
+        "displayName": "البتول صالح الثنيان",
+        "emailAddress": "asthanyan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "البتول صالح الثنيان",
     "meetings": [
       {
         "category": "01",
@@ -78755,6 +84751,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "123",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24173",
+        "displayName": "البتول صالح الثنيان",
+        "emailAddress": "asthanyan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "البتول صالح الثنيان",
     "meetings": [
       {
         "category": "01",
@@ -78871,6 +84880,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "109",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17620",
+        "displayName": "ايات عثمان محمد علي",
+        "emailAddress": "aohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ايات عثمان محمد علي",
     "meetings": [
       {
         "category": "01",
@@ -78987,6 +85009,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -79103,6 +85127,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "122",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17323",
+        "displayName": "منى عواد الخطابي",
+        "emailAddress": "mkhattabi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منى عواد الخطابي",
     "meetings": [
       {
         "category": "01",
@@ -79219,6 +85256,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "112",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17245",
+        "displayName": "صالحة فرحان العتيبي",
+        "emailAddress": "sfosimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "صالحة فرحان العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -79335,6 +85385,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "112",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17449",
+        "displayName": "صالحة فرحان العتيبي",
+        "emailAddress": "sfosimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "صالحة فرحان العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -79451,6 +85514,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "125",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17386",
+        "displayName": "راويه محمد عبدالكريم علي بن شيحه",
+        "emailAddress": "rmsheha@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "راويه محمد عبدالكريم علي بن شيحه",
     "meetings": [
       {
         "category": "01",
@@ -79567,6 +85643,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "125",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17335",
+        "displayName": "راويه محمد عبدالكريم علي بن شيحه",
+        "emailAddress": "rmsheha@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "راويه محمد عبدالكريم علي بن شيحه",
     "meetings": [
       {
         "category": "01",
@@ -79683,6 +85772,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "111",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17539",
+        "displayName": "موضي عبدالحميد آل الشيخ",
+        "emailAddress": "masheikh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "موضي عبدالحميد آل الشيخ",
     "meetings": [
       {
         "category": "01",
@@ -79799,6 +85901,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "111",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17422",
+        "displayName": "موضي عبدالحميد آل الشيخ",
+        "emailAddress": "masheikh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "موضي عبدالحميد آل الشيخ",
     "meetings": [
       {
         "category": "01",
@@ -79905,6 +86020,90 @@ window.COURSE_DATA = [
     ]
   },
   {
+    "id": 2499249,
+    "crn": "27641",
+    "term": "144820",
+    "termDesc": "الفصل الدراسي الثاني 1448",
+    "subject": "نظم المعلومات",
+    "courseNumber": "1457",
+    "title": "مواضيع مختارة في نظم المعلومات",
+    "credits": 3,
+    "campus": "مدينة الملك عبدالله -طالبات",
+    "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
+    "meetings": [
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27641",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "0825",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27641",
+          "creditHourSession": 3.0,
+          "endDate": "05/29/2027",
+          "endTime": "0915",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": "2C-414",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "27641",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "0920",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "27641",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1010",
+          "friday": false,
+          "hoursWeek": 1.66,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": "2C-414",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": true
+        },
+        "term": "144820"
+      }
+    ]
+  },
+  {
     "id": 2479803,
     "crn": "17333",
     "term": "144820",
@@ -79915,6 +86114,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "124",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17333",
+        "displayName": "أميمة نزار المصطاوي",
+        "emailAddress": "onalmustawi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "أميمة نزار المصطاوي",
     "meetings": [
       {
         "category": "01",
@@ -80031,6 +86243,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "124",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24208",
+        "displayName": "أميمة نزار المصطاوي",
+        "emailAddress": "onalmustawi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "أميمة نزار المصطاوي",
     "meetings": [
       {
         "category": "01",
@@ -80147,6 +86372,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "124",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24209",
+        "displayName": "أميمة نزار المصطاوي",
+        "emailAddress": "onalmustawi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "أميمة نزار المصطاوي",
     "meetings": [
       {
         "category": "01",
@@ -80263,6 +86501,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "115",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24211",
+        "displayName": "حنان عوض عسيري",
+        "emailAddress": "HAWASIRI@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حنان عوض عسيري",
     "meetings": [
       {
         "category": "01",
@@ -80379,6 +86630,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "115",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24212",
+        "displayName": "حنان عوض عسيري",
+        "emailAddress": "HAWASIRI@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "حنان عوض عسيري",
     "meetings": [
       {
         "category": "01",
@@ -80495,6 +86759,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "126",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17437",
+        "displayName": "مها صالح القحطاني",
+        "emailAddress": "malqahtani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مها صالح القحطاني",
     "meetings": [
       {
         "category": "01",
@@ -80611,6 +86888,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "126",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17283",
+        "displayName": "مها صالح القحطاني",
+        "emailAddress": "malqahtani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مها صالح القحطاني",
     "meetings": [
       {
         "category": "01",
@@ -80727,6 +87017,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "122",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17622",
+        "displayName": "منى عواد الخطابي",
+        "emailAddress": "mkhattabi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منى عواد الخطابي",
     "meetings": [
       {
         "category": "01",
@@ -80843,6 +87146,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "122",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17623",
+        "displayName": "منى عواد الخطابي",
+        "emailAddress": "mkhattabi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منى عواد الخطابي",
     "meetings": [
       {
         "category": "01",
@@ -80959,6 +87275,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -81007,6 +87325,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -81055,6 +87375,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "124",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17488",
+        "displayName": "أميمة نزار المصطاوي",
+        "emailAddress": "onalmustawi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "أميمة نزار المصطاوي",
     "meetings": [
       {
         "category": "01",
@@ -81171,6 +87504,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "124",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17316",
+        "displayName": "أميمة نزار المصطاوي",
+        "emailAddress": "onalmustawi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "أميمة نزار المصطاوي",
     "meetings": [
       {
         "category": "01",
@@ -81287,6 +87633,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 8,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -81300,6 +87648,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 9,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -81313,6 +87663,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "830",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10025",
+        "displayName": "محمد بن حمد الحاتم",
+        "emailAddress": "mhalhatem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد بن حمد الحاتم",
     "meetings": [
       {
         "category": "01",
@@ -81429,6 +87792,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10873",
+        "displayName": "وافي محمد المستحي",
+        "emailAddress": "WMAlmustahi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وافي محمد المستحي",
     "meetings": [
       {
         "category": "01",
@@ -81545,6 +87921,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "832",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10257",
+        "displayName": "امير محمد طالب",
+        "emailAddress": "amtmohamed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "امير محمد طالب",
     "meetings": [
       {
         "category": "01",
@@ -81661,6 +88050,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "833",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10432",
+        "displayName": "ابراهيم ناصر محمد بن عامر",
+        "emailAddress": "inalamer@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم ناصر محمد بن عامر",
     "meetings": [
       {
         "category": "01",
@@ -81777,6 +88179,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10646",
+        "displayName": "وافي محمد المستحي",
+        "emailAddress": "WMAlmustahi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وافي محمد المستحي",
     "meetings": [
       {
         "category": "01",
@@ -81893,6 +88308,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "833",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10282",
+        "displayName": "ابراهيم ناصر محمد بن عامر",
+        "emailAddress": "inalamer@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم ناصر محمد بن عامر",
     "meetings": [
       {
         "category": "01",
@@ -82009,6 +88437,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "830",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10408",
+        "displayName": "محمد بن حمد الحاتم",
+        "emailAddress": "mhalhatem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد بن حمد الحاتم",
     "meetings": [
       {
         "category": "01",
@@ -82125,6 +88566,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10239",
+        "displayName": "وافي محمد المستحي",
+        "emailAddress": "WMAlmustahi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وافي محمد المستحي",
     "meetings": [
       {
         "category": "01",
@@ -82241,6 +88695,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -82357,6 +88813,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 75,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -82473,6 +88931,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 150,
+    "faculty": [
+      {
+        "bannerId": "834",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10723",
+        "displayName": "مطير نغيمش مطير الشمري",
+        "emailAddress": "mnalshammiri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مطير نغيمش مطير الشمري",
     "meetings": [
       {
         "category": "01",
@@ -82555,6 +89026,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 150,
+    "faculty": [
+      {
+        "bannerId": "834",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "25014",
+        "displayName": "مطير نغيمش مطير الشمري",
+        "emailAddress": "mnalshammiri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مطير نغيمش مطير الشمري",
     "meetings": [
       {
         "category": "01",
@@ -82627,190 +89111,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2496208,
-    "crn": "26511",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1110",
-    "title": "الدعم التقني",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 20,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26511",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1000",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26511",
-          "creditHourSession": 0.0,
-          "endDate": "06/10/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/10/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26511",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26511",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1091",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26511",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26511",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1091",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26511",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26511",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1091",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26511",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26511",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1091",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2496236,
     "crn": "26539",
     "term": "144820",
@@ -82820,7 +89120,20 @@ window.COURSE_DATA = [
     "title": "الدعم التقني",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 20,
+    "seatsAvailable": 1,
+    "faculty": [
+      {
+        "bannerId": "836",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26539",
+        "displayName": "فهد عمر العمري",
+        "emailAddress": "foalomary@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فهد عمر العمري",
     "meetings": [
       {
         "category": "01",
@@ -83004,7 +89317,20 @@ window.COURSE_DATA = [
     "title": "الدعم التقني",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 20,
+    "seatsAvailable": 11,
+    "faculty": [
+      {
+        "bannerId": "836",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26678",
+        "displayName": "فهد عمر العمري",
+        "emailAddress": "foalomary@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فهد عمر العمري",
     "meetings": [
       {
         "category": "01",
@@ -83188,7 +89514,20 @@ window.COURSE_DATA = [
     "title": "الدعم التقني",
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 20,
+    "seatsAvailable": 10,
+    "faculty": [
+      {
+        "bannerId": "835",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26486",
+        "displayName": "عبدالعزيز سعود عبدالعزيز الحسن",
+        "emailAddress": "asaalhassan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالعزيز سعود عبدالعزيز الحسن",
     "meetings": [
       {
         "category": "01",
@@ -83373,6 +89712,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "834",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26562",
+        "displayName": "مطير نغيمش مطير الشمري",
+        "emailAddress": "mnalshammiri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مطير نغيمش مطير الشمري",
     "meetings": [
       {
         "category": "01",
@@ -83523,6 +89875,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "834",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26454",
+        "displayName": "مطير نغيمش مطير الشمري",
+        "emailAddress": "mnalshammiri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مطير نغيمش مطير الشمري",
     "meetings": [
       {
         "category": "01",
@@ -83741,6 +90106,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "834",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26624",
+        "displayName": "مطير نغيمش مطير الشمري",
+        "emailAddress": "mnalshammiri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مطير نغيمش مطير الشمري",
     "meetings": [
       {
         "category": "01",
@@ -83925,6 +90303,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "832",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26756",
+        "displayName": "امير محمد طالب",
+        "emailAddress": "amtmohamed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "امير محمد طالب",
     "meetings": [
       {
         "category": "01",
@@ -84109,6 +90500,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "830",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26538",
+        "displayName": "محمد بن حمد الحاتم",
+        "emailAddress": "mhalhatem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد بن حمد الحاتم",
     "meetings": [
       {
         "category": "01",
@@ -84293,6 +90697,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "830",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26375",
+        "displayName": "محمد بن حمد الحاتم",
+        "emailAddress": "mhalhatem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد بن حمد الحاتم",
     "meetings": [
       {
         "category": "01",
@@ -84477,6 +90894,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "830",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26621",
+        "displayName": "محمد بن حمد الحاتم",
+        "emailAddress": "mhalhatem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "محمد بن حمد الحاتم",
     "meetings": [
       {
         "category": "01",
@@ -84661,6 +91091,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26370",
+        "displayName": "وافي محمد المستحي",
+        "emailAddress": "WMAlmustahi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وافي محمد المستحي",
     "meetings": [
       {
         "category": "01",
@@ -84845,6 +91288,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26549",
+        "displayName": "وافي محمد المستحي",
+        "emailAddress": "WMAlmustahi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وافي محمد المستحي",
     "meetings": [
       {
         "category": "01",
@@ -85029,6 +91485,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "835",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26727",
+        "displayName": "عبدالعزيز سعود عبدالعزيز الحسن",
+        "emailAddress": "asaalhassan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالعزيز سعود عبدالعزيز الحسن",
     "meetings": [
       {
         "category": "01",
@@ -85213,6 +91682,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "835",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26728",
+        "displayName": "عبدالعزيز سعود عبدالعزيز الحسن",
+        "emailAddress": "asaalhassan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالعزيز سعود عبدالعزيز الحسن",
     "meetings": [
       {
         "category": "01",
@@ -85397,6 +91879,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26416",
+        "displayName": "وافي محمد المستحي",
+        "emailAddress": "WMAlmustahi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وافي محمد المستحي",
     "meetings": [
       {
         "category": "01",
@@ -85581,6 +92076,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -85622,7 +92119,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26374",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0825",
+          "beginTime": "1325",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -85632,14 +92129,14 @@ window.COURSE_DATA = [
           "courseReferenceNumber": "26374",
           "creditHourSession": 3.0,
           "endDate": "05/29/2027",
-          "endTime": "0915",
+          "endTime": "1415",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
           "monday": true,
-          "room": "3140",
+          "room": "1052",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
@@ -85656,7 +92153,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26374",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0825",
+          "beginTime": "1325",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -85666,14 +92163,14 @@ window.COURSE_DATA = [
           "courseReferenceNumber": "26374",
           "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "0915",
+          "endTime": "1415",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
           "monday": false,
-          "room": "3140",
+          "room": "1052",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
@@ -85690,7 +92187,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26374",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0920",
+          "beginTime": "1420",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -85700,14 +92197,14 @@ window.COURSE_DATA = [
           "courseReferenceNumber": "26374",
           "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1010",
+          "endTime": "1510",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
           "monday": true,
-          "room": "3140",
+          "room": "1052",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
@@ -85724,7 +92221,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26374",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0920",
+          "beginTime": "1420",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -85734,14 +92231,14 @@ window.COURSE_DATA = [
           "courseReferenceNumber": "26374",
           "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1010",
+          "endTime": "1510",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
           "monday": false,
-          "room": "3140",
+          "room": "1052",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
@@ -85765,6 +92262,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "837",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26433",
+        "displayName": "موهد فازيل نبي",
+        "emailAddress": "mfazil@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "موهد فازيل نبي",
     "meetings": [
       {
         "category": "01",
@@ -85871,88 +92381,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2498932,
-    "crn": "27450",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1220",
-    "title": "تصميم وتطبيق قواعد البيانات",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 20,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27450",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27450",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2138",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27450",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27450",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2138",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2496119,
     "crn": "26422",
     "term": "144820",
@@ -85963,6 +92391,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "837",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26422",
+        "displayName": "موهد فازيل نبي",
+        "emailAddress": "mfazil@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "موهد فازيل نبي",
     "meetings": [
       {
         "category": "01",
@@ -86147,6 +92588,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "837",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26398",
+        "displayName": "موهد فازيل نبي",
+        "emailAddress": "mfazil@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "موهد فازيل نبي",
     "meetings": [
       {
         "category": "01",
@@ -86321,190 +92775,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2496177,
-    "crn": "26480",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1321",
-    "title": "إدارة نظم قواعد البيانات",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26480",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1000",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26480",
-          "creditHourSession": 0.0,
-          "endDate": "06/09/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/09/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26480",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26480",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "02",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3140",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26480",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26480",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3140",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26480",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26480",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "02",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3140",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26480",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26480",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3140",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2496218,
     "crn": "26521",
     "term": "144820",
@@ -86515,6 +92785,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "839",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26521",
+        "displayName": "شارق بشير محمد مرزا",
+        "emailAddress": "sbmirza@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شارق بشير محمد مرزا",
     "meetings": [
       {
         "category": "01",
@@ -86699,6 +92982,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "839",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26451",
+        "displayName": "شارق بشير محمد مرزا",
+        "emailAddress": "sbmirza@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شارق بشير محمد مرزا",
     "meetings": [
       {
         "category": "01",
@@ -86873,156 +93169,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2498933,
-    "crn": "27451",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1322",
-    "title": "تحليل البيانات الضخمة",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27451",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27451",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1093",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27451",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27451",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3159",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27451",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27451",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1093",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27451",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27451",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3159",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2496185,
     "crn": "26488",
     "term": "144820",
@@ -87033,6 +93179,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "840",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26488",
+        "displayName": "مندور محمد ابراهيم محمد",
+        "emailAddress": "mimohammed@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مندور محمد ابراهيم محمد",
     "meetings": [
       {
         "category": "01",
@@ -87251,6 +93410,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "833",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26459",
+        "displayName": "ابراهيم ناصر محمد بن عامر",
+        "emailAddress": "inalamer@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم ناصر محمد بن عامر",
     "meetings": [
       {
         "category": "01",
@@ -87469,6 +93641,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "841",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26717",
+        "displayName": "الصادق محمد آدم",
+        "emailAddress": "amabdallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "الصادق محمد آدم",
     "meetings": [
       {
         "category": "01",
@@ -87653,6 +93838,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "841",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27452",
+        "displayName": "الصادق محمد آدم",
+        "emailAddress": "amabdallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "الصادق محمد آدم",
     "meetings": [
       {
         "category": "01",
@@ -87803,6 +94001,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "838",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26522",
+        "displayName": "غانيش كوما بيرومال",
+        "emailAddress": "gpperumal@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غانيش كوما بيرومال",
     "meetings": [
       {
         "category": "01",
@@ -88021,6 +94232,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "838",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26428",
+        "displayName": "غانيش كوما بيرومال",
+        "emailAddress": "gpperumal@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غانيش كوما بيرومال",
     "meetings": [
       {
         "category": "01",
@@ -88239,6 +94463,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "842",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26754",
+        "displayName": "شاكر جيور خان",
+        "emailAddress": "sgkhan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شاكر جيور خان",
     "meetings": [
       {
         "category": "01",
@@ -88423,6 +94660,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "842",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26607",
+        "displayName": "شاكر جيور خان",
+        "emailAddress": "sgkhan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شاكر جيور خان",
     "meetings": [
       {
         "category": "01",
@@ -88607,6 +94857,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "844",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26479",
+        "displayName": "عادل عبد الرحمن الداود",
+        "emailAddress": "AAsAlDawood@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عادل عبد الرحمن الداود",
     "meetings": [
       {
         "category": "01",
@@ -88791,6 +95054,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "844",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26612",
+        "displayName": "عادل عبد الرحمن الداود",
+        "emailAddress": "AAsAlDawood@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عادل عبد الرحمن الداود",
     "meetings": [
       {
         "category": "01",
@@ -88975,6 +95251,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "844",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26532",
+        "displayName": "عادل عبد الرحمن الداود",
+        "emailAddress": "AAsAlDawood@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عادل عبد الرحمن الداود",
     "meetings": [
       {
         "category": "01",
@@ -89159,6 +95448,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "837",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26355",
+        "displayName": "موهد فازيل نبي",
+        "emailAddress": "mfazil@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "موهد فازيل نبي",
     "meetings": [
       {
         "category": "01",
@@ -89343,195 +95645,24 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
-    "meetings": [
+    "faculty": [
       {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "bannerId": "837",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26434",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26434",
-          "creditHourSession": 0.0,
-          "endDate": "06/13/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/13/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26434",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26434",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "1055",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26434",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26434",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1101",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26434",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26434",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "1055",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26434",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26434",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1101",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
+        "displayName": "موهد فازيل نبي",
+        "emailAddress": "mfazil@imamu.edu.sa",
+        "primaryIndicator": true,
         "term": "144820"
       }
-    ]
-  },
-  {
-    "id": 2498868,
-    "crn": "27441",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1391",
-    "title": "تطبيقات الهواتف الذكية",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
+    ],
+    "instructor": "موهد فازيل نبي",
     "meetings": [
       {
         "category": "01",
         "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27441",
+        "courseReferenceNumber": "26434",
         "faculty": [],
         "meetingTime": {
           "beginTime": "0730",
@@ -89541,7 +95672,7 @@ window.COURSE_DATA = [
           "campusDescription": "المدينة الجامعية انتظام - طلاب",
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27441",
+          "courseReferenceNumber": "26434",
           "creditHourSession": 0.0,
           "endDate": "06/13/2027",
           "endTime": "0930",
@@ -89565,20 +95696,20 @@ window.COURSE_DATA = [
       {
         "category": "01",
         "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27441",
+        "courseReferenceNumber": "26434",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1325",
+          "beginTime": "1015",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
           "campusDescription": "المدينة الجامعية انتظام - طلاب",
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27441",
+          "courseReferenceNumber": "26434",
           "creditHourSession": 3.0,
           "endDate": "05/29/2027",
-          "endTime": "1415",
+          "endTime": "1105",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
@@ -89599,27 +95730,27 @@ window.COURSE_DATA = [
       {
         "category": "01",
         "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27441",
+        "courseReferenceNumber": "26434",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1325",
+          "beginTime": "1015",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
           "campusDescription": "المدينة الجامعية انتظام - طلاب",
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27441",
+          "courseReferenceNumber": "26434",
           "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1415",
+          "endTime": "1105",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
           "monday": false,
-          "room": "1055",
+          "room": "1101",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
@@ -89633,20 +95764,20 @@ window.COURSE_DATA = [
       {
         "category": "01",
         "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27441",
+        "courseReferenceNumber": "26434",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1420",
+          "beginTime": "1110",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
           "campusDescription": "المدينة الجامعية انتظام - طلاب",
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27441",
+          "courseReferenceNumber": "26434",
           "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1510",
+          "endTime": "1200",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
@@ -89667,27 +95798,27 @@ window.COURSE_DATA = [
       {
         "category": "01",
         "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27441",
+        "courseReferenceNumber": "26434",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1420",
+          "beginTime": "1110",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
           "campusDescription": "المدينة الجامعية انتظام - طلاب",
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27441",
+          "courseReferenceNumber": "26434",
           "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1510",
+          "endTime": "1200",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
           "monday": false,
-          "room": "1055",
+          "room": "1101",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
@@ -89711,6 +95842,19 @@ window.COURSE_DATA = [
     "credits": 1,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "844",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26470",
+        "displayName": "عادل عبد الرحمن الداود",
+        "emailAddress": "AAsAlDawood@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عادل عبد الرحمن الداود",
     "meetings": [
       {
         "category": "01",
@@ -89759,6 +95903,19 @@ window.COURSE_DATA = [
     "credits": 1,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "843",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26367",
+        "displayName": "مدثر أحمد واني",
+        "emailAddress": "MAWani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مدثر أحمد واني",
     "meetings": [
       {
         "category": "01",
@@ -89807,6 +95964,19 @@ window.COURSE_DATA = [
     "credits": 1,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "831",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26525",
+        "displayName": "وافي محمد المستحي",
+        "emailAddress": "WMAlmustahi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وافي محمد المستحي",
     "meetings": [
       {
         "category": "01",
@@ -89855,6 +96025,8 @@ window.COURSE_DATA = [
     "credits": 1,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -89903,6 +96075,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "839",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26685",
+        "displayName": "شارق بشير محمد مرزا",
+        "emailAddress": "sbmirza@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شارق بشير محمد مرزا",
     "meetings": [
       {
         "category": "01",
@@ -90087,6 +96272,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "839",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26684",
+        "displayName": "شارق بشير محمد مرزا",
+        "emailAddress": "sbmirza@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شارق بشير محمد مرزا",
     "meetings": [
       {
         "category": "01",
@@ -90255,374 +96453,6 @@ window.COURSE_DATA = [
           "thursday": false,
           "tuesday": false,
           "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498829,
-    "crn": "27439",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1410",
-    "title": "مبادئ الأمن السيبراني",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27439",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27439",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/06/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27439",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27439",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "3051",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27439",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27439",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1052",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27439",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27439",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "3051",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27439",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27439",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1052",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496200,
-    "crn": "26503",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1413",
-    "title": "أمن الشبكات وتقنيات التشفير",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26503",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1000",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26503",
-          "creditHourSession": 0.0,
-          "endDate": "06/14/2027",
-          "endTime": "1130",
-          "friday": false,
-          "hoursWeek": 1.5,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": true,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/14/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26503",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26503",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1101",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26503",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26503",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1053",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26503",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26503",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1101",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26503",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26503",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1053",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
         },
         "term": "144820"
       }
@@ -90639,6 +96469,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "833",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26383",
+        "displayName": "ابراهيم ناصر محمد بن عامر",
+        "emailAddress": "inalamer@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم ناصر محمد بن عامر",
     "meetings": [
       {
         "category": "01",
@@ -90823,6 +96666,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "833",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26720",
+        "displayName": "ابراهيم ناصر محمد بن عامر",
+        "emailAddress": "inalamer@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم ناصر محمد بن عامر",
     "meetings": [
       {
         "category": "01",
@@ -91007,6 +96863,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "843",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27453",
+        "displayName": "مدثر أحمد واني",
+        "emailAddress": "MAWani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مدثر أحمد واني",
     "meetings": [
       {
         "category": "01",
@@ -91157,6 +97026,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "843",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "27454",
+        "displayName": "مدثر أحمد واني",
+        "emailAddress": "MAWani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مدثر أحمد واني",
     "meetings": [
       {
         "category": "01",
@@ -91229,190 +97111,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2496416,
-    "crn": "26719",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1441",
-    "title": "انترنت الأشياء",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26719",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26719",
-          "creditHourSession": 0.0,
-          "endDate": "06/10/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/10/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26719",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26719",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "3147",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26719",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26719",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3140",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26719",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26719",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "3147",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26719",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26719",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3140",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2496418,
     "crn": "26721",
     "term": "144820",
@@ -91423,6 +97121,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "841",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26721",
+        "displayName": "الصادق محمد آدم",
+        "emailAddress": "amabdallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "الصادق محمد آدم",
     "meetings": [
       {
         "category": "01",
@@ -91607,6 +97318,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 25,
+    "faculty": [
+      {
+        "bannerId": "841",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26722",
+        "displayName": "الصادق محمد آدم",
+        "emailAddress": "amabdallah@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "الصادق محمد آدم",
     "meetings": [
       {
         "category": "01",
@@ -91773,1774 +97497,6 @@ window.COURSE_DATA = [
           "sunday": false,
           "term": "144820",
           "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498828,
-    "crn": "27437",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1442",
-    "title": "مقدمة في التحويل والتوجيه",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 25,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27437",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27437",
-          "creditHourSession": 0.0,
-          "endDate": "06/16/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/16/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27437",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27437",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3051",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27437",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27437",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3051",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27437",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27437",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1091",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27437",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1540",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27437",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1630",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1091",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496464,
-    "crn": "26767",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26767",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26767",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496173,
-    "crn": "26476",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26476",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26476",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496186,
-    "crn": "26489",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26489",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26489",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496202,
-    "crn": "26505",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26505",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26505",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496228,
-    "crn": "26531",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26531",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26531",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496170,
-    "crn": "26473",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26473",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26473",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496462,
-    "crn": "26765",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26765",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26765",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496463,
-    "crn": "26766",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26766",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26766",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496191,
-    "crn": "26494",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26494",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26494",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496344,
-    "crn": "26647",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26647",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26647",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496252,
-    "crn": "26555",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26555",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26555",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496049,
-    "crn": "26352",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26352",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26352",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496363,
-    "crn": "26666",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26666",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26666",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496023,
-    "crn": "26346",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26346",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26346",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496205,
-    "crn": "26508",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26508",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26508",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496294,
-    "crn": "26597",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26597",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26597",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496349,
-    "crn": "26652",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26652",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26652",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496487,
-    "crn": "26790",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26790",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26790",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496488,
-    "crn": "26791",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26791",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26791",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496197,
-    "crn": "26500",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26500",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26500",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496221,
-    "crn": "26524",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26524",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26524",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496456,
-    "crn": "26759",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26759",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26759",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496455,
-    "crn": "26758",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26758",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26758",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496128,
-    "crn": "26431",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26431",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26431",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496139,
-    "crn": "26442",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26442",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26442",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496102,
-    "crn": "26405",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26405",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26405",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496239,
-    "crn": "26542",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26542",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26542",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496019,
-    "crn": "26342",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26342",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26342",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496198,
-    "crn": "26501",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26501",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26501",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496215,
-    "crn": "26518",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26518",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26518",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496326,
-    "crn": "26629",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26629",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26629",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496133,
-    "crn": "26436",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26436",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26436",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2496217,
-    "crn": "26520",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 5,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26520",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26520",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
           "tuesday": false,
           "wednesday": false
         },
@@ -93559,6 +97515,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 11,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -93597,190 +97555,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2496357,
-    "crn": "26660",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "321",
-    "title": "قواعد البيانات المتقدمة",
-    "credits": 3,
-    "campus": "المدينة الجامعية انتظام - طلاب",
-    "seatsAvailable": 30,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26660",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26660",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2052",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26660",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26660",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "02",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2052",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26660",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26660",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2052",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26660",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26660",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "02",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2052",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26660",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1000",
-          "building": "312",
-          "buildingDescription": "كلية علوم الحاسب - طلاب",
-          "campus": "001",
-          "campusDescription": "المدينة الجامعية انتظام - طلاب",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26660",
-          "creditHourSession": 0.0,
-          "endDate": "06/09/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/09/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2496092,
     "crn": "26395",
     "term": "144820",
@@ -93791,6 +97565,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 30,
+    "faculty": [
+      {
+        "bannerId": "833",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26395",
+        "displayName": "ابراهيم ناصر محمد بن عامر",
+        "emailAddress": "inalamer@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ابراهيم ناصر محمد بن عامر",
     "meetings": [
       {
         "category": "01",
@@ -93975,6 +97762,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 30,
+    "faculty": [
+      {
+        "bannerId": "835",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26676",
+        "displayName": "عبدالعزيز سعود عبدالعزيز الحسن",
+        "emailAddress": "asaalhassan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "عبدالعزيز سعود عبدالعزيز الحسن",
     "meetings": [
       {
         "category": "01",
@@ -94159,6 +97959,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 30,
+    "faculty": [
+      {
+        "bannerId": "845",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26464",
+        "displayName": "سليمان سالم الشهري",
+        "emailAddress": "ssalshuhri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سليمان سالم الشهري",
     "meetings": [
       {
         "category": "01",
@@ -94275,6 +98088,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 30,
+    "faculty": [
+      {
+        "bannerId": "842",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "26419",
+        "displayName": "شاكر جيور خان",
+        "emailAddress": "sgkhan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شاكر جيور خان",
     "meetings": [
       {
         "category": "01",
@@ -94459,6 +98285,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "المدينة الجامعية انتظام - طلاب",
     "seatsAvailable": 30,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -94500,7 +98328,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26704",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1325",
+          "beginTime": "1540",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -94508,9 +98336,9 @@ window.COURSE_DATA = [
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "26704",
-          "creditHourSession": 0.0,
+          "creditHourSession": 3.0,
           "endDate": "05/29/2027",
-          "endTime": "1415",
+          "endTime": "1630",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
@@ -94523,8 +98351,8 @@ window.COURSE_DATA = [
           "sunday": false,
           "term": "144820",
           "thursday": false,
-          "tuesday": true,
-          "wednesday": false
+          "tuesday": false,
+          "wednesday": true
         },
         "term": "144820"
       },
@@ -94534,7 +98362,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26704",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1325",
+          "beginTime": "1540",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -94542,9 +98370,9 @@ window.COURSE_DATA = [
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "26704",
-          "creditHourSession": 3.0,
+          "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1415",
+          "endTime": "1630",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
@@ -94568,7 +98396,7 @@ window.COURSE_DATA = [
         "courseReferenceNumber": "26704",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1420",
+          "beginTime": "1635",
           "building": "312",
           "buildingDescription": "كلية علوم الحاسب - طلاب",
           "campus": "001",
@@ -94578,7 +98406,7 @@ window.COURSE_DATA = [
           "courseReferenceNumber": "26704",
           "creditHourSession": 0.0,
           "endDate": "05/29/2027",
-          "endTime": "1510",
+          "endTime": "1725",
           "friday": false,
           "hoursWeek": 0.83,
           "meetingScheduleType": "01",
@@ -94609,6 +98437,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "5218",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10345",
+        "displayName": "منى عبدالله الغانم",
+        "emailAddress": "maghanim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منى عبدالله الغانم",
     "meetings": [
       {
         "category": "01",
@@ -94725,6 +98566,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "5217",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10133",
+        "displayName": "علياء محمد السليمي",
+        "emailAddress": "amalsulaimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "علياء محمد السليمي",
     "meetings": [
       {
         "category": "01",
@@ -94841,6 +98695,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "5218",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10582",
+        "displayName": "منى عبدالله الغانم",
+        "emailAddress": "maghanim@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منى عبدالله الغانم",
     "meetings": [
       {
         "category": "01",
@@ -94957,6 +98824,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "5219",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10548",
+        "displayName": "امل سالم السالم",
+        "emailAddress": "aalsalem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "امل سالم السالم",
     "meetings": [
       {
         "category": "01",
@@ -95073,6 +98953,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "5217",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10451",
+        "displayName": "علياء محمد السليمي",
+        "emailAddress": "amalsulaimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "علياء محمد السليمي",
     "meetings": [
       {
         "category": "01",
@@ -95189,6 +99082,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "5219",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10727",
+        "displayName": "امل سالم السالم",
+        "emailAddress": "aalsalem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "امل سالم السالم",
     "meetings": [
       {
         "category": "01",
@@ -95305,6 +99211,29 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "5221",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10659",
+        "displayName": "هند محمد الحديثي",
+        "emailAddress": "hmhedaithy@imamu.edu.sa",
+        "primaryIndicator": false,
+        "term": "144820"
+      },
+      {
+        "bannerId": "5222",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10659",
+        "displayName": "هند صالح المحمود",
+        "emailAddress": "hsaalmahmoud@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هند محمد الحديثي، هند صالح المحمود",
     "meetings": [
       {
         "category": "01",
@@ -95421,6 +99350,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [
+      {
+        "bannerId": "5220",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10631",
+        "displayName": "ذهب منصور سليمان البحيري",
+        "emailAddress": "amalbuhairi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ذهب منصور سليمان البحيري",
     "meetings": [
       {
         "category": "01",
@@ -95537,6 +99479,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -95653,6 +99597,8 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 75,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -95769,6 +99715,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [
+      {
+        "bannerId": "5223",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "10672",
+        "displayName": "هند السيد عافية",
+        "emailAddress": "haafia@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هند السيد عافية",
     "meetings": [
       {
         "category": "01",
@@ -95851,6 +99810,19 @@ window.COURSE_DATA = [
     "credits": 2,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 150,
+    "faculty": [
+      {
+        "bannerId": "5228",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24088",
+        "displayName": "شذا سالم الخالدي",
+        "emailAddress": "sshalkhaldi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شذا سالم الخالدي",
     "meetings": [
       {
         "category": "01",
@@ -95932,7 +99904,20 @@ window.COURSE_DATA = [
     "title": "الدعم التقني",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
+    "seatsAvailable": 6,
+    "faculty": [
+      {
+        "bannerId": "5226",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17298",
+        "displayName": "منى ابراهيم العوض",
+        "emailAddress": "malawadh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "منى ابراهيم العوض",
     "meetings": [
       {
         "category": "01",
@@ -95982,16 +99967,84 @@ window.COURSE_DATA = [
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "17298",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1105",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": "3C-223",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": true
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "17298",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1015",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "17298",
           "creditHourSession": 3.0,
           "endDate": "05/29/2027",
           "endTime": "1105",
           "friday": false,
-          "hoursWeek": 1.66,
+          "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-217",
+          "monday": false,
+          "room": "2C-514",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": true,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "17298",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1110",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "17298",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1200",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": "3C-223",
           "saturday": false,
           "startDate": "01/17/2027",
           "sunday": false,
@@ -96020,249 +100073,17 @@ window.COURSE_DATA = [
           "endDate": "05/29/2027",
           "endTime": "1200",
           "friday": false,
-          "hoursWeek": 1.66,
+          "hoursWeek": 0.83,
           "meetingScheduleType": "01",
           "meetingType": "CLAS",
           "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "3C-223",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479882,
-    "crn": "17412",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1110",
-    "title": "الدعم التقني",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17412",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1000",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17412",
-          "creditHourSession": 0.0,
-          "endDate": "06/10/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
           "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/10/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17412",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17412",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-217",
+          "room": "2C-514",
           "saturday": false,
           "startDate": "01/17/2027",
-          "sunday": false,
+          "sunday": true,
           "term": "144820",
           "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17412",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17412",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "1C-123",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479888,
-    "crn": "17418",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1110",
-    "title": "الدعم التقني",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17418",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17418",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17418",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17418",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "1C-123",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17418",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1000",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17418",
-          "creditHourSession": 0.0,
-          "endDate": "06/10/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/10/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
           "tuesday": false,
           "wednesday": false
         },
@@ -96280,7 +100101,20 @@ window.COURSE_DATA = [
     "title": "الدعم التقني",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
+    "seatsAvailable": 8,
+    "faculty": [
+      {
+        "bannerId": "5227",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17427",
+        "displayName": "سارة ابراهيم العيد",
+        "emailAddress": "sialeid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سارة ابراهيم العيد",
     "meetings": [
       {
         "category": "01",
@@ -96397,6 +100231,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -96581,6 +100417,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5224",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17244",
+        "displayName": "جمانه علي الحميدي",
+        "emailAddress": "jaalhamidi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "جمانه علي الحميدي",
     "meetings": [
       {
         "category": "01",
@@ -96697,6 +100546,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5225",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17290",
+        "displayName": "وعد ناصر المشاري",
+        "emailAddress": "wnalmeshary@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وعد ناصر المشاري",
     "meetings": [
       {
         "category": "01",
@@ -96813,6 +100675,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5224",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17366",
+        "displayName": "جمانه علي الحميدي",
+        "emailAddress": "jaalhamidi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "جمانه علي الحميدي",
     "meetings": [
       {
         "category": "01",
@@ -96929,6 +100804,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5225",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17371",
+        "displayName": "وعد ناصر المشاري",
+        "emailAddress": "wnalmeshary@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وعد ناصر المشاري",
     "meetings": [
       {
         "category": "01",
@@ -97045,6 +100933,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5225",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17257",
+        "displayName": "وعد ناصر المشاري",
+        "emailAddress": "wnalmeshary@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "وعد ناصر المشاري",
     "meetings": [
       {
         "category": "01",
@@ -97161,6 +101062,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -97345,6 +101248,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -97529,6 +101434,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5229",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17360",
+        "displayName": "نهى سهيل قاضي",
+        "emailAddress": "nsqadi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نهى سهيل قاضي",
     "meetings": [
       {
         "category": "01",
@@ -97645,6 +101563,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5229",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17307",
+        "displayName": "نهى سهيل قاضي",
+        "emailAddress": "nsqadi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نهى سهيل قاضي",
     "meetings": [
       {
         "category": "01",
@@ -97761,6 +101692,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5229",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17559",
+        "displayName": "نهى سهيل قاضي",
+        "emailAddress": "nsqadi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نهى سهيل قاضي",
     "meetings": [
       {
         "category": "01",
@@ -97877,6 +101821,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5230",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17417",
+        "displayName": "سمر عبدالله العيسى",
+        "emailAddress": "saalessa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سمر عبدالله العيسى",
     "meetings": [
       {
         "category": "01",
@@ -97993,6 +101950,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5231",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23140",
+        "displayName": "فلوة خالد العنقري",
+        "emailAddress": "fkalanquri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فلوة خالد العنقري",
     "meetings": [
       {
         "category": "01",
@@ -98109,6 +102079,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5230",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17601",
+        "displayName": "سمر عبدالله العيسى",
+        "emailAddress": "saalessa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سمر عبدالله العيسى",
     "meetings": [
       {
         "category": "01",
@@ -98225,6 +102208,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5230",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23143",
+        "displayName": "سمر عبدالله العيسى",
+        "emailAddress": "saalessa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سمر عبدالله العيسى",
     "meetings": [
       {
         "category": "01",
@@ -98331,122 +102327,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2480072,
-    "crn": "17602",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1200",
-    "title": "هندسة تجربة المستخدم",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17602",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17602",
-          "creditHourSession": 0.0,
-          "endDate": "06/09/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/09/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17602",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17602",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17602",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17602",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1C-223",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2480073,
     "crn": "17603",
     "term": "144820",
@@ -98457,6 +102337,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5224",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17603",
+        "displayName": "جمانه علي الحميدي",
+        "emailAddress": "jaalhamidi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "جمانه علي الحميدي",
     "meetings": [
       {
         "category": "01",
@@ -98573,6 +102466,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5234",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23145",
+        "displayName": "ضحى نايف القحطاني",
+        "emailAddress": "dnmalqahtani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ضحى نايف القحطاني",
     "meetings": [
       {
         "category": "01",
@@ -98689,6 +102595,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -98873,6 +102781,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -99057,6 +102967,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5221",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17407",
+        "displayName": "هند محمد الحديثي",
+        "emailAddress": "hmhedaithy@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هند محمد الحديثي",
     "meetings": [
       {
         "category": "01",
@@ -99173,6 +103096,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5221",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17499",
+        "displayName": "هند محمد الحديثي",
+        "emailAddress": "hmhedaithy@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هند محمد الحديثي",
     "meetings": [
       {
         "category": "01",
@@ -99289,6 +103225,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5221",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17288",
+        "displayName": "هند محمد الحديثي",
+        "emailAddress": "hmhedaithy@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "هند محمد الحديثي",
     "meetings": [
       {
         "category": "01",
@@ -99405,6 +103354,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5233",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17498",
+        "displayName": "ريميه منير العتيبي",
+        "emailAddress": "rmalotaibi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ريميه منير العتيبي",
     "meetings": [
       {
         "category": "01",
@@ -99521,6 +103483,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -99637,6 +103601,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -99753,6 +103719,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5232",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17493",
+        "displayName": "شذى مرغني فضل المولى",
+        "emailAddress": "SMAbdelrahman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شذى مرغني فضل المولى",
     "meetings": [
       {
         "category": "01",
@@ -99869,6 +103848,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5235",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23152",
+        "displayName": "فريدة عيد السعد",
+        "emailAddress": "FEOAlSaad@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فريدة عيد السعد",
     "meetings": [
       {
         "category": "01",
@@ -99985,6 +103977,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5236",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17406",
+        "displayName": "نوف محمد الشريف",
+        "emailAddress": "nmalshareef@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نوف محمد الشريف",
     "meetings": [
       {
         "category": "01",
@@ -100101,6 +104106,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5236",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17460",
+        "displayName": "نوف محمد الشريف",
+        "emailAddress": "nmalshareef@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نوف محمد الشريف",
     "meetings": [
       {
         "category": "01",
@@ -100217,6 +104235,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5235",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17388",
+        "displayName": "فريدة عيد السعد",
+        "emailAddress": "FEOAlSaad@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فريدة عيد السعد",
     "meetings": [
       {
         "category": "01",
@@ -100333,6 +104364,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5235",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23154",
+        "displayName": "فريدة عيد السعد",
+        "emailAddress": "FEOAlSaad@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فريدة عيد السعد",
     "meetings": [
       {
         "category": "01",
@@ -100449,6 +104493,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5234",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23156",
+        "displayName": "ضحى نايف القحطاني",
+        "emailAddress": "dnmalqahtani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ضحى نايف القحطاني",
     "meetings": [
       {
         "category": "01",
@@ -100565,6 +104622,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5234",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23158",
+        "displayName": "ضحى نايف القحطاني",
+        "emailAddress": "dnmalqahtani@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ضحى نايف القحطاني",
     "meetings": [
       {
         "category": "01",
@@ -100681,6 +104751,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5228",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23161",
+        "displayName": "شذا سالم الخالدي",
+        "emailAddress": "sshalkhaldi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شذا سالم الخالدي",
     "meetings": [
       {
         "category": "01",
@@ -100787,122 +104870,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2488811,
-    "crn": "23163",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1220",
-    "title": "تصميم وتطبيق قواعد البيانات",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "23163",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "23163",
-          "creditHourSession": 0.0,
-          "endDate": "06/13/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/13/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "23163",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "23163",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-124",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "23163",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "23163",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-223",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2497617,
     "crn": "27030",
     "term": "144820",
@@ -100913,6 +104880,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -101063,6 +105032,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -101213,6 +105184,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5238",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17561",
+        "displayName": "اسماء صالح عبدالله الراجح",
+        "emailAddress": "asalrajeh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اسماء صالح عبدالله الراجح",
     "meetings": [
       {
         "category": "01",
@@ -101329,6 +105313,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5238",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17598",
+        "displayName": "اسماء صالح عبدالله الراجح",
+        "emailAddress": "asalrajeh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اسماء صالح عبدالله الراجح",
     "meetings": [
       {
         "category": "01",
@@ -101445,6 +105442,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5238",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17611",
+        "displayName": "اسماء صالح عبدالله الراجح",
+        "emailAddress": "asalrajeh@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "اسماء صالح عبدالله الراجح",
     "meetings": [
       {
         "category": "01",
@@ -101561,6 +105571,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5232",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23166",
+        "displayName": "شذى مرغني فضل المولى",
+        "emailAddress": "SMAbdelrahman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شذى مرغني فضل المولى",
     "meetings": [
       {
         "category": "01",
@@ -101677,6 +105700,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5232",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "23167",
+        "displayName": "شذى مرغني فضل المولى",
+        "emailAddress": "SMAbdelrahman@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شذى مرغني فضل المولى",
     "meetings": [
       {
         "category": "01",
@@ -101783,238 +105819,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2488814,
-    "crn": "23169",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1321",
-    "title": "إدارة نظم قواعد البيانات",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "23169",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "23169",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3C-423",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "23169",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "23169",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-224",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "23169",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1000",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "23169",
-          "creditHourSession": 0.0,
-          "endDate": "06/09/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/09/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2488815,
-    "crn": "23174",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1321",
-    "title": "إدارة نظم قواعد البيانات",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "23174",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1000",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "23174",
-          "creditHourSession": 0.0,
-          "endDate": "06/09/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/09/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "23174",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "23174",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-214",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "23174",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "23174",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-224",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2497622,
     "crn": "27035",
     "term": "144820",
@@ -102025,6 +105829,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -102141,6 +105947,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5237",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17481",
+        "displayName": "روان محمد بن شيحه",
+        "emailAddress": "rmbinshiha@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "روان محمد بن شيحه",
     "meetings": [
       {
         "category": "01",
@@ -102257,6 +106076,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5237",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17279",
+        "displayName": "روان محمد بن شيحه",
+        "emailAddress": "rmbinshiha@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "روان محمد بن شيحه",
     "meetings": [
       {
         "category": "01",
@@ -102373,6 +106205,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5237",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17293",
+        "displayName": "روان محمد بن شيحه",
+        "emailAddress": "rmbinshiha@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "روان محمد بن شيحه",
     "meetings": [
       {
         "category": "01",
@@ -102489,6 +106334,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5239",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24045",
+        "displayName": "لمياء عبدالعزيز الخريجي",
+        "emailAddress": "LAAlkhariji@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "لمياء عبدالعزيز الخريجي",
     "meetings": [
       {
         "category": "01",
@@ -102605,6 +106463,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5239",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24046",
+        "displayName": "لمياء عبدالعزيز الخريجي",
+        "emailAddress": "LAAlkhariji@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "لمياء عبدالعزيز الخريجي",
     "meetings": [
       {
         "category": "01",
@@ -102721,6 +106592,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5220",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17310",
+        "displayName": "ذهب منصور سليمان البحيري",
+        "emailAddress": "amalbuhairi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ذهب منصور سليمان البحيري",
     "meetings": [
       {
         "category": "01",
@@ -102837,6 +106721,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5220",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17410",
+        "displayName": "ذهب منصور سليمان البحيري",
+        "emailAddress": "amalbuhairi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ذهب منصور سليمان البحيري",
     "meetings": [
       {
         "category": "01",
@@ -102953,6 +106850,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5220",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17247",
+        "displayName": "ذهب منصور سليمان البحيري",
+        "emailAddress": "amalbuhairi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ذهب منصور سليمان البحيري",
     "meetings": [
       {
         "category": "01",
@@ -103059,272 +106969,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2480082,
-    "crn": "17612",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1331",
-    "title": "عمارة وتقنية الأنظمة المتكاملة",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17612",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1300",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17612",
-          "creditHourSession": 0.0,
-          "endDate": "06/10/2027",
-          "endTime": "1500",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/10/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17612",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17612",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-324",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17612",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17612",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3C-524",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17612",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17612",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-324",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2488818,
-    "crn": "24049",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1331",
-    "title": "عمارة وتقنية الأنظمة المتكاملة",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24049",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24049",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-324",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24049",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24049",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 2.5,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-317",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24049",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1300",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24049",
-          "creditHourSession": 0.0,
-          "endDate": "06/10/2027",
-          "endTime": "1500",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/10/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2479929,
     "crn": "17459",
     "term": "144820",
@@ -103335,6 +106979,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5241",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17459",
+        "displayName": "تداني ناصر اليحيى",
+        "emailAddress": "talyahya@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "تداني ناصر اليحيى",
     "meetings": [
       {
         "category": "01",
@@ -103451,6 +107108,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5241",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17383",
+        "displayName": "تداني ناصر اليحيى",
+        "emailAddress": "talyahya@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "تداني ناصر اليحيى",
     "meetings": [
       {
         "category": "01",
@@ -103567,6 +107237,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5240",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17504",
+        "displayName": "غاده محمد الشبانه",
+        "emailAddress": "galshabana@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غاده محمد الشبانه",
     "meetings": [
       {
         "category": "01",
@@ -103683,6 +107366,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5240",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17506",
+        "displayName": "غاده محمد الشبانه",
+        "emailAddress": "galshabana@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غاده محمد الشبانه",
     "meetings": [
       {
         "category": "01",
@@ -103799,6 +107495,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5240",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17258",
+        "displayName": "غاده محمد الشبانه",
+        "emailAddress": "galshabana@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "غاده محمد الشبانه",
     "meetings": [
       {
         "category": "01",
@@ -103915,6 +107624,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5242",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24053",
+        "displayName": "شادن محمد السماعيل",
+        "emailAddress": "smalismail@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شادن محمد السماعيل",
     "meetings": [
       {
         "category": "01",
@@ -104031,6 +107753,19 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5242",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24054",
+        "displayName": "شادن محمد السماعيل",
+        "emailAddress": "smalismail@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شادن محمد السماعيل",
     "meetings": [
       {
         "category": "01",
@@ -104147,6 +107882,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -104297,6 +108034,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5243",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17291",
+        "displayName": "نجلاء عبدالرحمن الموسى",
+        "emailAddress": "namussa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نجلاء عبدالرحمن الموسى",
     "meetings": [
       {
         "category": "01",
@@ -104413,6 +108163,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5243",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17455",
+        "displayName": "نجلاء عبدالرحمن الموسى",
+        "emailAddress": "namussa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نجلاء عبدالرحمن الموسى",
     "meetings": [
       {
         "category": "01",
@@ -104529,6 +108292,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5244",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17385",
+        "displayName": "فاطمة ناصر ابا الخيل",
+        "emailAddress": "fnhkhail@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فاطمة ناصر ابا الخيل",
     "meetings": [
       {
         "category": "01",
@@ -104645,6 +108421,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5244",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17364",
+        "displayName": "فاطمة ناصر ابا الخيل",
+        "emailAddress": "fnhkhail@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فاطمة ناصر ابا الخيل",
     "meetings": [
       {
         "category": "01",
@@ -104761,6 +108550,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5244",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17301",
+        "displayName": "فاطمة ناصر ابا الخيل",
+        "emailAddress": "fnhkhail@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فاطمة ناصر ابا الخيل",
     "meetings": [
       {
         "category": "01",
@@ -104877,6 +108679,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5231",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24057",
+        "displayName": "فلوة خالد العنقري",
+        "emailAddress": "fkalanquri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فلوة خالد العنقري",
     "meetings": [
       {
         "category": "01",
@@ -104993,6 +108808,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5245",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24058",
+        "displayName": "نفلاء صالح الرميان",
+        "emailAddress": "nsalrumayyan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نفلاء صالح الرميان",
     "meetings": [
       {
         "category": "01",
@@ -105109,6 +108937,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5231",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24059",
+        "displayName": "فلوة خالد العنقري",
+        "emailAddress": "fkalanquri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "فلوة خالد العنقري",
     "meetings": [
       {
         "category": "01",
@@ -105225,6 +109066,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5245",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24060",
+        "displayName": "نفلاء صالح الرميان",
+        "emailAddress": "nsalrumayyan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نفلاء صالح الرميان",
     "meetings": [
       {
         "category": "01",
@@ -105341,6 +109195,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -105457,6 +109313,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5243",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17482",
+        "displayName": "نجلاء عبدالرحمن الموسى",
+        "emailAddress": "namussa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نجلاء عبدالرحمن الموسى",
     "meetings": [
       {
         "category": "01",
@@ -105573,6 +109442,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5243",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17435",
+        "displayName": "نجلاء عبدالرحمن الموسى",
+        "emailAddress": "namussa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نجلاء عبدالرحمن الموسى",
     "meetings": [
       {
         "category": "01",
@@ -105689,6 +109571,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5243",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24061",
+        "displayName": "نجلاء عبدالرحمن الموسى",
+        "emailAddress": "namussa@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نجلاء عبدالرحمن الموسى",
     "meetings": [
       {
         "category": "01",
@@ -105805,6 +109700,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5245",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24062",
+        "displayName": "نفلاء صالح الرميان",
+        "emailAddress": "nsalrumayyan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نفلاء صالح الرميان",
     "meetings": [
       {
         "category": "01",
@@ -105911,122 +109819,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2491093,
-    "crn": "24063",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1391",
-    "title": "تطبيقات الهواتف الذكية",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24063",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24063",
-          "creditHourSession": 0.0,
-          "endDate": "06/13/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/13/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24063",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24063",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24063",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24063",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-224",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2479890,
     "crn": "17420",
     "term": "144820",
@@ -106037,6 +109829,19 @@ window.COURSE_DATA = [
     "credits": 1,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5229",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17420",
+        "displayName": "نهى سهيل قاضي",
+        "emailAddress": "nsqadi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نهى سهيل قاضي",
     "meetings": [
       {
         "category": "01",
@@ -106085,6 +109890,19 @@ window.COURSE_DATA = [
     "credits": 1,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5227",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17284",
+        "displayName": "سارة ابراهيم العيد",
+        "emailAddress": "sialeid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سارة ابراهيم العيد",
     "meetings": [
       {
         "category": "01",
@@ -106133,6 +109951,19 @@ window.COURSE_DATA = [
     "credits": 1,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5227",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17487",
+        "displayName": "سارة ابراهيم العيد",
+        "emailAddress": "sialeid@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "سارة ابراهيم العيد",
     "meetings": [
       {
         "category": "01",
@@ -106181,6 +110012,19 @@ window.COURSE_DATA = [
     "credits": 1,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5246",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17241",
+        "displayName": "مها دخيل الله الخثعمي",
+        "emailAddress": "mdkhathami@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "مها دخيل الله الخثعمي",
     "meetings": [
       {
         "category": "01",
@@ -106229,6 +110073,8 @@ window.COURSE_DATA = [
     "credits": 1,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 40,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -106277,6 +110123,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5248",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17453",
+        "displayName": "ريم يحيى ابراهيم عسيري",
+        "emailAddress": "ryassiri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ريم يحيى ابراهيم عسيري",
     "meetings": [
       {
         "category": "01",
@@ -106393,6 +110252,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5248",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17424",
+        "displayName": "ريم يحيى ابراهيم عسيري",
+        "emailAddress": "ryassiri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ريم يحيى ابراهيم عسيري",
     "meetings": [
       {
         "category": "01",
@@ -106509,6 +110381,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5248",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17372",
+        "displayName": "ريم يحيى ابراهيم عسيري",
+        "emailAddress": "ryassiri@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ريم يحيى ابراهيم عسيري",
     "meetings": [
       {
         "category": "01",
@@ -106615,354 +110500,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2491094,
-    "crn": "24064",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1410",
-    "title": "مبادئ الأمن السيبراني",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24064",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24064",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/06/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24064",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24064",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "3C-224",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24064",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24064",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "1C-224",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2491095,
-    "crn": "24065",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1410",
-    "title": "مبادئ الأمن السيبراني",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24065",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24065",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/06/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24065",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24065",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24065",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24065",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-123",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2491096,
-    "crn": "24066",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1410",
-    "title": "مبادئ الأمن السيبراني",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24066",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24066",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/06/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24066",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1325",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24066",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24066",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1420",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24066",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1510",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-124",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2479733,
     "crn": "17263",
     "term": "144820",
@@ -106973,6 +110510,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5247",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17263",
+        "displayName": "رابعه عثمان النشوان",
+        "emailAddress": "ralnashwan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "رابعه عثمان النشوان",
     "meetings": [
       {
         "category": "01",
@@ -107089,6 +110639,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5247",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17614",
+        "displayName": "رابعه عثمان النشوان",
+        "emailAddress": "ralnashwan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "رابعه عثمان النشوان",
     "meetings": [
       {
         "category": "01",
@@ -107205,6 +110768,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5247",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24067",
+        "displayName": "رابعه عثمان النشوان",
+        "emailAddress": "ralnashwan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "رابعه عثمان النشوان",
     "meetings": [
       {
         "category": "01",
@@ -107321,6 +110897,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5249",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17645",
+        "displayName": "ود ماجد بن عتيق",
+        "emailAddress": "wmateeq@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ود ماجد بن عتيق",
     "meetings": [
       {
         "category": "01",
@@ -107437,6 +111026,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5249",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24068",
+        "displayName": "ود ماجد بن عتيق",
+        "emailAddress": "wmateeq@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ود ماجد بن عتيق",
     "meetings": [
       {
         "category": "01",
@@ -107553,6 +111155,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5249",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24069",
+        "displayName": "ود ماجد بن عتيق",
+        "emailAddress": "wmateeq@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "ود ماجد بن عتيق",
     "meetings": [
       {
         "category": "01",
@@ -107669,6 +111284,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5250",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17536",
+        "displayName": "نهى عبدالمحسن المقرن",
+        "emailAddress": "namoqren@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نهى عبدالمحسن المقرن",
     "meetings": [
       {
         "category": "01",
@@ -107785,6 +111413,29 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5229",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17433",
+        "displayName": "نهى سهيل قاضي",
+        "emailAddress": "nsqadi@imamu.edu.sa",
+        "primaryIndicator": false,
+        "term": "144820"
+      },
+      {
+        "bannerId": "5250",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17433",
+        "displayName": "نهى عبدالمحسن المقرن",
+        "emailAddress": "namoqren@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نهى سهيل قاضي، نهى عبدالمحسن المقرن",
     "meetings": [
       {
         "category": "01",
@@ -107891,238 +111542,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2491100,
-    "crn": "24070",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1441",
-    "title": "انترنت الأشياء",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24070",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24070",
-          "creditHourSession": 0.0,
-          "endDate": "06/10/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/10/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24070",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24070",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24070",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24070",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3C-124",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2491101,
-    "crn": "24071",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1441",
-    "title": "انترنت الأشياء",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24071",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24071",
-          "creditHourSession": 0.0,
-          "endDate": "06/10/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/10/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24071",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24071",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24071",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24071",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3C-124",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2491102,
     "crn": "24072",
     "term": "144820",
@@ -108133,6 +111552,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [
+      {
+        "bannerId": "5250",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "24072",
+        "displayName": "نهى عبدالمحسن المقرن",
+        "emailAddress": "namoqren@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "نهى عبدالمحسن المقرن",
     "meetings": [
       {
         "category": "01",
@@ -108239,122 +111671,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2491103,
-    "crn": "24073",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1441",
-    "title": "انترنت الأشياء",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24073",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24073",
-          "creditHourSession": 0.0,
-          "endDate": "06/10/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/10/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24073",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24073",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24073",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24073",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "3C-123",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2480086,
     "crn": "17616",
     "term": "144820",
@@ -108365,6 +111681,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -108481,6 +111799,8 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 15,
+    "faculty": [],
+    "instructor": "",
     "meetings": [
       {
         "category": "01",
@@ -108587,3310 +111907,6 @@ window.COURSE_DATA = [
     ]
   },
   {
-    "id": 2491106,
-    "crn": "24077",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1442",
-    "title": "مقدمة في التحويل والتوجيه",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24077",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24077",
-          "creditHourSession": 0.0,
-          "endDate": "06/16/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/16/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24077",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1015",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24077",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24077",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "1110",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24077",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1200",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "3C-223",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2491147,
-    "crn": "24079",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1442",
-    "title": "مقدمة في التحويل والتوجيه",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 15,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24079",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0730",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24079",
-          "creditHourSession": 0.0,
-          "endDate": "06/16/2027",
-          "endTime": "0930",
-          "friday": false,
-          "hoursWeek": 2.0,
-          "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "06/16/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": true
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24079",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0825",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24079",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "2C-518",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "24079",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": "0920",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "24079",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1010",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": "1C-124",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": true,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479695,
-    "crn": "17225",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17225",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17225",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479801,
-    "crn": "17331",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17331",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17331",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479723,
-    "crn": "17253",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17253",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17253",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479884,
-    "crn": "17414",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17414",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17414",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479908,
-    "crn": "17438",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17438",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17438",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479736,
-    "crn": "17266",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17266",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17266",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479816,
-    "crn": "17346",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17346",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17346",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479904,
-    "crn": "17434",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17434",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17434",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479955,
-    "crn": "17485",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17485",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17485",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479823,
-    "crn": "17353",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17353",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17353",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479916,
-    "crn": "17446",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17446",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17446",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479718,
-    "crn": "17248",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17248",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17248",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480021,
-    "crn": "17551",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17551",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17551",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479788,
-    "crn": "17318",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17318",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17318",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479705,
-    "crn": "17235",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17235",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17235",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479943,
-    "crn": "17473",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17473",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17473",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479913,
-    "crn": "17443",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17443",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17443",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 3.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480095,
-    "crn": "17625",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17625",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17625",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480096,
-    "crn": "17626",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17626",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17626",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480097,
-    "crn": "17627",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17627",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17627",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480098,
-    "crn": "17628",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17628",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17628",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480099,
-    "crn": "17629",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17629",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17629",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480100,
-    "crn": "17630",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17630",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17630",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480101,
-    "crn": "17631",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17631",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17631",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480102,
-    "crn": "17632",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17632",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17632",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480103,
-    "crn": "17633",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17633",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17633",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480104,
-    "crn": "17634",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17634",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17634",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480105,
-    "crn": "17635",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17635",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17635",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480106,
-    "crn": "17636",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17636",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17636",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480107,
-    "crn": "17637",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17637",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17637",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480157,
-    "crn": "17687",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17687",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17687",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480158,
-    "crn": "17688",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1492",
-    "title": "مشروع تخرج 1",
-    "credits": 3,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 4,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17688",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17688",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479869,
-    "crn": "17399",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17399",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17399",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479962,
-    "crn": "17492",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17492",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17492",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479970,
-    "crn": "17500",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17500",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17500",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479956,
-    "crn": "17486",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17486",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17486",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479944,
-    "crn": "17474",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17474",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17474",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479984,
-    "crn": "17514",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17514",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17514",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479886,
-    "crn": "17416",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17416",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17416",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480033,
-    "crn": "17563",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17563",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17563",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479931,
-    "crn": "17461",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17461",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17461",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479725,
-    "crn": "17255",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17255",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17255",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479874,
-    "crn": "17404",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17404",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17404",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479849,
-    "crn": "17379",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17379",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17379",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2479921,
-    "crn": "17451",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17451",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17451",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 4.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480116,
-    "crn": "17646",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17646",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17646",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480117,
-    "crn": "17647",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17647",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17647",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2480118,
-    "crn": "17648",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17648",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17648",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498428,
-    "crn": "27266",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27266",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27266",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498429,
-    "crn": "27267",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27267",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27267",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498448,
-    "crn": "27268",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27268",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27268",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498468,
-    "crn": "27269",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27269",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27269",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498469,
-    "crn": "27270",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27270",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27270",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498488,
-    "crn": "27271",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27271",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27271",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498489,
-    "crn": "27272",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27272",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27272",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498508,
-    "crn": "27273",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27273",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27273",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498509,
-    "crn": "27274",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27274",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27274",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498528,
-    "crn": "27275",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27275",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27275",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498529,
-    "crn": "27276",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27276",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27276",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498530,
-    "crn": "27277",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27277",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27277",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498548,
-    "crn": "27278",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27278",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27278",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498549,
-    "crn": "27279",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27279",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27279",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498568,
-    "crn": "27280",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27280",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27280",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
-    "id": 2498569,
-    "crn": "27281",
-    "term": "144820",
-    "termDesc": "الفصل الدراسي الثاني 1448",
-    "subject": "تقنية المعلومات",
-    "courseNumber": "1493",
-    "title": "مشروع تخرج 2",
-    "credits": 4,
-    "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 3,
-    "meetings": [
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "27281",
-        "faculty": [],
-        "meetingTime": {
-          "beginTime": null,
-          "building": null,
-          "buildingDescription": null,
-          "campus": null,
-          "campusDescription": null,
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "27281",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": null,
-          "friday": false,
-          "hoursWeek": 0.0,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      }
-    ]
-  },
-  {
     "id": 2480161,
     "crn": "17691",
     "term": "144820",
@@ -111901,6 +111917,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 8,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -111914,6 +111932,8 @@ window.COURSE_DATA = [
     "credits": 4,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 8,
+    "faculty": [],
+    "instructor": "",
     "meetings": []
   },
   {
@@ -111927,6 +111947,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "5247",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17432",
+        "displayName": "رابعه عثمان النشوان",
+        "emailAddress": "ralnashwan@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "رابعه عثمان النشوان",
     "meetings": [
       {
         "category": "01",
@@ -112043,6 +112076,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "5241",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17294",
+        "displayName": "تداني ناصر اليحيى",
+        "emailAddress": "talyahya@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "تداني ناصر اليحيى",
     "meetings": [
       {
         "category": "01",
@@ -112159,6 +112205,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "5228",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17272",
+        "displayName": "شذا سالم الخالدي",
+        "emailAddress": "sshalkhaldi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "شذا سالم الخالدي",
     "meetings": [
       {
         "category": "01",
@@ -112275,6 +112334,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "5251",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17250",
+        "displayName": "امل ابراهيم العمران",
+        "emailAddress": "aalomran@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "امل ابراهيم العمران",
     "meetings": [
       {
         "category": "01",
@@ -112391,6 +112463,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "5217",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17543",
+        "displayName": "علياء محمد السليمي",
+        "emailAddress": "amalsulaimi@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "علياء محمد السليمي",
     "meetings": [
       {
         "category": "01",
@@ -112507,6 +112592,19 @@ window.COURSE_DATA = [
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
     "seatsAvailable": 20,
+    "faculty": [
+      {
+        "bannerId": "5219",
+        "category": null,
+        "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
+        "courseReferenceNumber": "17528",
+        "displayName": "امل سالم السالم",
+        "emailAddress": "aalsalem@imamu.edu.sa",
+        "primaryIndicator": true,
+        "term": "144820"
+      }
+    ],
+    "instructor": "امل سالم السالم",
     "meetings": [
       {
         "category": "01",
