@@ -1,3 +1,4 @@
+
 import json
 import time
 import requests
@@ -34,18 +35,19 @@ for subject, subject_name in subjects.items():
 
         try:
             with requests.Session() as session:
+
                 retry = Retry(
-                      total=2,
-                      connect=2,
-                      read=0,
-                     backoff_factor=5,
-                     allowed_methods=["GET"]
-               )
+                    total=2,
+                    connect=2,
+                    read=0,
+                    backoff_factor=5,
+                    allowed_methods=["GET"]
+                )
 
-               adapter = HTTPAdapter(max_retries=retry)
-               session.mount("https://", adapter)
+                adapter = HTTPAdapter(max_retries=retry)
+                session.mount("https://", adapter)
 
-             session.headers.update({
+                session.headers.update({
                     "User-Agent": "Mozilla/5.0",
                     "Accept": "application/json, text/javascript, */*; q=0.01",
                     "X-Requested-With": "XMLHttpRequest",
@@ -56,6 +58,7 @@ for subject, subject_name in subjects.items():
                     f"{BASE_URL}/classSearch/classSearch",
                     timeout=30
                 )
+
                 response.raise_for_status()
 
                 response = session.post(
@@ -69,6 +72,7 @@ for subject, subject_name in subjects.items():
                     },
                     timeout=30
                 )
+
                 response.raise_for_status()
 
                 params = {
@@ -111,6 +115,7 @@ for subject, subject_name in subjects.items():
                     for item in rows:
 
                         actual_subject = item.get("subject")
+
                         actual_campus = item.get(
                             "campusDescription", ""
                         )
@@ -139,34 +144,43 @@ for subject, subject_name in subjects.items():
                             "crn": crn,
                             "term": item.get("term"),
                             "termDesc": item.get("termDesc"),
+
                             "subject": item.get(
                                 "subjectDescription"
                             ),
+
                             "courseNumber": item.get(
                                 "courseNumber"
                             ),
+
                             "title": item.get("courseTitle"),
+
                             "credits": (
                                 item["creditHours"]
                                 if item.get("creditHours")
                                 is not None
                                 else item.get("creditHourLow", 0)
                             ),
+
                             "campus": actual_campus,
+
                             "seatsAvailable": item.get(
                                 "seatsAvailable", 0
                             ),
-                           "faculty": item.get("faculty") or [],
 
-"instructor": "، ".join(dict.fromkeys(
-    f["displayName"]
-    for f in (item.get("faculty") or [])
-    if f.get("displayName")
-)),
+                            "faculty": item.get("faculty") or [],
 
-"meetings": item.get(
-    "meetingsFaculty", []
-)
+                            "instructor": "، ".join(
+                                dict.fromkeys(
+                                    f["displayName"]
+                                    for f in (item.get("faculty") or [])
+                                    if f.get("displayName")
+                                )
+                            ),
+
+                            "meetings": item.get(
+                                "meetingsFaculty", []
+                            )
                         }
 
                     print(
@@ -226,6 +240,7 @@ formatted_courses = list(unique_courses.values())
 if not formatted_courses:
     raise SystemExit("No courses found. Files not changed.")
 
+
 data_folder = (
     Path(__file__).resolve().parent.parent / "data"
 )
@@ -235,7 +250,9 @@ data_folder.mkdir(parents=True, exist_ok=True)
 json_file = data_folder / "course.json"
 js_file = data_folder / "course-data.js"
 
+
 with open(json_file, "w", encoding="utf-8") as f:
+
     json.dump(
         formatted_courses,
         f,
@@ -243,15 +260,20 @@ with open(json_file, "w", encoding="utf-8") as f:
         indent=2
     )
 
+
 with open(js_file, "w", encoding="utf-8") as f:
+
     f.write("window.COURSE_DATA = ")
+
     json.dump(
         formatted_courses,
         f,
         ensure_ascii=False,
         indent=2
     )
+
     f.write(";")
+
 
 print("\n========== RESULTS ==========")
 
