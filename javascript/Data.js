@@ -10,7 +10,6 @@ const CourseDataStore = (() => {
         "السبت": 6, "saturday": 6, "sat": 6, "s": 6
     };
 
-    let cachedCourses = null;
 
     function parseTime(rawTime) {
 
@@ -214,6 +213,11 @@ const CourseDataStore = (() => {
 
             instructor: String(item.instructor || ""),
 
+            section: String(item.section || ""),
+
+            maxEnrollment:
+                item.maxEnrollment == null ? null : Number(item.maxEnrollment),
+
             seatsAvailable:
                 seats == null || seats === "" ||
                 !Number.isFinite(Number(seats))
@@ -234,46 +238,113 @@ const CourseDataStore = (() => {
         };
     }
 
-    async function loadCourses() {
+    // =====================================
+    // التحميل حسب المادة
+    // data/index.json       قائمة المواد
+    // data/crn-index.json   رقم مرجعي -> ملف المادة
+    // data/subjects/*.json  شعب كل مادة
+    // =====================================
 
-        if (cachedCourses) return cachedCourses;
+    let indexPromise = null;
+    let crnIndexPromise = null;
+    const subjectPromises = new Map();
+    const loadedByCrn = new Map();
 
-        // البيانات المضمّنة (data/course-data.js) تعمل بفتح الملف مباشرة بدون خادم
-        let json = window.COURSE_DATA;
-        if (!json) {
-            const response = await fetch("data/course.json", { cache: "no-store" });
-            if (!response.ok) throw new Error(`تعذر تحميل بيانات المقررات: ${response.status}`);
-            json = await response.json();
+    async function fetchJson(url) {
+        const response = await fetch(url, { cache: "no-cache" });
+        if (!response.ok) {
+            throw new Error(`تعذر تحميل ${url}: ${response.status}`);
         }
+        return response.json();
+    }
 
-        const list = Array.isArray(json)
-            ? json
-            : Array.isArray(json.data)
-                ? json.data
-                : Array.isArray(json.courses)
-                    ? json.courses
-                    : [];
+    function loadIndex() {
+        if (!indexPromise) {
+            indexPromise = fetchJson("data/index.json").catch(error => {
+                indexPromise = null;
+                throw error;
+            });
+        }
+        return indexPromise;
+    }
 
-        cachedCourses = list
-            .map(normalizeCourse)
-            .filter(course => course.crn.length > 0);
+    function loadCrnIndex() {
+        if (!crnIndexPromise) {
+            crnIndexPromise = fetchJson("data/crn-index.json").catch(error => {
+                crnIndexPromise = null;
+                throw error;
+            });
+        }
+        return crnIndexPromise;
+    }
 
-        return cachedCourses;
+    function loadSubjectFile(file) {
+        if (!subjectPromises.has(file)) {
+            const promise = fetchJson(`data/subjects/${file}.json`)
+                .then(list => {
+                    const courses = list
+                        .map(normalizeCourse)
+                        .filter(course => course.crn.length > 0);
+                    courses.forEach(course => loadedByCrn.set(course.crn, course));
+                    return courses;
+                })
+                .catch(error => {
+                    subjectPromises.delete(file);
+                    throw error;
+                });
+            subjectPromises.set(file, promise);
+        }
+        return subjectPromises.get(file);
+    }
+
+    // تحميل مادة باسمها (مثل "علوم الحاسب")
+    async function loadSubjectByName(name) {
+        const index = await loadIndex();
+        const files = index.subjects
+            .filter(s => s.name === name)
+            .map(s => s.file);
+        const lists = await Promise.all(files.map(loadSubjectFile));
+        return lists.flat();
+    }
+
+    // يتأكد إن المواد اللي فيها هذي الأرقام المرجعية محمّلة
+    async function ensureCrns(crns) {
+        const wanted = [...new Set(
+            (crns || []).map(c => String(c || "").trim()).filter(Boolean)
+        )].filter(crn => !loadedByCrn.has(crn));
+
+        if (!wanted.length) return;
+
+        const crnIndex = await loadCrnIndex();
+        const files = new Set(
+            wanted.map(crn => crnIndex[crn]).filter(Boolean)
+        );
+        await Promise.all([...files].map(loadSubjectFile));
+    }
+
+    // كل الشعب المحمّلة حتى الآن
+    function loadedCourses() {
+        return [...loadedByCrn.values()];
+    }
+
+    async function loadCourses() {
+        await Promise.all([loadIndex(), loadCrnIndex()]);
+        return loadedCourses();
     }
 
     async function findCourseByCrn(crn) {
-
         const cleanCrn = String(crn || "").trim();
-
         if (!cleanCrn) return null;
-
-        const courses = await loadCourses();
-
-        return courses.find(c => c.crn === cleanCrn) || null;
+        await ensureCrns([cleanCrn]);
+        return loadedByCrn.get(cleanCrn) || null;
     }
 
     return {
+        loadIndex,
         loadCourses,
+        loadSubjectByName,
+        ensureCrns,
+        loadedCourses,
         findCourseByCrn
     };
 

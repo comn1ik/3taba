@@ -1,292 +1,324 @@
+"""
+سحب كل الشعب من تصفح الشعب (Banner 9) لجامعة الإمام.
+
+الناتج:
+  data/index.json              قائمة المواد والفروع ووقت آخر تحديث
+  data/crn-index.json          كل رقم مرجعي -> ملف المادة اللي فيه
+  data/subjects/<ملف>.json     شعب كل مادة لحالها (عشان الموقع ما يحمّل كل الجامعة مرة وحدة)
+
+إذا فشلت مادة، يبقى ملفها القديم كما هو ولا تنحذف شعبها.
+"""
 
 import json
+import os
+import sys
 import time
-import requests
+from datetime import datetime, timezone
 from pathlib import Path
-from collections import Counter
+
+import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-BASE_URL = (
-    "https://bstureg.imamu.edu.sa/"
-    "StudentRegistrationSsb/ssb"
-)
-
-TERM = "144820"
-
-subjects = {
-    "عال": "علوم الحاسب",
-    "نال": "نظم المعلومات",
-    "تال": "تقنية المعلومات"
-}
-
-campuses = {
-    "001": "طلاب",
-    "003": "طالبات"
-}
-
-all_courses = []
-failed_groups = []
-
-for subject, subject_name in subjects.items():
-    for campus, campus_name in campuses.items():
-
-        print(f"\nSearching: {subject_name} - {campus_name}")
-
-        try:
-            with requests.Session() as session:
-
-                retry = Retry(
-                    total=2,
-                    connect=2,
-                    read=0,
-                    backoff_factor=5,
-                    allowed_methods=["GET"]
-                )
-
-                adapter = HTTPAdapter(max_retries=retry)
-                session.mount("https://", adapter)
-
-                session.headers.update({
-                    "User-Agent": "Mozilla/5.0",
-                    "Accept": "application/json, text/javascript, */*; q=0.01",
-                    "X-Requested-With": "XMLHttpRequest",
-                    "Referer": f"{BASE_URL}/classSearch/classSearch"
-                })
-
-                response = session.get(
-                    f"{BASE_URL}/classSearch/classSearch",
-                    timeout=30
-                )
-
-                response.raise_for_status()
-
-                response = session.post(
-                    f"{BASE_URL}/term/search?mode=search",
-                    data={
-                        "term": TERM,
-                        "studyPath": "",
-                        "studyPathText": "",
-                        "startDatepicker": "",
-                        "endDatepicker": ""
-                    },
-                    timeout=30
-                )
-
-                response.raise_for_status()
-
-                params = {
-                    "txt_subject": subject,
-                    "txt_campus": campus,
-                    "txt_term": TERM,
-                    "startDatepicker": "",
-                    "endDatepicker": "",
-                    "pageOffset": 0,
-                    "pageMaxSize": 10,
-                    "sortColumn": "subjectDescription",
-                    "sortDirection": "asc"
-                }
-
-                group_courses = {}
-
-                while True:
-
-                    response = session.get(
-                        f"{BASE_URL}/searchResults/searchResults",
-                        params=params,
-                        timeout=30
-                    )
-
-                    response.raise_for_status()
-
-                    result = response.json()
-
-                    if not result.get("success"):
-                        raise ValueError("Search failed")
-
-                    rows = result.get("data") or []
-                    total = int(result["totalCount"])
-
-                    if not rows:
-                        break
-
-                    previous_count = len(group_courses)
-
-                    for item in rows:
-
-                        actual_subject = item.get("subject")
-
-                        actual_campus = item.get(
-                            "campusDescription", ""
-                        )
-
-                        if actual_subject != subject:
-                            raise ValueError(
-                                "Wrong subject returned"
-                            )
-
-                        if campus_name not in actual_campus:
-                            raise ValueError(
-                                "Wrong campus returned"
-                            )
-
-                        if item.get("term") != TERM:
-                            raise ValueError(
-                                "Wrong term returned"
-                            )
-
-                        crn = str(
-                            item["courseReferenceNumber"]
-                        )
-
-                        group_courses[crn] = {
-                            "id": item.get("id"),
-                            "crn": crn,
-                            "term": item.get("term"),
-                            "termDesc": item.get("termDesc"),
-
-                            "subject": item.get(
-                                "subjectDescription"
-                            ),
-
-                            "courseNumber": item.get(
-                                "courseNumber"
-                            ),
-
-                            "title": item.get("courseTitle"),
-
-                            "credits": (
-                                item["creditHours"]
-                                if item.get("creditHours")
-                                is not None
-                                else item.get("creditHourLow", 0)
-                            ),
-
-                            "campus": actual_campus,
-
-                            "seatsAvailable": item.get(
-                                "seatsAvailable", 0
-                            ),
-
-                            "faculty": item.get("faculty") or [],
-
-                            "instructor": "، ".join(
-                                dict.fromkeys(
-                                    f["displayName"]
-                                    for f in (item.get("faculty") or [])
-                                    if f.get("displayName")
-                                )
-                            ),
-
-                            "meetings": item.get(
-                                "meetingsFaculty", []
-                            )
-                        }
-
-                    print(
-                        f"Fetched {len(group_courses)} / {total}",
-                        flush=True
-                    )
-
-                    if len(group_courses) >= total:
-                        break
-
-                    if len(group_courses) == previous_count:
-                        raise ValueError("Repeated results")
-
-                    params["pageOffset"] += len(rows)
-
-                    time.sleep(1)
-
-                if len(group_courses) != total:
-                    raise ValueError("Incomplete results")
-
-                all_courses.extend(group_courses.values())
-
-                print(
-                    f"SUCCESS: {len(group_courses)} sections"
-                )
-
-        except Exception as error:
-
-            failed_groups.append(
-                f"{subject_name} - {campus_name}"
-            )
-
-            print(f"ERROR: {error}")
-
-        time.sleep(2)
-
-
-if failed_groups:
-
-    print("\nFailed groups:")
-
-    for group in failed_groups:
-        print(group)
-
-    print("Old data files were NOT changed.")
-
-    raise SystemExit(1)
-
-
-unique_courses = {
-    (course["term"], course["crn"]): course
-    for course in all_courses
-}
-
-formatted_courses = list(unique_courses.values())
-
-if not formatted_courses:
-    raise SystemExit("No courses found. Files not changed.")
-
-
-data_folder = (
-    Path(__file__).resolve().parent.parent / "data"
-)
-
-data_folder.mkdir(parents=True, exist_ok=True)
-
-json_file = data_folder / "course.json"
-js_file = data_folder / "course-data.js"
-
-
-with open(json_file, "w", encoding="utf-8") as f:
-
-    json.dump(
-        formatted_courses,
-        f,
-        ensure_ascii=False,
-        indent=2
-    )
-
-
-with open(js_file, "w", encoding="utf-8") as f:
-
-    f.write("window.COURSE_DATA = ")
-
-    json.dump(
-        formatted_courses,
-        f,
-        ensure_ascii=False,
-        indent=2
-    )
-
-    f.write(";")
-
-
-print("\n========== RESULTS ==========")
-
-counts = Counter(
-    (c["subject"], c["campus"])
-    for c in formatted_courses
-)
-
-for group, count in counts.items():
-    print(group, count)
-
-print(f"\nTotal sections: {len(formatted_courses)}")
-
-print("course.json updated")
-print("course-data.js updated")
-print("DONE")
+BASE_URL = os.environ.get(
+    "BANNER_URL",
+    "https://bstureg.imamu.edu.sa/StudentRegistrationSsb/ssb",
+).rstrip("/")
+
+# غيّره كل فصل، أو مرّره من GitHub Actions كمتغير TERM
+TERM = os.environ.get("TERM_CODE", "144820")
+
+PAGE_SIZE = 500          # Banner يقبل حتى 500 غالباً، والكود يتعامل لو رجّع أقل
+DELAY = float(os.environ.get("DELAY", "0.7"))  # ثواني بين الطلبات، لا تقللها كثير
+MAX_FAIL_RATIO = 0.3     # لو فشل أكثر من 30% من المواد، لا نغيّر أي ملف
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+SUBJECTS_DIR = DATA / "subjects"
+
+DAYS = ["sunday", "monday", "tuesday", "wednesday",
+        "thursday", "friday", "saturday"]
+
+
+# ---------------------------------------------------------------------------
+# الجلسة
+# ---------------------------------------------------------------------------
+
+def new_session():
+    s = requests.Session()
+    retry = Retry(total=3, backoff_factor=3,
+                  status_forcelist=[429, 500, 502, 503, 504],
+                  allowed_methods=["GET", "POST"])
+    s.mount("https://", HTTPAdapter(max_retries=retry))
+    s.mount("http://", HTTPAdapter(max_retries=retry))
+    s.headers.update({
+        "User-Agent": "Mozilla/5.0 (3taba course sync)",
+        "Accept": "application/json, text/javascript, */*; q=0.01",
+        "X-Requested-With": "XMLHttpRequest",
+        "Referer": f"{BASE_URL}/classSearch/classSearch",
+    })
+    # هذي الخطوتين لازمة عشان Banner يربط الجلسة بالفصل
+    s.get(f"{BASE_URL}/classSearch/classSearch", timeout=30).raise_for_status()
+    s.post(f"{BASE_URL}/term/search?mode=search",
+           data={"term": TERM, "studyPath": "", "studyPathText": "",
+                 "startDatepicker": "", "endDatepicker": ""},
+           timeout=30).raise_for_status()
+    return s
+
+
+def get_list(session, endpoint):
+    """قوائم Banner الجاهزة (get_subject, get_campus) مع التصفح بين الصفحات."""
+    items, offset = [], 1
+    while True:
+        r = session.get(f"{BASE_URL}/classSearch/{endpoint}",
+                        params={"searchTerm": "", "term": TERM,
+                                "offset": offset, "max": 500},
+                        timeout=30)
+        r.raise_for_status()
+        page = r.json() or []
+        items.extend(page)
+        if len(page) < 500:
+            return items
+        offset += 1
+        time.sleep(DELAY)
+
+
+# ---------------------------------------------------------------------------
+# تنظيف بيانات الشعبة (نحذف الحقول اللي ما نحتاجها عشان الملفات تصغر)
+# ---------------------------------------------------------------------------
+
+def slim_meeting(m):
+    mt = m.get("meetingTime") or {}
+    out = {
+        "beginTime": mt.get("beginTime"),
+        "endTime": mt.get("endTime"),
+        "meetingType": mt.get("meetingType"),
+        "meetingTypeDescription": mt.get("meetingTypeDescription"),
+        "building": mt.get("building"),
+        "buildingDescription": mt.get("buildingDescription"),
+        "room": mt.get("room"),
+        "startDate": mt.get("startDate"),
+        "endDate": mt.get("endDate"),
+    }
+    for d in DAYS:
+        if mt.get(d):
+            out[d] = True
+    return {"meetingTime": {k: v for k, v in out.items() if v not in (None, "")}}
+
+
+def slim_section(item):
+    faculty = item.get("faculty") or []
+    names = list(dict.fromkeys(
+        f["displayName"] for f in faculty if f.get("displayName")))
+    credits = item.get("creditHours")
+    if credits is None:
+        credits = item.get("creditHourLow", 0)
+    return {
+        "crn": str(item["courseReferenceNumber"]),
+        "term": item.get("term"),
+        "subjectCode": item.get("subject"),
+        "subject": item.get("subjectDescription"),
+        "courseNumber": item.get("courseNumber"),
+        "section": item.get("sequenceNumber"),
+        "title": item.get("courseTitle"),
+        "credits": credits,
+        "scheduleType": item.get("scheduleTypeDescription"),
+        "campus": item.get("campusDescription", ""),
+        "seatsAvailable": item.get("seatsAvailable"),
+        "maxEnrollment": item.get("maximumEnrollment"),
+        "enrollment": item.get("enrollment"),
+        "waitAvailable": item.get("waitAvailable"),
+        "waitCount": item.get("waitCount"),
+        "open": item.get("openSection"),
+        "instructor": "، ".join(names),
+        "meetings": [slim_meeting(m) for m in (item.get("meetingsFaculty") or [])],
+    }
+
+
+# ---------------------------------------------------------------------------
+# سحب مادة وحدة كاملة
+# ---------------------------------------------------------------------------
+
+def fetch_subject(session, code):
+    # لازم نصفّر نموذج البحث قبل كل بحث جديد، وإلا Banner يرجّع نتائج البحث السابق
+    session.post(f"{BASE_URL}/classSearch/resetDataForm", timeout=30)
+
+    params = {
+        "txt_subject": code, "txt_term": TERM,
+        "startDatepicker": "", "endDatepicker": "",
+        "pageOffset": 0, "pageMaxSize": PAGE_SIZE,
+        "sortColumn": "subjectDescription", "sortDirection": "asc",
+    }
+    sections, total = {}, None
+
+    while True:
+        r = session.get(f"{BASE_URL}/searchResults/searchResults",
+                        params=params, timeout=60)
+        r.raise_for_status()
+        result = r.json()
+        if not result.get("success"):
+            raise ValueError("Banner رجّع success=false")
+
+        total = int(result.get("totalCount") or 0)
+        rows = result.get("data") or []
+        before = len(sections)
+
+        for item in rows:
+            if item.get("subject") != code:
+                raise ValueError(f"رجعت مادة غلط: {item.get('subject')}")
+            if item.get("term") != TERM:
+                raise ValueError(f"رجع فصل غلط: {item.get('term')}")
+            sec = slim_section(item)
+            sections[sec["crn"]] = sec
+
+        if not rows or len(sections) >= total:
+            break
+        if len(sections) == before:
+            raise ValueError("نتائج مكررة، التصفح علق")
+
+        params["pageOffset"] += len(rows)
+        time.sleep(DELAY)
+
+    if len(sections) != total:
+        raise ValueError(f"ناقص: {len(sections)} من {total}")
+
+    return list(sections.values())
+
+
+# ---------------------------------------------------------------------------
+# الملفات
+# ---------------------------------------------------------------------------
+
+def file_id(code):
+    # رموز المواد عربية (عال، نال...)، نحولها لاسم ملف إنجليزي ثابت
+    return code.encode("utf-8").hex()
+
+
+def read_json(path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def write_json(path, data):
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")),
+                   encoding="utf-8")
+    tmp.replace(path)
+
+
+def term_description(session):
+    try:
+        r = session.get(f"{BASE_URL}/classSearch/getTerms",
+                        params={"searchTerm": "", "offset": 1, "max": 20},
+                        timeout=30)
+        for t in r.json() or []:
+            if t.get("code") == TERM:
+                return t.get("description")
+    except Exception:
+        pass
+    return None
+
+
+def main():
+    session = new_session()
+
+    subjects = get_list(session, "get_subject")
+    print(f"عدد المواد في الفصل {TERM}: {len(subjects)}", flush=True)
+    if not subjects:
+        sys.exit("ما رجعت أي مادة. الملفات ما تغيرت.")
+
+    old_index = read_json(DATA / "index.json", {})
+    old_crns = read_json(DATA / "crn-index.json", {})
+    old_subjects = {s["code"]: s for s in old_index.get("subjects", [])
+                    if old_index.get("term") == TERM}
+
+    results, failed = {}, []
+
+    for i, subj in enumerate(subjects, 1):
+        code, name = subj["code"], subj.get("description", subj["code"])
+        for attempt in (1, 2):
+            try:
+                results[code] = fetch_subject(session, code)
+                print(f"[{i}/{len(subjects)}] {name}: {len(results[code])} شعبة",
+                      flush=True)
+                break
+            except Exception as e:
+                print(f"[{i}/{len(subjects)}] {name}: خطأ ({e})", flush=True)
+                if attempt == 1:
+                    time.sleep(10)
+                    try:
+                        session = new_session()   # الجلسة ممكن انتهت
+                    except Exception as e2:
+                        print(f"  فشل فتح جلسة جديدة: {e2}", flush=True)
+                else:
+                    failed.append(code)
+        time.sleep(DELAY)
+
+    if len(failed) > len(subjects) * MAX_FAIL_RATIO:
+        print(f"فشلت {len(failed)} مادة من {len(subjects)}. ما غيرت أي ملف.")
+        sys.exit(1)
+
+    SUBJECTS_DIR.mkdir(parents=True, exist_ok=True)
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+    index_subjects, crn_index, campuses = [], {}, set()
+    term_desc = term_description(session)
+
+    for subj in subjects:
+        code, name = subj["code"], subj.get("description", subj["code"])
+        fid = file_id(code)
+
+        if code in results:
+            sections = results[code]
+            if not sections:
+                continue                     # مادة ما لها شعب هالفصل
+            write_json(SUBJECTS_DIR / f"{fid}.json", sections)
+            updated = now
+            if sections[0].get("subject"):
+                name = sections[0]["subject"]
+        else:
+            # فشلت: نخلي الملف القديم وأرقامه المرجعية
+            old = old_subjects.get(code)
+            if not old:
+                continue
+            sections = read_json(SUBJECTS_DIR / f"{fid}.json", [])
+            updated = old.get("updatedAt")
+
+        for s in sections:
+            crn_index[s["crn"]] = fid
+            if s.get("campus"):
+                campuses.add(s["campus"])
+
+        index_subjects.append({
+            "code": code, "name": name, "file": fid,
+            "count": len(sections), "updatedAt": updated,
+            "stale": code not in results,
+        })
+
+    # نحذف ملفات المواد اللي ما عادت موجودة
+    keep = {s["file"] for s in index_subjects}
+    for f in SUBJECTS_DIR.glob("*.json"):
+        if f.stem not in keep:
+            f.unlink()
+
+    index_subjects.sort(key=lambda s: s["name"])
+
+    write_json(DATA / "crn-index.json", crn_index)
+    write_json(DATA / "index.json", {
+        "term": TERM,
+        "termDesc": term_desc,
+        "updatedAt": now,
+        "sectionCount": len(crn_index),
+        "subjects": index_subjects,
+        "campuses": sorted(campuses),
+        "failed": failed,
+    })
+
+    print(f"\nالمواد: {len(index_subjects)}  الشعب: {len(crn_index)}  "
+          f"الفاشلة: {len(failed)}")
+    print("DONE")
+
+
+if __name__ == "__main__":
+    main()

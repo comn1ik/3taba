@@ -174,7 +174,14 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     try {
 
-        availableCourses = await CourseDataStore.loadCourses();
+        await CourseDataStore.loadCourses();
+
+        // نحمّل مواد المقررات اللي في الملخص عشان تتحدث مقاعدها وبياناتها
+        await CourseDataStore.ensureCrns(
+            summaryCourses.map(course => course.crn)
+        );
+
+        availableCourses = CourseDataStore.loadedCourses();
 
         summaryCourses = summaryCourses.map(course => {
 
@@ -199,7 +206,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         console.error(error);
 
         showNotice(
-            "تعذر قراءة بيانات المقررات من ملف data/course.json.",
+            "تعذر تحميل بيانات المقررات. تأكد إن الموقع مفتوح من رابط (مو من ملف على الجهاز).",
             "error",
             0
         );
@@ -383,8 +390,33 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         if (!event.target.matches(".crn-input")) return;
 
-        previewInput(event.target);
+        const input = event.target;
+        const crn = input.value.trim();
+
+        previewInput(input);
+
+        // إذا الرقم مو محمّل، نحمّل مادته ثم نعيد المعاينة
+        if (/^\d{4,}$/.test(crn) && !findCourse(crn)) {
+            CourseDataStore.ensureCrns([crn]).then(() => {
+                availableCourses = CourseDataStore.loadedCourses();
+                if (input.value.trim() === crn) previewInput(input);
+            }).catch(console.error);
+        }
     });
+
+    // قبل الإضافة أو التسجيل: نتأكد إن كل الأرقام المرجعية مادتها محمّلة
+    async function preloadEnteredCrns() {
+        try {
+            await CourseDataStore.ensureCrns([
+                ...getCrnInputs().map(input => input.value.trim()),
+                ...summaryCourses.map(course => course.crn)
+            ]);
+            availableCourses = CourseDataStore.loadedCourses();
+        } catch (error) {
+            console.error(error);
+            showNotice("تعذر تحميل بيانات بعض المقررات، حاول مرة ثانية.", "error");
+        }
+    }
 
     // =====================================
     // Check exact time conflicts
@@ -1506,48 +1538,60 @@ const key = `${slot.start}-${slot.end}-${slot.meetingType}-${slot.isFinal ? slot
 
     const results = document.getElementById("results");
 
-    // Populate filters from original data
+    // Populate filters from data/index.json (كل مواد الجامعة)
 
-    for (const [element, key] of [
+    try {
+        const index = await CourseDataStore.loadIndex();
 
-        [subjectFilter, "subject"],
+        [...new Set(index.subjects.map(subject => subject.name))]
+            .sort((a, b) => a.localeCompare(b, "ar"))
+            .forEach(name => subjectFilter?.add(new Option(name, name)));
 
-        [campusFilter, "campus"]
+        (index.campuses || [])
+            .forEach(name => campusFilter?.add(new Option(name, name)));
 
-    ]) {
-
-        if (!element) continue;
-
-        const values = [
-
-            ...new Set(
-
-                availableCourses.map(course =>
-
-                    course[key]
-
-                ).filter(Boolean)
-            )
-        ];
-
-        values.sort().forEach(value => {
-
-            element.add(
-
-                new Option(value, value)
-            );
-        });
+        const updated = new Date(index.updatedAt);
+        if (results && !isNaN(updated)) {
+            results.dataset.updated =
+                `آخر تحديث للبيانات: ${updated.toLocaleString("ar-SA")}`;
+        }
+    } catch (error) {
+        console.error(error);
     }
 
     // =====================================
     // Display search results
     // =====================================
 
-    searchBtn?.addEventListener("click", () => {
+    searchBtn?.addEventListener("click", async () => {
 
         results.replaceChildren();
 
         const query = searchInput.value.trim().toLowerCase();
+
+        if (!subjectFilter.value && !/^\d{4,}$/.test(query)) {
+            results.textContent =
+                "اختر المادة من القائمة، أو اكتب الرقم المرجعي كامل.";
+            return;
+        }
+
+        results.textContent = "جاري التحميل...";
+
+        try {
+            if (subjectFilter.value) {
+                await CourseDataStore.loadSubjectByName(subjectFilter.value);
+            } else {
+                await CourseDataStore.ensureCrns([query]);
+            }
+        } catch (error) {
+            console.error(error);
+            results.textContent = "تعذر تحميل بيانات المادة، حاول مرة ثانية.";
+            return;
+        }
+
+        availableCourses = CourseDataStore.loadedCourses();
+
+        results.replaceChildren();
 
         const matches = availableCourses.filter(course => {
 
@@ -1748,6 +1792,13 @@ const headers = [
 });
 
         results.appendChild(table);
+
+        if (results.dataset.updated) {
+            const note = document.createElement("div");
+            note.className = "search-muted";
+            note.textContent = results.dataset.updated;
+            results.appendChild(note);
+        }
     });
 
     // =====================================
@@ -1776,19 +1827,15 @@ const headers = [
         addAnotherCrnField();
     });
 
-    addSummaryBtn.addEventListener(
+    addSummaryBtn.addEventListener("click", async () => {
+        await preloadEnteredCrns();
+        handleAddToSummary();
+    });
 
-        "click",
-
-        handleAddToSummary
-    );
-
-    submitBtn.addEventListener(
-
-        "click",
-
-        handleSubmitRegistration
-    );
+    submitBtn.addEventListener("click", async () => {
+        await preloadEnteredCrns();
+        handleSubmitRegistration();
+    });
 
     // Initialize page
 
