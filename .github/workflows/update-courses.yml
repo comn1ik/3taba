@@ -1,4 +1,3 @@
-
 name: Update University Courses
 
 on:
@@ -16,7 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -31,6 +30,8 @@ jobs:
         run: pip install requests
 
       - name: Update course data
+        env:
+          TERM_CODE: '144820'
         run: python Python/course.py
 
       - name: Save updated data
@@ -38,7 +39,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/course.json data/course-data.js
+          git add -A data/
 
           if git diff --cached --quiet; then
             echo "No changes found"
