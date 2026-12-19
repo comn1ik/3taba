@@ -11,6 +11,8 @@
 
 import json
 import os
+import random
+import string
 import sys
 import time
 from datetime import datetime, timezone
@@ -45,6 +47,8 @@ DAYS = ["sunday", "monday", "tuesday", "wednesday",
 
 def new_session():
     s = requests.Session()
+    s.unique_id = "".join(random.choices(string.ascii_lowercase, k=5)) + \
+        str(int(time.time() * 1000))
     retry = Retry(total=3, backoff_factor=3,
                   status_forcelist=[429, 500, 502, 503, 504],
                   allowed_methods=["GET", "POST"])
@@ -60,23 +64,37 @@ def new_session():
     s.get(f"{BASE_URL}/classSearch/classSearch", timeout=30).raise_for_status()
     s.post(f"{BASE_URL}/term/search?mode=search",
            data={"term": TERM, "studyPath": "", "studyPathText": "",
-                 "startDatepicker": "", "endDatepicker": ""},
+                 "startDatepicker": "", "endDatepicker": "",
+                 "uniqueSessionId": s.unique_id},
            timeout=30).raise_for_status()
     return s
 
 
+def as_json(r, what):
+    """يحول الرد لـ JSON، ولو ما كان JSON يطبع أول جزء منه عشان نعرف وش رجع."""
+    try:
+        return r.json()
+    except ValueError:
+        snippet = " ".join(r.text[:400].split())
+        raise ValueError(
+            f"{what}: الرد مو JSON (status {r.status_code}, "
+            f"url {r.url}) -> {snippet}")
+
+
 def get_list(session, endpoint):
-    """قوائم Banner الجاهزة (get_subject, get_campus) مع التصفح بين الصفحات."""
-    items, offset = [], 1
+    """قوائم Banner الجاهزة (get_subject) مع التصفح بين الصفحات."""
+    items, offset, size = [], 1, 100
     while True:
         r = session.get(f"{BASE_URL}/classSearch/{endpoint}",
                         params={"searchTerm": "", "term": TERM,
-                                "offset": offset, "max": 500},
+                                "offset": offset, "max": size,
+                                "uniqueSessionId": session.unique_id,
+                                "_": int(time.time() * 1000)},
                         timeout=30)
         r.raise_for_status()
-        page = r.json() or []
+        page = as_json(r, endpoint) or []
         items.extend(page)
-        if len(page) < 500:
+        if len(page) < size:
             return items
         offset += 1
         time.sleep(DELAY)
@@ -138,13 +156,16 @@ def slim_section(item):
 # سحب مادة وحدة كاملة
 # ---------------------------------------------------------------------------
 
-def fetch_subject(session, code):
+def search(session, code=None):
+    """بحث في تصفح الشعب. code=None يعني كل شعب الفصل."""
     # لازم نصفّر نموذج البحث قبل كل بحث جديد، وإلا Banner يرجّع نتائج البحث السابق
-    session.post(f"{BASE_URL}/classSearch/resetDataForm", timeout=30)
+    session.post(f"{BASE_URL}/classSearch/resetDataForm",
+                 data={"uniqueSessionId": session.unique_id}, timeout=30)
 
     params = {
-        "txt_subject": code, "txt_term": TERM,
+        "txt_subject": code or "", "txt_term": TERM,
         "startDatepicker": "", "endDatepicker": "",
+        "uniqueSessionId": session.unique_id,
         "pageOffset": 0, "pageMaxSize": PAGE_SIZE,
         "sortColumn": "subjectDescription", "sortDirection": "asc",
     }
@@ -152,9 +173,9 @@ def fetch_subject(session, code):
 
     while True:
         r = session.get(f"{BASE_URL}/searchResults/searchResults",
-                        params=params, timeout=60)
+                        params=params, timeout=90)
         r.raise_for_status()
-        result = r.json()
+        result = as_json(r, "searchResults")
         if not result.get("success"):
             raise ValueError("Banner رجّع success=false")
 
@@ -163,12 +184,15 @@ def fetch_subject(session, code):
         before = len(sections)
 
         for item in rows:
-            if item.get("subject") != code:
+            if code and item.get("subject") != code:
                 raise ValueError(f"رجعت مادة غلط: {item.get('subject')}")
             if item.get("term") != TERM:
                 raise ValueError(f"رجع فصل غلط: {item.get('term')}")
             sec = slim_section(item)
             sections[sec["crn"]] = sec
+
+        if code is None:
+            print(f"  {len(sections)} / {total}", flush=True)
 
         if not rows or len(sections) >= total:
             break
@@ -182,6 +206,20 @@ def fetch_subject(session, code):
         raise ValueError(f"ناقص: {len(sections)} من {total}")
 
     return list(sections.values())
+
+
+def fetch_subject(session, code):
+    return search(session, code)
+
+
+def fetch_whole_term(session):
+    """خطة بديلة: نسحب كل شعب الفصل مرة وحدة ونقسمها حسب المادة."""
+    by_subject = {}
+    for sec in search(session, None):
+        by_subject.setdefault(sec["subjectCode"], []).append(sec)
+    subjects = [{"code": c, "description": secs[0].get("subject") or c}
+                for c, secs in by_subject.items()]
+    return subjects, by_subject
 
 
 # ---------------------------------------------------------------------------
@@ -223,7 +261,15 @@ def term_description(session):
 def main():
     session = new_session()
 
-    subjects = get_list(session, "get_subject")
+    prefetched = {}
+    try:
+        subjects = get_list(session, "get_subject")
+    except Exception as e:
+        print(f"تعذر جلب قائمة المواد: {e}", flush=True)
+        print("أجرب أسحب كل الفصل مرة وحدة بدلها...", flush=True)
+        session = new_session()
+        subjects, prefetched = fetch_whole_term(session)
+
     print(f"عدد المواد في الفصل {TERM}: {len(subjects)}", flush=True)
     if not subjects:
         sys.exit("ما رجعت أي مادة. الملفات ما تغيرت.")
@@ -237,6 +283,11 @@ def main():
 
     for i, subj in enumerate(subjects, 1):
         code, name = subj["code"], subj.get("description", subj["code"])
+        if code in prefetched:
+            results[code] = prefetched[code]
+            print(f"[{i}/{len(subjects)}] {name}: {len(results[code])} شعبة",
+                  flush=True)
+            continue
         for attempt in (1, 2):
             try:
                 results[code] = fetch_subject(session, code)
