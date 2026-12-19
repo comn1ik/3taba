@@ -5748,7 +5748,7 @@
     "seatsAvailable": 109,
     "faculty": [
       {
-        "bannerId": "565",
+        "bannerId": "2373",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10377",
@@ -6263,7 +6263,7 @@
     "seatsAvailable": 82,
     "faculty": [
       {
-        "bannerId": "568",
+        "bannerId": "2378",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10512",
@@ -6442,7 +6442,7 @@
     "seatsAvailable": 76,
     "faculty": [
       {
-        "bannerId": "569",
+        "bannerId": "2379",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24309",
@@ -6537,7 +6537,7 @@
     "seatsAvailable": 129,
     "faculty": [
       {
-        "bannerId": "570",
+        "bannerId": "2380",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24310",
@@ -6632,7 +6632,7 @@
     "seatsAvailable": 109,
     "faculty": [
       {
-        "bannerId": "571",
+        "bannerId": "2381",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24311",
@@ -6727,7 +6727,7 @@
     "seatsAvailable": 82,
     "faculty": [
       {
-        "bannerId": "571",
+        "bannerId": "2381",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24312",
@@ -6822,7 +6822,7 @@
     "seatsAvailable": 150,
     "faculty": [
       {
-        "bannerId": "566",
+        "bannerId": "2376",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10225",
@@ -6917,7 +6917,7 @@
     "seatsAvailable": 150,
     "faculty": [
       {
-        "bannerId": "566",
+        "bannerId": "2376",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10395",
@@ -7012,7 +7012,7 @@
     "seatsAvailable": 150,
     "faculty": [
       {
-        "bannerId": "567",
+        "bannerId": "2377",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10268",
@@ -7107,7 +7107,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "572",
+        "bannerId": "2382",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27417",
@@ -7236,7 +7236,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "574",
+        "bannerId": "2384",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26453",
@@ -7365,7 +7365,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "575",
+        "bannerId": "2385",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26514",
@@ -7528,7 +7528,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "575",
+        "bannerId": "2385",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26608",
@@ -7657,7 +7657,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "573",
+        "bannerId": "2383",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27420",
@@ -7786,7 +7786,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "573",
+        "bannerId": "2383",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26363",
@@ -7915,7 +7915,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "573",
+        "bannerId": "2383",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27458",
@@ -8010,7 +8010,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "575",
+        "bannerId": "2385",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26702",
@@ -8139,7 +8139,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "575",
+        "bannerId": "2385",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26677",
@@ -8268,7 +8268,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "575",
+        "bannerId": "2385",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26694",
@@ -8431,7 +8431,7 @@
     "seatsAvailable": 8,
     "faculty": [
       {
-        "bannerId": "566",
+        "bannerId": "2376",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26384",
@@ -8560,7 +8560,7 @@
     "seatsAvailable": 10,
     "faculty": [
       {
-        "bannerId": "576",
+        "bannerId": "2386",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26517",
@@ -8723,7 +8723,7 @@
     "seatsAvailable": 7,
     "faculty": [
       {
-        "bannerId": "577",
+        "bannerId": "2387",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26556",
@@ -8886,7 +8886,7 @@
     "seatsAvailable": 10,
     "faculty": [
       {
-        "bannerId": "578",
+        "bannerId": "2388",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26563",
@@ -9049,7 +9049,7 @@
     "seatsAvailable": 11,
     "faculty": [
       {
-        "bannerId": "570",
+        "bannerId": "2380",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26344",
@@ -9212,7 +9212,7 @@
     "seatsAvailable": 7,
     "faculty": [
       {
-        "bannerId": "570",
+        "bannerId": "2380",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26485",
@@ -9375,7 +9375,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "566",
+        "bannerId": "2376",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26744",
@@ -9504,7 +9504,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "579",
+        "bannerId": "2389",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27459",
@@ -9701,7 +9701,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "576",
+        "bannerId": "2386",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27460",
@@ -9898,7 +9898,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "579",
+        "bannerId": "2389",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27461",
@@ -10095,7 +10095,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "569",
+        "bannerId": "2379",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26644",
@@ -10326,7 +10326,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "569",
+        "bannerId": "2379",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26646",
@@ -10523,7 +10523,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "576",
+        "bannerId": "2386",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26391",
@@ -10720,7 +10720,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "579",
+        "bannerId": "2389",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26649",
@@ -10951,7 +10951,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "579",
+        "bannerId": "2389",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26502",
@@ -11148,7 +11148,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "569",
+        "bannerId": "2379",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26683",
@@ -11345,7 +11345,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "580",
+        "bannerId": "2390",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26589",
@@ -11355,7 +11355,7 @@
         "term": "144820"
       },
       {
-        "bannerId": "576",
+        "bannerId": "2386",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26589",
@@ -11586,7 +11586,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "580",
+        "bannerId": "2390",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26509",
@@ -11817,7 +11817,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "580",
+        "bannerId": "2390",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26614",
@@ -12048,7 +12048,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "574",
+        "bannerId": "2384",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26638",
@@ -12177,7 +12177,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "574",
+        "bannerId": "2384",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26573",
@@ -12340,7 +12340,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "578",
+        "bannerId": "2388",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26368",
@@ -12469,7 +12469,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "581",
+        "bannerId": "2391",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26533",
@@ -12598,7 +12598,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "578",
+        "bannerId": "2388",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26543",
@@ -12727,7 +12727,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "581",
+        "bannerId": "2391",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26735",
@@ -12856,7 +12856,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "581",
+        "bannerId": "2391",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26736",
@@ -12985,7 +12985,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "581",
+        "bannerId": "2391",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26737",
@@ -13114,7 +13114,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "568",
+        "bannerId": "2378",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26516",
@@ -13243,7 +13243,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "568",
+        "bannerId": "2378",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26675",
@@ -13372,7 +13372,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "568",
+        "bannerId": "2378",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26566",
@@ -13501,7 +13501,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "581",
+        "bannerId": "2391",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26435",
@@ -13630,7 +13630,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "581",
+        "bannerId": "2391",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26588",
@@ -13759,7 +13759,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "584",
+        "bannerId": "2397",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26426",
@@ -13990,7 +13990,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "584",
+        "bannerId": "2397",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26378",
@@ -14221,7 +14221,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "583",
+        "bannerId": "2396",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26450",
@@ -14452,7 +14452,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "582",
+        "bannerId": "2395",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26347",
@@ -14462,7 +14462,7 @@
         "term": "144820"
       },
       {
-        "bannerId": "583",
+        "bannerId": "2396",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26347",
@@ -14693,7 +14693,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "584",
+        "bannerId": "2397",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26605",
@@ -14924,7 +14924,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "582",
+        "bannerId": "2395",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26669",
@@ -15155,7 +15155,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "583",
+        "bannerId": "2396",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26650",
@@ -15386,7 +15386,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "582",
+        "bannerId": "2395",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26748",
@@ -15617,7 +15617,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "582",
+        "bannerId": "2395",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26739",
@@ -15848,7 +15848,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "587",
+        "bannerId": "2407",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26413",
@@ -16079,7 +16079,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "587",
+        "bannerId": "2407",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26635",
@@ -16310,7 +16310,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "587",
+        "bannerId": "2407",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26412",
@@ -16541,7 +16541,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "585",
+        "bannerId": "2405",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26387",
@@ -16772,7 +16772,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "585",
+        "bannerId": "2405",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26655",
@@ -17003,7 +17003,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "585",
+        "bannerId": "2405",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26696",
@@ -17234,7 +17234,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "586",
+        "bannerId": "2406",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26388",
@@ -17465,7 +17465,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "586",
+        "bannerId": "2406",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26557",
@@ -17696,7 +17696,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "586",
+        "bannerId": "2406",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26540",
@@ -18451,7 +18451,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "573",
+        "bannerId": "2383",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26691",
@@ -18614,7 +18614,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "573",
+        "bannerId": "2383",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26592",
@@ -18777,7 +18777,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "573",
+        "bannerId": "2383",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26356",
@@ -18906,7 +18906,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "589",
+        "bannerId": "2411",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26633",
@@ -19035,7 +19035,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "589",
+        "bannerId": "2411",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26579",
@@ -19164,7 +19164,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "589",
+        "bannerId": "2411",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26492",
@@ -19445,7 +19445,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "588",
+        "bannerId": "2410",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26421",
@@ -19642,7 +19642,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "588",
+        "bannerId": "2410",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26396",
@@ -19771,7 +19771,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "588",
+        "bannerId": "2410",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26568",
@@ -19900,7 +19900,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "572",
+        "bannerId": "2382",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26679",
@@ -20029,7 +20029,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "572",
+        "bannerId": "2382",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26689",
@@ -20158,7 +20158,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "572",
+        "bannerId": "2382",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26574",
@@ -20287,7 +20287,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "570",
+        "bannerId": "2380",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26690",
@@ -20416,7 +20416,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "590",
+        "bannerId": "2419",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26528",
@@ -20545,7 +20545,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "590",
+        "bannerId": "2419",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26741",
@@ -20674,7 +20674,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "570",
+        "bannerId": "2380",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27462",
@@ -20769,7 +20769,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "591",
+        "bannerId": "2420",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26585",
@@ -20932,7 +20932,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "591",
+        "bannerId": "2420",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26427",
@@ -21095,7 +21095,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "591",
+        "bannerId": "2420",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26483",
@@ -21224,7 +21224,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "587",
+        "bannerId": "2407",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26338",
@@ -21387,7 +21387,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "587",
+        "bannerId": "2407",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26443",
@@ -21550,7 +21550,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "587",
+        "bannerId": "2407",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26393",
@@ -21713,7 +21713,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "592",
+        "bannerId": "2425",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26567",
@@ -21842,7 +21842,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "592",
+        "bannerId": "2425",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26410",
@@ -21971,7 +21971,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "592",
+        "bannerId": "2425",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26429",
@@ -22134,7 +22134,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "571",
+        "bannerId": "2381",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26553",
@@ -22263,7 +22263,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "571",
+        "bannerId": "2381",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26609",
@@ -22392,7 +22392,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "571",
+        "bannerId": "2381",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26742",
@@ -22639,7 +22639,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "593",
+        "bannerId": "2426",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26523",
@@ -22802,7 +22802,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "593",
+        "bannerId": "2426",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26354",
@@ -22931,7 +22931,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "593",
+        "bannerId": "2426",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26561",
@@ -23094,7 +23094,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "584",
+        "bannerId": "2397",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26670",
@@ -23357,7 +23357,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "583",
+        "bannerId": "2396",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26618",
@@ -23452,7 +23452,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "583",
+        "bannerId": "2396",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26747",
@@ -23547,7 +23547,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "577",
+        "bannerId": "2387",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26674",
@@ -24014,7 +24014,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "589",
+        "bannerId": "2411",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26441",
@@ -24177,7 +24177,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "574",
+        "bannerId": "2384",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26578",
@@ -24340,7 +24340,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "574",
+        "bannerId": "2384",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26673",
@@ -24469,7 +24469,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "582",
+        "bannerId": "2395",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26380",
@@ -24598,7 +24598,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "593",
+        "bannerId": "2426",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26636",
@@ -24727,7 +24727,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "593",
+        "bannerId": "2426",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26693",
@@ -24856,7 +24856,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "594",
+        "bannerId": "2428",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26648",
@@ -24985,7 +24985,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "594",
+        "bannerId": "2428",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26496",
@@ -25114,7 +25114,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "594",
+        "bannerId": "2428",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26572",
@@ -25243,7 +25243,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "567",
+        "bannerId": "2377",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27465",
@@ -25338,7 +25338,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "582",
+        "bannerId": "2395",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27467",
@@ -25433,7 +25433,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "595",
+        "bannerId": "2430",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26498",
@@ -25596,7 +25596,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "595",
+        "bannerId": "2430",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27468",
@@ -25691,7 +25691,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "595",
+        "bannerId": "2430",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26461",
@@ -25820,7 +25820,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "595",
+        "bannerId": "2430",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26662",
@@ -25949,7 +25949,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "565",
+        "bannerId": "2373",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26360",
@@ -26078,7 +26078,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "565",
+        "bannerId": "2373",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26337",
@@ -26207,7 +26207,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "565",
+        "bannerId": "2373",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26478",
@@ -29636,7 +29636,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "574",
+        "bannerId": "2384",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27666",
@@ -29815,7 +29815,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "584",
+        "bannerId": "2397",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27664",
@@ -34813,40 +34813,6 @@
         "courseReferenceNumber": "26959",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1845",
-          "building": "325",
-          "buildingDescription": "الاجتماع والتربية والاعلام",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "26959",
-          "creditHourSession": 0.0,
-          "endDate": "05/29/2027",
-          "endTime": "1935",
-          "friday": false,
-          "hoursWeek": 0.83,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": false,
-          "room": null,
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": false,
-          "term": "144820",
-          "thursday": true,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "26959",
-        "faculty": [],
-        "meetingTime": {
           "beginTime": "1540",
           "building": "325",
           "buildingDescription": "الاجتماع والتربية والاعلام",
@@ -34940,6 +34906,40 @@
           "thursday": true,
           "tuesday": false,
           "wednesday": true
+        },
+        "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "26959",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1845",
+          "building": "325",
+          "buildingDescription": "الاجتماع والتربية والاعلام",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "26959",
+          "creditHourSession": 0.0,
+          "endDate": "05/29/2027",
+          "endTime": "1935",
+          "friday": false,
+          "hoursWeek": 0.83,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": false,
+          "room": null,
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": false,
+          "term": "144820",
+          "thursday": true,
+          "tuesday": false,
+          "wednesday": false
         },
         "term": "144820"
       }
@@ -38152,7 +38152,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4384",
+        "bannerId": "2409",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17342",
@@ -38281,7 +38281,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4387",
+        "bannerId": "2412",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17392",
@@ -38410,7 +38410,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4386",
+        "bannerId": "2411",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17299",
@@ -38539,7 +38539,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4384",
+        "bannerId": "2409",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17277",
@@ -38702,7 +38702,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4385",
+        "bannerId": "2410",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17289",
@@ -38831,7 +38831,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4385",
+        "bannerId": "2410",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17426",
@@ -38960,7 +38960,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4383",
+        "bannerId": "2408",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17240",
@@ -39089,7 +39089,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4383",
+        "bannerId": "2408",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17243",
@@ -39218,7 +39218,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4497",
+        "bannerId": "2417",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22767",
@@ -39347,7 +39347,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4497",
+        "bannerId": "2417",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22770",
@@ -39476,7 +39476,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4386",
+        "bannerId": "2411",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22772",
@@ -39605,7 +39605,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4497",
+        "bannerId": "2417",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22774",
@@ -39970,7 +39970,7 @@
     "seatsAvailable": 24,
     "faculty": [
       {
-        "bannerId": "4496",
+        "bannerId": "2416",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17578",
@@ -40099,7 +40099,7 @@
     "seatsAvailable": 12,
     "faculty": [
       {
-        "bannerId": "4495",
+        "bannerId": "2415",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17321",
@@ -40228,7 +40228,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4496",
+        "bannerId": "2416",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17546",
@@ -40357,7 +40357,7 @@
     "seatsAvailable": 13,
     "faculty": [
       {
-        "bannerId": "4495",
+        "bannerId": "2415",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17472",
@@ -40486,7 +40486,7 @@
     "seatsAvailable": 13,
     "faculty": [
       {
-        "bannerId": "4524",
+        "bannerId": "2419",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17270",
@@ -40612,10 +40612,10 @@
     "title": "أساسيات الحوسبة والأخلاقيات",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 17,
+    "seatsAvailable": 16,
     "faculty": [
       {
-        "bannerId": "4524",
+        "bannerId": "2419",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17320",
@@ -40980,7 +40980,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4524",
+        "bannerId": "2419",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17512",
@@ -41109,7 +41109,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4524",
+        "bannerId": "2419",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17268",
@@ -41238,7 +41238,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4524",
+        "bannerId": "2419",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17408",
@@ -41367,7 +41367,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4525",
+        "bannerId": "2420",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17458",
@@ -41385,7 +41385,7 @@
         "courseReferenceNumber": "17458",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0825",
+          "beginTime": "1300",
           "building": "324",
           "buildingDescription": "الحاسب وأصول الدين - طالبات",
           "campus": "003",
@@ -41393,22 +41393,22 @@
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "17458",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
+          "creditHourSession": 0.0,
+          "endDate": "06/06/2027",
+          "endTime": "1500",
           "friday": false,
-          "hoursWeek": 2.5,
+          "hoursWeek": 2.0,
           "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "3C-114",
+          "meetingType": "EXAM",
+          "meetingTypeDescription": "اختبار",
+          "monday": false,
+          "room": null,
           "saturday": false,
-          "startDate": "01/17/2027",
+          "startDate": "06/06/2027",
           "sunday": true,
           "term": "144820",
           "thursday": false,
-          "tuesday": true,
+          "tuesday": false,
           "wednesday": false
         },
         "term": "144820"
@@ -41453,7 +41453,7 @@
         "courseReferenceNumber": "17458",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1300",
+          "beginTime": "0825",
           "building": "324",
           "buildingDescription": "الحاسب وأصول الدين - طالبات",
           "campus": "003",
@@ -41461,22 +41461,22 @@
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "17458",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "1500",
+          "creditHourSession": 4.0,
+          "endDate": "05/29/2027",
+          "endTime": "0915",
           "friday": false,
-          "hoursWeek": 2.0,
+          "hoursWeek": 2.5,
           "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": "3C-114",
           "saturday": false,
-          "startDate": "06/06/2027",
+          "startDate": "01/17/2027",
           "sunday": true,
           "term": "144820",
           "thursday": false,
-          "tuesday": false,
+          "tuesday": true,
           "wednesday": false
         },
         "term": "144820"
@@ -41496,7 +41496,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4525",
+        "bannerId": "2420",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17560",
@@ -41514,7 +41514,7 @@
         "courseReferenceNumber": "17560",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1015",
+          "beginTime": "1300",
           "building": "324",
           "buildingDescription": "الحاسب وأصول الدين - طالبات",
           "campus": "003",
@@ -41522,22 +41522,22 @@
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "17560",
-          "creditHourSession": 4.0,
-          "endDate": "05/29/2027",
-          "endTime": "1105",
+          "creditHourSession": 0.0,
+          "endDate": "06/06/2027",
+          "endTime": "1500",
           "friday": false,
-          "hoursWeek": 2.5,
+          "hoursWeek": 2.0,
           "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-323",
+          "meetingType": "EXAM",
+          "meetingTypeDescription": "اختبار",
+          "monday": false,
+          "room": null,
           "saturday": false,
-          "startDate": "01/17/2027",
+          "startDate": "06/06/2027",
           "sunday": true,
           "term": "144820",
           "thursday": false,
-          "tuesday": true,
+          "tuesday": false,
           "wednesday": false
         },
         "term": "144820"
@@ -41582,7 +41582,7 @@
         "courseReferenceNumber": "17560",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1300",
+          "beginTime": "1015",
           "building": "324",
           "buildingDescription": "الحاسب وأصول الدين - طالبات",
           "campus": "003",
@@ -41590,22 +41590,22 @@
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "17560",
-          "creditHourSession": 0.0,
-          "endDate": "06/06/2027",
-          "endTime": "1500",
+          "creditHourSession": 4.0,
+          "endDate": "05/29/2027",
+          "endTime": "1105",
           "friday": false,
-          "hoursWeek": 2.0,
+          "hoursWeek": 2.5,
           "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": "2C-323",
           "saturday": false,
-          "startDate": "06/06/2027",
+          "startDate": "01/17/2027",
           "sunday": true,
           "term": "144820",
           "thursday": false,
-          "tuesday": false,
+          "tuesday": true,
           "wednesday": false
         },
         "term": "144820"
@@ -41625,7 +41625,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4525",
+        "bannerId": "2420",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17281",
@@ -41754,7 +41754,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4528",
+        "bannerId": "2425",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17515",
@@ -41883,7 +41883,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4527",
+        "bannerId": "2424",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17454",
@@ -42114,7 +42114,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4528",
+        "bannerId": "2425",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22796",
@@ -42361,7 +42361,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4496",
+        "bannerId": "2416",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17282",
@@ -42490,7 +42490,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4496",
+        "bannerId": "2416",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17545",
@@ -42923,7 +42923,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4526",
+        "bannerId": "2423",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17305",
@@ -43052,7 +43052,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4529",
+        "bannerId": "2435",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17377",
@@ -43181,7 +43181,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4526",
+        "bannerId": "2423",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17581",
@@ -43310,7 +43310,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4530",
+        "bannerId": "2436",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17580",
@@ -43439,7 +43439,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4530",
+        "bannerId": "2436",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17389",
@@ -43568,7 +43568,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4530",
+        "bannerId": "2436",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22802",
@@ -43815,7 +43815,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4525",
+        "bannerId": "2420",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17523",
@@ -43944,7 +43944,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4525",
+        "bannerId": "2420",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17367",
@@ -44073,7 +44073,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4531",
+        "bannerId": "2437",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17462",
@@ -44236,7 +44236,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4531",
+        "bannerId": "2437",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17452",
@@ -44483,7 +44483,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4531",
+        "bannerId": "2437",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17467",
@@ -44612,7 +44612,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4530",
+        "bannerId": "2436",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17582",
@@ -44741,7 +44741,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4530",
+        "bannerId": "2436",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17583",
@@ -45292,7 +45292,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4533",
+        "bannerId": "2439",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17553",
@@ -45421,7 +45421,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4532",
+        "bannerId": "2438",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17275",
@@ -45550,7 +45550,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4532",
+        "bannerId": "2438",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17496",
@@ -45679,7 +45679,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4532",
+        "bannerId": "2438",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17638",
@@ -45808,7 +45808,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4533",
+        "bannerId": "2439",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22816",
@@ -46055,7 +46055,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4535",
+        "bannerId": "2441",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22821",
@@ -46184,7 +46184,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4533",
+        "bannerId": "2439",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22824",
@@ -46313,7 +46313,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4535",
+        "bannerId": "2441",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "22829",
@@ -46560,7 +46560,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4533",
+        "bannerId": "2439",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17398",
@@ -46689,7 +46689,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4534",
+        "bannerId": "2440",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17341",
@@ -46818,7 +46818,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4386",
+        "bannerId": "2411",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17329",
@@ -46947,7 +46947,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4495",
+        "bannerId": "2415",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17444",
@@ -47076,7 +47076,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4537",
+        "bannerId": "2463",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17587",
@@ -47205,7 +47205,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4534",
+        "bannerId": "2440",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17556",
@@ -47334,7 +47334,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4536",
+        "bannerId": "2462",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17532",
@@ -47565,7 +47565,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4533",
+        "bannerId": "2439",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17588",
@@ -47694,7 +47694,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4386",
+        "bannerId": "2411",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17494",
@@ -47823,7 +47823,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4495",
+        "bannerId": "2415",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17513",
@@ -47952,7 +47952,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4536",
+        "bannerId": "2462",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17589",
@@ -48385,7 +48385,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4539",
+        "bannerId": "2465",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17503",
@@ -48514,7 +48514,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4539",
+        "bannerId": "2465",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17358",
@@ -48524,7 +48524,7 @@
         "term": "144820"
       },
       {
-        "bannerId": "4540",
+        "bannerId": "2466",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17358",
@@ -48653,7 +48653,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4531",
+        "bannerId": "2437",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17251",
@@ -48782,7 +48782,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4531",
+        "bannerId": "2437",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17271",
@@ -48911,7 +48911,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4541",
+        "bannerId": "2467",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17400",
@@ -49040,7 +49040,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4538",
+        "bannerId": "2464",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17351",
@@ -49169,7 +49169,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4538",
+        "bannerId": "2464",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17518",
@@ -49298,7 +49298,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4541",
+        "bannerId": "2467",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17428",
@@ -49427,7 +49427,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4542",
+        "bannerId": "2468",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17644",
@@ -49556,7 +49556,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4542",
+        "bannerId": "2468",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23014",
@@ -49685,7 +49685,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4542",
+        "bannerId": "2468",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23027",
@@ -49814,7 +49814,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4536",
+        "bannerId": "2462",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23034",
@@ -49943,7 +49943,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4536",
+        "bannerId": "2462",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23042",
@@ -50072,7 +50072,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4536",
+        "bannerId": "2462",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23048",
@@ -50961,7 +50961,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4537",
+        "bannerId": "2463",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23054",
@@ -51090,7 +51090,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4544",
+        "bannerId": "2472",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17313",
@@ -51219,7 +51219,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4537",
+        "bannerId": "2463",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17439",
@@ -51348,7 +51348,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4544",
+        "bannerId": "2472",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17557",
@@ -51477,7 +51477,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4544",
+        "bannerId": "2472",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17311",
@@ -51606,7 +51606,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4544",
+        "bannerId": "2472",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23071",
@@ -51887,7 +51887,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4545",
+        "bannerId": "2473",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23072",
@@ -52050,7 +52050,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4545",
+        "bannerId": "2473",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17497",
@@ -52179,7 +52179,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4543",
+        "bannerId": "2471",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17269",
@@ -52308,7 +52308,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4543",
+        "bannerId": "2471",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17254",
@@ -52437,7 +52437,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4543",
+        "bannerId": "2471",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17478",
@@ -52566,7 +52566,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4546",
+        "bannerId": "2476",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17264",
@@ -52695,7 +52695,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4548",
+        "bannerId": "2478",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17391",
@@ -52824,7 +52824,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4548",
+        "bannerId": "2478",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17396",
@@ -52953,7 +52953,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4546",
+        "bannerId": "2476",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17484",
@@ -53082,7 +53082,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4548",
+        "bannerId": "2478",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17524",
@@ -53481,7 +53481,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4547",
+        "bannerId": "2477",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17322",
@@ -53610,7 +53610,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4549",
+        "bannerId": "2479",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17591",
@@ -53739,7 +53739,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4549",
+        "bannerId": "2479",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23077",
@@ -53868,7 +53868,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4550",
+        "bannerId": "2487",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17357",
@@ -53997,7 +53997,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4550",
+        "bannerId": "2487",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17239",
@@ -54126,7 +54126,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4550",
+        "bannerId": "2487",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17296",
@@ -54255,7 +54255,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4550",
+        "bannerId": "2487",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23079",
@@ -54502,7 +54502,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4551",
+        "bannerId": "2488",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17387",
@@ -54631,7 +54631,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4551",
+        "bannerId": "2488",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17483",
@@ -54760,7 +54760,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4551",
+        "bannerId": "2488",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23082",
@@ -54889,7 +54889,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4551",
+        "bannerId": "2488",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17592",
@@ -55018,7 +55018,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4545",
+        "bannerId": "2473",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17236",
@@ -55147,7 +55147,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4545",
+        "bannerId": "2473",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17227",
@@ -55276,7 +55276,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4545",
+        "bannerId": "2473",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17520",
@@ -55405,7 +55405,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4553",
+        "bannerId": "2506",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17480",
@@ -55686,7 +55686,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4552",
+        "bannerId": "2505",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23084",
@@ -55883,7 +55883,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4552",
+        "bannerId": "2505",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17440",
@@ -56012,7 +56012,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4554",
+        "bannerId": "2507",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17593",
@@ -56141,7 +56141,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4552",
+        "bannerId": "2505",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17594",
@@ -56270,7 +56270,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4555",
+        "bannerId": "2509",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17595",
@@ -56399,7 +56399,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4559",
+        "bannerId": "2580",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17337",
@@ -56528,7 +56528,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4559",
+        "bannerId": "2580",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17286",
@@ -56657,7 +56657,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4529",
+        "bannerId": "2435",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17501",
@@ -56786,7 +56786,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4529",
+        "bannerId": "2435",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17596",
@@ -57033,7 +57033,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4562",
+        "bannerId": "2583",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23104",
@@ -57128,7 +57128,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4562",
+        "bannerId": "2583",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23105",
@@ -57223,7 +57223,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4560",
+        "bannerId": "2581",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17495",
@@ -57318,7 +57318,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4560",
+        "bannerId": "2581",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17597",
@@ -57413,7 +57413,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4561",
+        "bannerId": "2582",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17550",
@@ -57998,7 +57998,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4738",
+        "bannerId": "2586",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17374",
@@ -58245,7 +58245,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4554",
+        "bannerId": "2507",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17327",
@@ -58408,7 +58408,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4554",
+        "bannerId": "2507",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17405",
@@ -58537,7 +58537,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4739",
+        "bannerId": "2587",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17533",
@@ -58666,7 +58666,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4737",
+        "bannerId": "2585",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17491",
@@ -58795,7 +58795,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4737",
+        "bannerId": "2585",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17363",
@@ -58958,7 +58958,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4741",
+        "bannerId": "2601",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17436",
@@ -58976,7 +58976,7 @@
         "courseReferenceNumber": "17436",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "0825",
+          "beginTime": "1000",
           "building": "324",
           "buildingDescription": "الحاسب وأصول الدين - طالبات",
           "campus": "003",
@@ -58984,23 +58984,23 @@
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "17436",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "0915",
+          "creditHourSession": 0.0,
+          "endDate": "06/15/2027",
+          "endTime": "1200",
           "friday": false,
-          "hoursWeek": 1.66,
+          "hoursWeek": 2.0,
           "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-217",
+          "meetingType": "EXAM",
+          "meetingTypeDescription": "اختبار",
+          "monday": false,
+          "room": null,
           "saturday": false,
-          "startDate": "01/17/2027",
+          "startDate": "06/15/2027",
           "sunday": false,
           "term": "144820",
           "thursday": false,
-          "tuesday": false,
-          "wednesday": true
+          "tuesday": true,
+          "wednesday": false
         },
         "term": "144820"
       },
@@ -59044,7 +59044,7 @@
         "courseReferenceNumber": "17436",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1000",
+          "beginTime": "0825",
           "building": "324",
           "buildingDescription": "الحاسب وأصول الدين - طالبات",
           "campus": "003",
@@ -59052,23 +59052,23 @@
           "category": "01",
           "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
           "courseReferenceNumber": "17436",
-          "creditHourSession": 0.0,
-          "endDate": "06/15/2027",
-          "endTime": "1200",
+          "creditHourSession": 3.0,
+          "endDate": "05/29/2027",
+          "endTime": "0915",
           "friday": false,
-          "hoursWeek": 2.0,
+          "hoursWeek": 1.66,
           "meetingScheduleType": "01",
-          "meetingType": "EXAM",
-          "meetingTypeDescription": "اختبار",
-          "monday": false,
-          "room": null,
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": "2C-217",
           "saturday": false,
-          "startDate": "06/15/2027",
+          "startDate": "01/17/2027",
           "sunday": false,
           "term": "144820",
           "thursday": false,
-          "tuesday": true,
-          "wednesday": false
+          "tuesday": false,
+          "wednesday": true
         },
         "term": "144820"
       }
@@ -59087,7 +59087,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4740",
+        "bannerId": "2600",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17394",
@@ -59216,7 +59216,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4740",
+        "bannerId": "2600",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17356",
@@ -59345,7 +59345,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4741",
+        "bannerId": "2601",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23106",
@@ -59474,7 +59474,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4741",
+        "bannerId": "2601",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23107",
@@ -59603,7 +59603,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4528",
+        "bannerId": "2425",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23108",
@@ -59732,7 +59732,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4526",
+        "bannerId": "2423",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17242",
@@ -59895,7 +59895,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4526",
+        "bannerId": "2423",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17516",
@@ -60142,7 +60142,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4555",
+        "bannerId": "2509",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17303",
@@ -60194,40 +60194,6 @@
         "courseReferenceNumber": "17303",
         "faculty": [],
         "meetingTime": {
-          "beginTime": "1325",
-          "building": "324",
-          "buildingDescription": "الحاسب وأصول الدين - طالبات",
-          "campus": "003",
-          "campusDescription": "مدينة الملك عبدالله -طالبات",
-          "category": "01",
-          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
-          "courseReferenceNumber": "17303",
-          "creditHourSession": 3.0,
-          "endDate": "05/29/2027",
-          "endTime": "1415",
-          "friday": false,
-          "hoursWeek": 1.66,
-          "meetingScheduleType": "01",
-          "meetingType": "CLAS",
-          "meetingTypeDescription": "محاضرة",
-          "monday": true,
-          "room": "2C-514",
-          "saturday": false,
-          "startDate": "01/17/2027",
-          "sunday": true,
-          "term": "144820",
-          "thursday": false,
-          "tuesday": false,
-          "wednesday": false
-        },
-        "term": "144820"
-      },
-      {
-        "category": "01",
-        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
-        "courseReferenceNumber": "17303",
-        "faculty": [],
-        "meetingTime": {
           "beginTime": "1420",
           "building": "324",
           "buildingDescription": "الحاسب وأصول الدين - طالبات",
@@ -60255,6 +60221,40 @@
           "wednesday": false
         },
         "term": "144820"
+      },
+      {
+        "category": "01",
+        "class": "net.hedtech.banner.student.schedule.SectionSessionDecorator",
+        "courseReferenceNumber": "17303",
+        "faculty": [],
+        "meetingTime": {
+          "beginTime": "1325",
+          "building": "324",
+          "buildingDescription": "الحاسب وأصول الدين - طالبات",
+          "campus": "003",
+          "campusDescription": "مدينة الملك عبدالله -طالبات",
+          "category": "01",
+          "class": "net.hedtech.banner.general.overall.MeetingTimeDecorator",
+          "courseReferenceNumber": "17303",
+          "creditHourSession": 3.0,
+          "endDate": "05/29/2027",
+          "endTime": "1415",
+          "friday": false,
+          "hoursWeek": 1.66,
+          "meetingScheduleType": "01",
+          "meetingType": "CLAS",
+          "meetingTypeDescription": "محاضرة",
+          "monday": true,
+          "room": "2C-514",
+          "saturday": false,
+          "startDate": "01/17/2027",
+          "sunday": true,
+          "term": "144820",
+          "thursday": false,
+          "tuesday": false,
+          "wednesday": false
+        },
+        "term": "144820"
       }
     ]
   },
@@ -60271,7 +60271,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4555",
+        "bannerId": "2509",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17519",
@@ -60400,7 +60400,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4742",
+        "bannerId": "2602",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17463",
@@ -60529,7 +60529,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4742",
+        "bannerId": "2602",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23110",
@@ -60658,7 +60658,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4742",
+        "bannerId": "2602",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17415",
@@ -62786,7 +62786,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "4745",
+        "bannerId": "2637",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10383",
@@ -62915,7 +62915,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "4744",
+        "bannerId": "2636",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10277",
@@ -63044,7 +63044,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "4745",
+        "bannerId": "2637",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10866",
@@ -63173,7 +63173,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "4743",
+        "bannerId": "2635",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10668",
@@ -63302,7 +63302,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "4745",
+        "bannerId": "2637",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10532",
@@ -63431,7 +63431,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "4743",
+        "bannerId": "2635",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10265",
@@ -63560,7 +63560,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "4744",
+        "bannerId": "2636",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10527",
@@ -63689,7 +63689,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "4743",
+        "bannerId": "2635",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24206",
@@ -63818,7 +63818,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4748",
+        "bannerId": "2709",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26536",
@@ -63947,7 +63947,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4748",
+        "bannerId": "2709",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26444",
@@ -64076,7 +64076,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4748",
+        "bannerId": "2709",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26406",
@@ -64205,7 +64205,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4747",
+        "bannerId": "2708",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26471",
@@ -64334,7 +64334,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4747",
+        "bannerId": "2708",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26595",
@@ -64463,7 +64463,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4747",
+        "bannerId": "2708",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26404",
@@ -64592,7 +64592,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4746",
+        "bannerId": "2707",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26560",
@@ -64823,7 +64823,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4746",
+        "bannerId": "2707",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26390",
@@ -65054,7 +65054,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4746",
+        "bannerId": "2707",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26591",
@@ -65285,7 +65285,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4749",
+        "bannerId": "2710",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26601",
@@ -65414,7 +65414,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4749",
+        "bannerId": "2710",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26665",
@@ -65543,7 +65543,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4749",
+        "bannerId": "2710",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26372",
@@ -65706,7 +65706,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4745",
+        "bannerId": "2637",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26458",
@@ -65835,7 +65835,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4745",
+        "bannerId": "2637",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26365",
@@ -65964,7 +65964,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4745",
+        "bannerId": "2637",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26411",
@@ -66093,7 +66093,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4751",
+        "bannerId": "2723",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26359",
@@ -66222,7 +66222,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4752",
+        "bannerId": "2724",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26386",
@@ -66317,7 +66317,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4750",
+        "bannerId": "2722",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26550",
@@ -66412,7 +66412,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4752",
+        "bannerId": "2724",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26439",
@@ -66507,7 +66507,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4750",
+        "bannerId": "2722",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26345",
@@ -66602,7 +66602,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4747",
+        "bannerId": "2708",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26645",
@@ -66765,7 +66765,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4789",
+        "bannerId": "2725",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26552",
@@ -66928,7 +66928,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4789",
+        "bannerId": "2725",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26446",
@@ -67057,7 +67057,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4747",
+        "bannerId": "2708",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27471",
@@ -67152,7 +67152,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4747",
+        "bannerId": "2708",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27472",
@@ -67247,7 +67247,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4791",
+        "bannerId": "2726",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26466",
@@ -67478,7 +67478,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4793",
+        "bannerId": "2728",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26616",
@@ -67607,7 +67607,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4791",
+        "bannerId": "2726",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26537",
@@ -67838,7 +67838,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4792",
+        "bannerId": "2727",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26482",
@@ -68035,7 +68035,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4792",
+        "bannerId": "2727",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26582",
@@ -68232,7 +68232,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4830",
+        "bannerId": "2733",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26686",
@@ -68361,7 +68361,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4830",
+        "bannerId": "2733",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26594",
@@ -68558,7 +68558,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4830",
+        "bannerId": "2733",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26620",
@@ -68755,7 +68755,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4830",
+        "bannerId": "2733",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26701",
@@ -68952,7 +68952,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4792",
+        "bannerId": "2727",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26641",
@@ -69115,7 +69115,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4792",
+        "bannerId": "2727",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26705",
@@ -69278,7 +69278,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4828",
+        "bannerId": "2731",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26752",
@@ -69407,7 +69407,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4828",
+        "bannerId": "2731",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26449",
@@ -69536,7 +69536,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4831",
+        "bannerId": "2734",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27474",
@@ -69631,7 +69631,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4829",
+        "bannerId": "2732",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26565",
@@ -69760,7 +69760,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4829",
+        "bannerId": "2732",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26663",
@@ -69889,7 +69889,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4829",
+        "bannerId": "2732",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26462",
@@ -70052,7 +70052,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4746",
+        "bannerId": "2707",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26394",
@@ -70299,7 +70299,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4751",
+        "bannerId": "2723",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26349",
@@ -70664,7 +70664,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4902",
+        "bannerId": "2735",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26438",
@@ -70793,7 +70793,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4902",
+        "bannerId": "2735",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26671",
@@ -70922,7 +70922,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4752",
+        "bannerId": "2724",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26490",
@@ -71051,7 +71051,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4752",
+        "bannerId": "2724",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26710",
@@ -71180,7 +71180,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4752",
+        "bannerId": "2724",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26417",
@@ -71309,7 +71309,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4751",
+        "bannerId": "2723",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27478",
@@ -71404,7 +71404,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4829",
+        "bannerId": "2732",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26577",
@@ -71533,7 +71533,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4829",
+        "bannerId": "2732",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27479",
@@ -71796,7 +71796,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4744",
+        "bannerId": "2636",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26709",
@@ -71959,7 +71959,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4908",
+        "bannerId": "2743",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26753",
@@ -72122,7 +72122,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4789",
+        "bannerId": "2725",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26530",
@@ -72251,7 +72251,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4789",
+        "bannerId": "2725",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26460",
@@ -72380,7 +72380,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4831",
+        "bannerId": "2734",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26706",
@@ -72509,7 +72509,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "4831",
+        "bannerId": "2734",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26707",
@@ -75438,7 +75438,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4908",
+        "bannerId": "2743",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26545",
@@ -75567,7 +75567,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4908",
+        "bannerId": "2743",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26642",
@@ -75696,7 +75696,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "4908",
+        "bannerId": "2743",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26619",
@@ -77912,7 +77912,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "111",
+        "bannerId": "888",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10678",
@@ -78041,7 +78041,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "109",
+        "bannerId": "886",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10347",
@@ -78170,7 +78170,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "112",
+        "bannerId": "889",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10843",
@@ -78299,7 +78299,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "108",
+        "bannerId": "885",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10291",
@@ -78428,7 +78428,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "107",
+        "bannerId": "884",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10241",
@@ -78557,7 +78557,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "110",
+        "bannerId": "887",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10452",
@@ -78686,7 +78686,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "109",
+        "bannerId": "886",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10317",
@@ -78815,7 +78815,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "115",
+        "bannerId": "900",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24082",
@@ -78944,7 +78944,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "113",
+        "bannerId": "898",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17309",
@@ -79073,7 +79073,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "113",
+        "bannerId": "898",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17558",
@@ -79708,7 +79708,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "109",
+        "bannerId": "886",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17535",
@@ -79955,7 +79955,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "114",
+        "bannerId": "899",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17365",
@@ -80084,7 +80084,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "114",
+        "bannerId": "899",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17547",
@@ -80213,7 +80213,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "114",
+        "bannerId": "899",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17230",
@@ -80494,7 +80494,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "116",
+        "bannerId": "910",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17238",
@@ -80623,7 +80623,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "116",
+        "bannerId": "910",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17384",
@@ -80752,7 +80752,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "116",
+        "bannerId": "910",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17471",
@@ -81067,7 +81067,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "115",
+        "bannerId": "900",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17617",
@@ -81196,7 +81196,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "115",
+        "bannerId": "900",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17423",
@@ -81325,7 +81325,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "115",
+        "bannerId": "900",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17562",
@@ -81606,7 +81606,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "117",
+        "bannerId": "911",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17228",
@@ -81701,7 +81701,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "110",
+        "bannerId": "887",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17469",
@@ -81796,7 +81796,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "110",
+        "bannerId": "887",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17259",
@@ -81891,7 +81891,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "117",
+        "bannerId": "911",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17457",
@@ -81986,7 +81986,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "119",
+        "bannerId": "913",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17510",
@@ -82115,7 +82115,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "119",
+        "bannerId": "913",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17411",
@@ -82244,7 +82244,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "119",
+        "bannerId": "913",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24169",
@@ -82525,7 +82525,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "118",
+        "bannerId": "912",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17256",
@@ -82654,7 +82654,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "118",
+        "bannerId": "912",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17361",
@@ -82783,7 +82783,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "118",
+        "bannerId": "912",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17429",
@@ -83064,7 +83064,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "121",
+        "bannerId": "915",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17548",
@@ -83193,7 +83193,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "121",
+        "bannerId": "915",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17525",
@@ -83322,7 +83322,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "120",
+        "bannerId": "914",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17554",
@@ -83451,7 +83451,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "120",
+        "bannerId": "914",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17381",
@@ -83698,7 +83698,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "119",
+        "bannerId": "913",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17402",
@@ -83827,7 +83827,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "119",
+        "bannerId": "913",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17619",
@@ -83956,7 +83956,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "109",
+        "bannerId": "886",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17430",
@@ -84085,7 +84085,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "109",
+        "bannerId": "886",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17354",
@@ -84214,7 +84214,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "109",
+        "bannerId": "886",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24172",
@@ -84495,7 +84495,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "123",
+        "bannerId": "918",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17555",
@@ -84624,7 +84624,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "123",
+        "bannerId": "918",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17401",
@@ -84753,7 +84753,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "123",
+        "bannerId": "918",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24173",
@@ -84882,7 +84882,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "109",
+        "bannerId": "886",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17620",
@@ -85129,7 +85129,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "122",
+        "bannerId": "917",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17323",
@@ -85258,7 +85258,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "112",
+        "bannerId": "889",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17245",
@@ -85387,7 +85387,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "112",
+        "bannerId": "889",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17449",
@@ -85516,7 +85516,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "125",
+        "bannerId": "922",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17386",
@@ -85645,7 +85645,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "125",
+        "bannerId": "922",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17335",
@@ -85774,7 +85774,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "111",
+        "bannerId": "888",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17539",
@@ -85903,7 +85903,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "111",
+        "bannerId": "888",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17422",
@@ -86116,7 +86116,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "124",
+        "bannerId": "921",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17333",
@@ -86245,7 +86245,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "124",
+        "bannerId": "921",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24208",
@@ -86374,7 +86374,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "124",
+        "bannerId": "921",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24209",
@@ -86503,7 +86503,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "115",
+        "bannerId": "900",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24211",
@@ -86632,7 +86632,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "115",
+        "bannerId": "900",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24212",
@@ -86761,7 +86761,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "126",
+        "bannerId": "928",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17437",
@@ -86890,7 +86890,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "126",
+        "bannerId": "928",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17283",
@@ -87019,7 +87019,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "122",
+        "bannerId": "917",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17622",
@@ -87148,7 +87148,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "122",
+        "bannerId": "917",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17623",
@@ -87377,7 +87377,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "124",
+        "bannerId": "921",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17488",
@@ -87506,7 +87506,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "124",
+        "bannerId": "921",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17316",
@@ -87665,7 +87665,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "830",
+        "bannerId": "2938",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10025",
@@ -87794,7 +87794,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "831",
+        "bannerId": "2939",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10873",
@@ -87923,7 +87923,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "832",
+        "bannerId": "2940",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10257",
@@ -88052,7 +88052,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "833",
+        "bannerId": "2941",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10432",
@@ -88181,7 +88181,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "831",
+        "bannerId": "2939",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10646",
@@ -88310,7 +88310,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "833",
+        "bannerId": "2941",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10282",
@@ -88439,7 +88439,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "830",
+        "bannerId": "2938",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10408",
@@ -88568,7 +88568,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "831",
+        "bannerId": "2939",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10239",
@@ -88933,7 +88933,7 @@
     "seatsAvailable": 150,
     "faculty": [
       {
-        "bannerId": "834",
+        "bannerId": "2961",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10723",
@@ -89028,7 +89028,7 @@
     "seatsAvailable": 150,
     "faculty": [
       {
-        "bannerId": "834",
+        "bannerId": "2961",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "25014",
@@ -89123,7 +89123,7 @@
     "seatsAvailable": 1,
     "faculty": [
       {
-        "bannerId": "836",
+        "bannerId": "2963",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26539",
@@ -89320,7 +89320,7 @@
     "seatsAvailable": 11,
     "faculty": [
       {
-        "bannerId": "836",
+        "bannerId": "2963",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26678",
@@ -89517,7 +89517,7 @@
     "seatsAvailable": 10,
     "faculty": [
       {
-        "bannerId": "835",
+        "bannerId": "2962",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26486",
@@ -89714,7 +89714,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "834",
+        "bannerId": "2961",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26562",
@@ -89877,7 +89877,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "834",
+        "bannerId": "2961",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26454",
@@ -90108,7 +90108,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "834",
+        "bannerId": "2961",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26624",
@@ -90305,7 +90305,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "832",
+        "bannerId": "2940",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26756",
@@ -90502,7 +90502,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "830",
+        "bannerId": "2938",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26538",
@@ -90699,7 +90699,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "830",
+        "bannerId": "2938",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26375",
@@ -90896,7 +90896,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "830",
+        "bannerId": "2938",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26621",
@@ -91093,7 +91093,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "831",
+        "bannerId": "2939",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26370",
@@ -91290,7 +91290,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "831",
+        "bannerId": "2939",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26549",
@@ -91487,7 +91487,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "835",
+        "bannerId": "2962",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26727",
@@ -91684,7 +91684,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "835",
+        "bannerId": "2962",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26728",
@@ -91881,7 +91881,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "831",
+        "bannerId": "2939",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26416",
@@ -92264,7 +92264,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "837",
+        "bannerId": "2968",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26433",
@@ -92393,7 +92393,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "837",
+        "bannerId": "2968",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26422",
@@ -92590,7 +92590,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "837",
+        "bannerId": "2968",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26398",
@@ -92787,7 +92787,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "839",
+        "bannerId": "2970",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26521",
@@ -92984,7 +92984,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "839",
+        "bannerId": "2970",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26451",
@@ -93181,7 +93181,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "840",
+        "bannerId": "2971",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26488",
@@ -93412,7 +93412,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "833",
+        "bannerId": "2941",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26459",
@@ -93643,7 +93643,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "841",
+        "bannerId": "2972",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26717",
@@ -93840,7 +93840,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "841",
+        "bannerId": "2972",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27452",
@@ -94003,7 +94003,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "838",
+        "bannerId": "2969",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26522",
@@ -94234,7 +94234,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "838",
+        "bannerId": "2969",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26428",
@@ -94465,7 +94465,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "842",
+        "bannerId": "2973",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26754",
@@ -94662,7 +94662,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "842",
+        "bannerId": "2973",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26607",
@@ -94859,7 +94859,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "844",
+        "bannerId": "2975",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26479",
@@ -95056,7 +95056,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "844",
+        "bannerId": "2975",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26612",
@@ -95253,7 +95253,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "844",
+        "bannerId": "2975",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26532",
@@ -95450,7 +95450,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "837",
+        "bannerId": "2968",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26355",
@@ -95647,7 +95647,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "837",
+        "bannerId": "2968",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26434",
@@ -95844,7 +95844,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "844",
+        "bannerId": "2975",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26470",
@@ -95905,7 +95905,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "843",
+        "bannerId": "2974",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26367",
@@ -95966,7 +95966,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "831",
+        "bannerId": "2939",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26525",
@@ -96077,7 +96077,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "839",
+        "bannerId": "2970",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26685",
@@ -96274,7 +96274,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "839",
+        "bannerId": "2970",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26684",
@@ -96471,7 +96471,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "833",
+        "bannerId": "2941",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26383",
@@ -96668,7 +96668,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "833",
+        "bannerId": "2941",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26720",
@@ -96865,7 +96865,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "843",
+        "bannerId": "2974",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27453",
@@ -97028,7 +97028,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "843",
+        "bannerId": "2974",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "27454",
@@ -97123,7 +97123,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "841",
+        "bannerId": "2972",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26721",
@@ -97320,7 +97320,7 @@
     "seatsAvailable": 25,
     "faculty": [
       {
-        "bannerId": "841",
+        "bannerId": "2972",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26722",
@@ -97567,7 +97567,7 @@
     "seatsAvailable": 30,
     "faculty": [
       {
-        "bannerId": "833",
+        "bannerId": "2941",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26395",
@@ -97764,7 +97764,7 @@
     "seatsAvailable": 30,
     "faculty": [
       {
-        "bannerId": "835",
+        "bannerId": "2962",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26676",
@@ -97961,7 +97961,7 @@
     "seatsAvailable": 30,
     "faculty": [
       {
-        "bannerId": "845",
+        "bannerId": "2976",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26464",
@@ -98090,7 +98090,7 @@
     "seatsAvailable": 30,
     "faculty": [
       {
-        "bannerId": "842",
+        "bannerId": "2973",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "26419",
@@ -98439,7 +98439,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "5218",
+        "bannerId": "1124",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10345",
@@ -98568,7 +98568,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "5217",
+        "bannerId": "1123",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10133",
@@ -98697,7 +98697,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "5218",
+        "bannerId": "1124",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10582",
@@ -98826,7 +98826,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "5219",
+        "bannerId": "1125",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10548",
@@ -98955,7 +98955,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "5217",
+        "bannerId": "1123",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10451",
@@ -99084,7 +99084,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "5219",
+        "bannerId": "1125",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10727",
@@ -99213,7 +99213,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "5221",
+        "bannerId": "1127",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10659",
@@ -99223,7 +99223,7 @@
         "term": "144820"
       },
       {
-        "bannerId": "5222",
+        "bannerId": "1128",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10659",
@@ -99352,7 +99352,7 @@
     "seatsAvailable": 75,
     "faculty": [
       {
-        "bannerId": "5220",
+        "bannerId": "1126",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10631",
@@ -99717,7 +99717,7 @@
     "seatsAvailable": 150,
     "faculty": [
       {
-        "bannerId": "5223",
+        "bannerId": "1129",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "10672",
@@ -99812,7 +99812,7 @@
     "seatsAvailable": 150,
     "faculty": [
       {
-        "bannerId": "5228",
+        "bannerId": "1134",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24088",
@@ -99907,7 +99907,7 @@
     "seatsAvailable": 6,
     "faculty": [
       {
-        "bannerId": "5226",
+        "bannerId": "1132",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17298",
@@ -100101,10 +100101,10 @@
     "title": "الدعم التقني",
     "credits": 3,
     "campus": "مدينة الملك عبدالله -طالبات",
-    "seatsAvailable": 8,
+    "seatsAvailable": 7,
     "faculty": [
       {
-        "bannerId": "5227",
+        "bannerId": "1133",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17427",
@@ -100419,7 +100419,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5224",
+        "bannerId": "1130",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17244",
@@ -100548,7 +100548,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5225",
+        "bannerId": "1131",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17290",
@@ -100677,7 +100677,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5224",
+        "bannerId": "1130",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17366",
@@ -100806,7 +100806,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5225",
+        "bannerId": "1131",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17371",
@@ -100935,7 +100935,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5225",
+        "bannerId": "1131",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17257",
@@ -101436,7 +101436,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5229",
+        "bannerId": "1148",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17360",
@@ -101565,7 +101565,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5229",
+        "bannerId": "1148",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17307",
@@ -101694,7 +101694,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5229",
+        "bannerId": "1148",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17559",
@@ -101823,7 +101823,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5230",
+        "bannerId": "1149",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17417",
@@ -101952,7 +101952,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5231",
+        "bannerId": "1150",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23140",
@@ -102081,7 +102081,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5230",
+        "bannerId": "1149",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17601",
@@ -102210,7 +102210,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5230",
+        "bannerId": "1149",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23143",
@@ -102339,7 +102339,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5224",
+        "bannerId": "1130",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17603",
@@ -102468,7 +102468,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5234",
+        "bannerId": "1160",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23145",
@@ -102969,7 +102969,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5221",
+        "bannerId": "1127",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17407",
@@ -103098,7 +103098,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5221",
+        "bannerId": "1127",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17499",
@@ -103227,7 +103227,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5221",
+        "bannerId": "1127",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17288",
@@ -103356,7 +103356,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5233",
+        "bannerId": "1159",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17498",
@@ -103721,7 +103721,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5232",
+        "bannerId": "1158",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17493",
@@ -103850,7 +103850,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5235",
+        "bannerId": "1168",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23152",
@@ -103979,7 +103979,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5236",
+        "bannerId": "1169",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17406",
@@ -104108,7 +104108,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5236",
+        "bannerId": "1169",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17460",
@@ -104237,7 +104237,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5235",
+        "bannerId": "1168",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17388",
@@ -104366,7 +104366,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5235",
+        "bannerId": "1168",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23154",
@@ -104495,7 +104495,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5234",
+        "bannerId": "1160",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23156",
@@ -104624,7 +104624,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5234",
+        "bannerId": "1160",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23158",
@@ -104753,7 +104753,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5228",
+        "bannerId": "1134",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23161",
@@ -105186,7 +105186,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5238",
+        "bannerId": "1174",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17561",
@@ -105315,7 +105315,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5238",
+        "bannerId": "1174",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17598",
@@ -105444,7 +105444,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5238",
+        "bannerId": "1174",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17611",
@@ -105573,7 +105573,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5232",
+        "bannerId": "1158",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23166",
@@ -105702,7 +105702,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5232",
+        "bannerId": "1158",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "23167",
@@ -105949,7 +105949,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5237",
+        "bannerId": "1171",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17481",
@@ -106078,7 +106078,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5237",
+        "bannerId": "1171",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17279",
@@ -106207,7 +106207,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5237",
+        "bannerId": "1171",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17293",
@@ -106336,7 +106336,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5239",
+        "bannerId": "1175",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24045",
@@ -106465,7 +106465,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5239",
+        "bannerId": "1175",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24046",
@@ -106594,7 +106594,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5220",
+        "bannerId": "1126",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17310",
@@ -106723,7 +106723,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5220",
+        "bannerId": "1126",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17410",
@@ -106852,7 +106852,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5220",
+        "bannerId": "1126",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17247",
@@ -106981,7 +106981,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5241",
+        "bannerId": "1180",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17459",
@@ -107110,7 +107110,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5241",
+        "bannerId": "1180",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17383",
@@ -107239,7 +107239,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5240",
+        "bannerId": "1179",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17504",
@@ -107368,7 +107368,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5240",
+        "bannerId": "1179",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17506",
@@ -107497,7 +107497,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5240",
+        "bannerId": "1179",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17258",
@@ -107626,7 +107626,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5242",
+        "bannerId": "1181",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24053",
@@ -107755,7 +107755,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5242",
+        "bannerId": "1181",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24054",
@@ -108036,7 +108036,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5243",
+        "bannerId": "1184",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17291",
@@ -108165,7 +108165,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5243",
+        "bannerId": "1184",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17455",
@@ -108294,7 +108294,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5244",
+        "bannerId": "1185",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17385",
@@ -108423,7 +108423,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5244",
+        "bannerId": "1185",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17364",
@@ -108552,7 +108552,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5244",
+        "bannerId": "1185",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17301",
@@ -108681,7 +108681,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5231",
+        "bannerId": "1150",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24057",
@@ -108810,7 +108810,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5245",
+        "bannerId": "1186",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24058",
@@ -108939,7 +108939,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5231",
+        "bannerId": "1150",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24059",
@@ -109068,7 +109068,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5245",
+        "bannerId": "1186",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24060",
@@ -109315,7 +109315,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5243",
+        "bannerId": "1184",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17482",
@@ -109444,7 +109444,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5243",
+        "bannerId": "1184",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17435",
@@ -109573,7 +109573,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5243",
+        "bannerId": "1184",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24061",
@@ -109702,7 +109702,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5245",
+        "bannerId": "1186",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24062",
@@ -109831,7 +109831,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5229",
+        "bannerId": "1148",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17420",
@@ -109892,7 +109892,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5227",
+        "bannerId": "1133",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17284",
@@ -109953,7 +109953,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5227",
+        "bannerId": "1133",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17487",
@@ -110014,7 +110014,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5246",
+        "bannerId": "1201",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17241",
@@ -110125,7 +110125,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5248",
+        "bannerId": "1209",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17453",
@@ -110254,7 +110254,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5248",
+        "bannerId": "1209",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17424",
@@ -110383,7 +110383,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5248",
+        "bannerId": "1209",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17372",
@@ -110512,7 +110512,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5247",
+        "bannerId": "1208",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17263",
@@ -110641,7 +110641,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5247",
+        "bannerId": "1208",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17614",
@@ -110770,7 +110770,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5247",
+        "bannerId": "1208",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24067",
@@ -110899,7 +110899,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5249",
+        "bannerId": "1210",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17645",
@@ -111028,7 +111028,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5249",
+        "bannerId": "1210",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24068",
@@ -111157,7 +111157,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5249",
+        "bannerId": "1210",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24069",
@@ -111286,7 +111286,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5250",
+        "bannerId": "1216",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17536",
@@ -111415,7 +111415,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5229",
+        "bannerId": "1148",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17433",
@@ -111425,7 +111425,7 @@
         "term": "144820"
       },
       {
-        "bannerId": "5250",
+        "bannerId": "1216",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17433",
@@ -111554,7 +111554,7 @@
     "seatsAvailable": 15,
     "faculty": [
       {
-        "bannerId": "5250",
+        "bannerId": "1216",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "24072",
@@ -111949,7 +111949,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "5247",
+        "bannerId": "1208",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17432",
@@ -112078,7 +112078,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "5241",
+        "bannerId": "1180",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17294",
@@ -112207,7 +112207,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "5228",
+        "bannerId": "1134",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17272",
@@ -112336,7 +112336,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "5251",
+        "bannerId": "1218",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17250",
@@ -112465,7 +112465,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "5217",
+        "bannerId": "1123",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17543",
@@ -112594,7 +112594,7 @@
     "seatsAvailable": 20,
     "faculty": [
       {
-        "bannerId": "5219",
+        "bannerId": "1125",
         "category": null,
         "class": "net.hedtech.banner.student.faculty.FacultyResultDecorator",
         "courseReferenceNumber": "17528",
